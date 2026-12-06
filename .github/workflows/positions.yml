@@ -1,0 +1,35 @@
+name: FotMob posiciones
+
+on:
+  schedule:
+    - cron: "20 6 * * 1"   # lunes 06:20 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  positions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install curl_cffi pandas
+
+      - name: Posiciones desde las plantillas
+        run: python fotmob_positions.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/positions.csv
+          git diff --staged --quiet && exit 0
+          git commit -m "FotMob posiciones $(date +'%Y-%m-%d')"
+          git pull --rebase
+          git push
