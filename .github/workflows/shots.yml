@@ -1,0 +1,36 @@
+name: FotMob tiros
+
+on:
+  schedule:
+    - cron: "10 7 * * 3"   # miércoles 07:10 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install curl_cffi pandas
+
+      - name: Mapa de tiros
+        run: python fotmob_shots.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/shots.csv data/player_shots.csv
+          git diff --staged --quiet && exit 0
+          git commit -m "FotMob tiros $(date +'%Y-%m-%d')"
+          git pull --rebase
+          git push
