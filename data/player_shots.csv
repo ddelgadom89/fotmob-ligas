@@ -1,0 +1,2280 @@
+league,player_id,player,shots,goals,headers,hdr_goals,hdr_xg,sp_shots,sp_goals,sp_xg,corner_goals,fk_goals
+allsvenskan,88999,Mikkel Rygaard,46,5,1,0,0.029,14,0,0.706,0,0
+allsvenskan,120019,Nahir Besara,64,5,3,1,0.737,16,1,0.816,1,0
+allsvenskan,120560,Tobias Sana,32,7,0,0,0.0,7,0,0.252,0,0
+allsvenskan,127209,Anders Christiansen,13,0,0,0,0.0,6,0,0.241,0,0
+allsvenskan,129166,Sotirios Papagiannopoulos,2,0,2,0,0.095,2,0,0.095,0,0
+allsvenskan,160887,Jens Stryger Larsen,27,1,7,1,0.798,6,0,0.627,0,0
+allsvenskan,169015,Niklas Hult,16,1,2,0,0.466,8,0,0.148,0,0
+allsvenskan,169544,Tom Pettersson,14,2,6,0,0.437,6,1,0.772,0,0
+allsvenskan,169576,Daniel Sundgren,13,1,0,0,0.0,9,1,0.356,1,0
+allsvenskan,172601,Lars Sætra,7,0,5,0,1.07,6,0,1.168,0,0
+allsvenskan,173030,Mikael Dyrestam,23,1,15,1,1.059,21,1,2.005,0,0
+allsvenskan,174031,Pontus Jansson,3,1,3,1,0.353,3,1,0.353,0,0
+allsvenskan,200189,Oliver Berg,40,3,3,1,0.553,7,0,0.775,0,0
+allsvenskan,201969,Joel Allansson,14,1,1,0,0.037,6,0,0.681,0,0
+allsvenskan,207380,Jonas Lindberg,6,0,1,0,0.048,3,0,0.082,0,0
+allsvenskan,243828,Tom Trybull,7,0,1,0,0.007,5,0,0.656,0,0
+allsvenskan,258217,Jonathan Ring,7,0,0,0,0.0,2,0,0.113,0,0
+allsvenskan,264864,Robert Gojani,16,0,0,0,0.0,2,0,0.062,0,0
+allsvenskan,264913,Hjörtur Hermannsson,7,1,2,1,0.088,6,1,0.35,1,0
+allsvenskan,267190,August Wängberg,7,0,1,0,0.039,1,0,0.02,0,0
+allsvenskan,281859,Jacob Une Larsson,1,1,0,0,0.0,1,1,0.265,1,0
+allsvenskan,287337,Filip Helander,11,1,11,1,0.696,9,1,0.634,0,0
+allsvenskan,291211,Jonathan Azulay,1,0,0,0,0.0,1,0,0.066,0,0
+allsvenskan,307889,Simon Sandberg,1,0,1,0,0.036,1,0,0.036,0,0
+allsvenskan,309258,Marcus Rohdén,5,0,1,0,0.171,3,0,0.904,0,0
+allsvenskan,312780,Sebastian Holmén,13,0,5,0,0.729,9,0,0.992,0,0
+allsvenskan,315032,Simon Hedlund,16,0,0,0,0.0,6,0,0.188,0,0
+allsvenskan,315058,Melker Hallberg,22,0,2,0,0.127,13,0,1.577,0,0
+allsvenskan,318809,Sam Larsson,32,8,1,0,0.026,13,2,1.084,0,1
+allsvenskan,328009,Per Frick,2,0,1,0,0.024,1,0,0.024,0,0
+allsvenskan,388581,Pascal Gregor,9,1,7,1,0.609,6,0,0.591,0,0
+allsvenskan,428938,Johan Hammar,11,0,8,0,0.86,10,0,1.079,0,0
+allsvenskan,438869,Dijan Vukojević,64,5,2,0,0.289,13,0,0.756,0,0
+allsvenskan,438886,Daniel Paulson,24,2,8,1,0.657,7,0,0.581,0,0
+allsvenskan,438888,Carl-Robert Sebastian Ohlsson,8,1,3,0,0.323,4,1,0.366,0,0
+allsvenskan,439141,Martin Ellingsen,6,0,0,0,0.0,3,0,0.118,0,0
+allsvenskan,449256,Oscar Johansson Schellhas,15,1,1,0,0.017,3,0,0.074,0,0
+allsvenskan,462527,Stian Gregersen,3,0,3,0,0.604,3,0,0.604,0,0
+allsvenskan,467648,Mads Døhr Thychosen,11,0,1,0,0.04,2,0,0.086,0,0
+allsvenskan,469806,Amor Layouni,19,1,1,0,0.027,3,0,0.11,0,0
+allsvenskan,479207,Jesper Gustavsson,9,0,0,0,0.0,3,0,0.133,0,0
+allsvenskan,484264,Adam Lundkvist,16,0,4,0,0.216,8,0,0.39,0,0
+allsvenskan,485914,Anton Andreasson,26,3,3,0,0.176,9,0,0.528,0,0
+allsvenskan,488612,Rasmus Alm,3,0,0,0,0.0,2,0,0.039,0,0
+allsvenskan,493159,Stefano Holmquist Vecchia,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,510850,Frédéric Nsabiyumva,7,2,5,2,0.564,7,2,0.702,2,0
+allsvenskan,519361,Yanis Karabelyov,2,0,0,0,0.0,1,0,0.034,0,0
+allsvenskan,520659,Arbër Zeneli,47,4,0,0,0.0,7,0,0.205,0,0
+allsvenskan,525431,Bersant Celina,19,2,0,0,0.0,0,0,0.0,0,0
+allsvenskan,525593,Jonas Bager,7,0,3,0,0.108,5,0,0.186,0,0
+allsvenskan,533037,Miro Tenho,18,2,14,2,2.421,14,2,2.664,2,0
+allsvenskan,554627,Victor Wernersson,3,0,0,0,0.0,3,0,0.293,0,0
+allsvenskan,554628,Piotr Johansson,12,2,5,2,1.235,5,2,1.235,2,0
+allsvenskan,559078,Hervé Matthys,5,0,4,0,0.146,4,0,0.146,0,0
+allsvenskan,559287,Brice Wembangomo,16,1,1,0,0.014,5,0,0.169,0,0
+allsvenskan,610265,Dino Beširović,12,1,2,1,0.326,3,1,0.23,1,0
+allsvenskan,611328,Júlíus Magnússon,38,6,16,1,1.297,23,3,2.936,2,1
+allsvenskan,614082,Sebastian Jonas Ohlsson,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,614168,Adam Andersson,10,1,2,0,0.093,4,1,0.22,1,0
+allsvenskan,614194,Sead Hakšabanović,72,5,1,0,0.067,13,2,0.551,2,0
+allsvenskan,615297,Ludvig Fritzson,27,2,14,0,1.966,10,0,1.588,0,0
+allsvenskan,627560,Tobias Heintz,79,6,4,1,0.74,17,1,1.112,0,0
+allsvenskan,627821,Christos Gravius,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,628820,Daniel Stensson,12,0,0,0,0.0,5,0,0.13,0,0
+allsvenskan,629567,Tesfaldet Tekie,15,1,0,0,0.0,1,0,0.013,0,0
+allsvenskan,630365,Simen Hestnes,3,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,631471,Niilo Mäenpää,5,0,2,0,0.762,2,0,0.762,0,0
+allsvenskan,634061,Sivert Øverby,9,0,3,0,0.213,3,0,0.091,0,0
+allsvenskan,658460,Thomas Isherwood,14,0,5,0,0.384,9,0,0.692,0,0
+allsvenskan,665165,Ramon-Pascal Lundqvist,6,0,3,0,0.278,3,0,0.278,0,0
+allsvenskan,668369,Leo Väisänen,1,0,1,0,0.083,1,0,0.083,0,0
+allsvenskan,682815,Jerome Tibbling Ugwo,14,3,3,1,0.275,4,2,0.533,1,0
+allsvenskan,688833,Diogo Tomas,6,1,6,1,0.468,5,1,0.453,1,0
+allsvenskan,723695,Mikael Anderson,13,2,2,1,0.149,4,2,0.264,2,0
+allsvenskan,736649,Henrik Castegren,34,3,13,1,0.803,21,3,1.883,0,1
+allsvenskan,737854,Simon Strand,31,3,1,0,0.181,11,1,0.396,1,0
+allsvenskan,741431,Johan Hove,59,11,4,0,0.407,10,1,1.495,1,0
+allsvenskan,741561,Erik Botheim,33,10,12,3,1.238,6,3,0.93,1,0
+allsvenskan,742050,Lucas Hedlund,4,0,2,0,0.132,1,0,0.188,0,0
+allsvenskan,743886,Sander Ringberg,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,748381,Joel Asoro,9,2,2,1,0.649,2,0,0.43,0,0
+allsvenskan,752843,Erik Lindell,5,1,1,0,0.041,1,0,0.08,0,0
+allsvenskan,758042,Nikola Vasić,43,7,12,0,1.193,6,1,0.409,1,0
+allsvenskan,767207,Jeppe Okkels,35,5,1,0,0.01,5,0,0.248,0,0
+allsvenskan,772083,Rami Kaib,23,0,0,0,0.0,4,0,0.095,0,0
+allsvenskan,774339,Nahom Girmai Netabay,36,2,3,0,0.556,9,0,0.308,0,0
+allsvenskan,777074,August Erlingmark,24,1,15,0,0.834,16,0,1.356,0,0
+allsvenskan,792690,Simon Olsson,26,2,1,0,0.168,8,0,0.835,0,0
+allsvenskan,807866,Adam Ståhl,8,1,5,1,0.504,4,1,0.342,1,0
+allsvenskan,822590,Alexander Jallow,7,0,0,0,0.0,3,0,0.087,0,0
+allsvenskan,826046,Sebastian Hausner,2,0,1,0,0.073,1,0,0.073,0,0
+allsvenskan,831481,Timo Stavitski,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,835621,Ajdin Zeljković,11,0,6,0,0.554,4,0,0.29,0,0
+allsvenskan,836685,Alexander Timossi Andersson,6,1,1,0,0.013,0,0,0.0,0,0
+allsvenskan,837016,Adam Bergmark Wiberg,36,1,4,0,0.683,6,0,0.793,0,0
+allsvenskan,837060,Abdelrahman Boudah,29,1,3,0,0.376,3,0,0.417,0,0
+allsvenskan,840708,Juhani Pikkarainen,3,1,3,1,0.305,3,1,0.305,1,0
+allsvenskan,841949,Kolbeinn Thórdarson,22,0,5,0,0.798,3,0,0.1,0,0
+allsvenskan,859483,Kevin Ackermann,19,1,7,1,0.939,7,0,1.231,0,0
+allsvenskan,868705,Oscar Krusnell,13,0,2,0,0.041,4,0,0.272,0,0
+allsvenskan,883319,Bilal Hussein,16,0,0,0,0.0,6,0,0.314,0,0
+allsvenskan,895755,Axel Norén,17,0,10,0,0.687,16,0,1.075,0,0
+allsvenskan,916335,Hampus Finndell,11,1,0,0,0.0,1,0,0.013,0,0
+allsvenskan,919515,Noah Christoffersson,39,8,12,0,1.529,6,1,1.046,0,0
+allsvenskan,935556,Frederik Winther,33,2,16,1,1.307,20,2,1.81,1,0
+allsvenskan,942361,Rasmus Wikström,9,2,4,1,0.431,6,2,0.677,2,0
+allsvenskan,942411,Anthony Olusanya,17,2,2,0,0.131,3,0,0.2,0,0
+allsvenskan,944630,Abdussalam Magashy,14,2,1,0,0.087,2,0,0.049,0,0
+allsvenskan,948855,Rasmus Örqvist,9,0,2,0,0.211,2,0,0.244,0,0
+allsvenskan,948856,Villiam Granath,26,2,5,0,0.253,11,0,0.597,0,0
+allsvenskan,962074,Colin Rösler,6,0,4,0,0.169,6,0,0.619,0,0
+allsvenskan,967867,Tony Miettinen,16,1,4,0,0.333,7,1,0.827,0,0
+allsvenskan,971617,Achraf Dari,8,1,6,1,1.038,7,1,1.139,1,0
+allsvenskan,974493,Ali Youssef,29,2,4,0,0.443,10,2,1.327,1,1
+allsvenskan,1000834,Oskar Fallenius,41,2,3,0,0.179,6,0,0.394,0,0
+allsvenskan,1005368,Gabriel Wallentin,4,0,2,0,0.172,4,0,0.332,0,0
+allsvenskan,1014618,Oscar Pettersson,18,1,1,0,0.105,3,1,0.161,0,0
+allsvenskan,1014628,Dennis Collander,8,0,0,0,0.0,3,0,0.177,0,0
+allsvenskan,1016606,Filip Ottosson,7,1,0,0,0.0,2,0,0.053,0,0
+allsvenskan,1016854,Viktor Gustafson,12,0,0,0,0.0,2,0,0.036,0,0
+allsvenskan,1016855,Jacob Bergström,43,10,21,5,3.409,12,3,1.738,3,0
+allsvenskan,1025933,Aboubacar Keita,6,2,4,2,1.164,5,2,1.284,2,0
+allsvenskan,1029340,Ismet Lushaku,6,1,0,0,0.0,3,0,0.288,0,0
+allsvenskan,1034551,Taylor Silverholt,17,1,4,0,0.321,6,0,0.722,0,0
+allsvenskan,1034996,Jesper Löfgren,5,0,5,0,0.411,5,0,0.411,0,0
+allsvenskan,1035047,André Boman,5,1,0,0,0.0,1,0,0.05,0,0
+allsvenskan,1039900,Kristian Lien,77,16,24,4,3.046,16,1,1.414,1,0
+allsvenskan,1044460,Ari Sigurpálsson,19,4,0,0,0.0,1,0,0.59,0,0
+allsvenskan,1061621,Henry Sletsjøe,18,2,3,0,0.452,4,0,0.346,0,0
+allsvenskan,1065615,Nino Žugelj,25,4,4,1,0.612,6,1,0.688,1,0
+allsvenskan,1069639,Carl Gustafsson,18,3,0,0,0.0,3,0,0.089,0,0
+allsvenskan,1083011,Ibrahim Cissé,7,1,3,0,0.389,7,1,0.946,0,0
+allsvenskan,1083178,Christoffer Styffe,19,2,13,2,2.073,15,2,2.302,0,0
+allsvenskan,1084775,Julius Lindberg,83,9,4,0,0.636,15,1,1.23,0,0
+allsvenskan,1088692,Marcus Lindberg,25,2,3,0,0.342,10,0,0.679,0,0
+allsvenskan,1095430,Amel Mujanić,16,0,3,0,0.349,2,0,0.063,0,0
+allsvenskan,1098063,Patric Åslund,33,6,4,0,0.516,3,0,0.371,0,0
+allsvenskan,1103937,Imam Jagne,2,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1104033,Joakim Persson,35,4,7,0,0.947,6,1,0.656,1,0
+allsvenskan,1104712,Mads Kristian Hansen,66,9,1,0,0.273,10,1,1.344,0,0
+allsvenskan,1114366,Áron Csongvai,8,1,0,0,0.0,5,1,0.318,0,1
+allsvenskan,1122426,Simon Gefvert,23,1,0,0,0.0,4,0,0.238,0,0
+allsvenskan,1126767,Tobias Anker,16,2,7,1,1.676,13,2,3.1,1,0
+allsvenskan,1127365,Noel Milleskog,23,0,2,0,0.334,5,0,0.24,0,0
+allsvenskan,1128272,David Seger,25,0,1,0,0.102,9,0,0.466,0,0
+allsvenskan,1129328,Jeppe Kjær,30,3,0,0,0.0,9,1,0.26,1,0
+allsvenskan,1129805,Victor Lind,104,11,4,0,0.165,25,1,1.116,0,0
+allsvenskan,1131902,Mikael Marqués,8,1,3,1,0.392,3,1,0.399,0,0
+allsvenskan,1135782,Taha Abdi Ali,7,1,0,0,0.0,1,0,0.026,0,0
+allsvenskan,1136003,Paulos Abraham,92,18,6,1,1.491,9,3,1.923,2,0
+allsvenskan,1154142,Max Fenger,12,0,9,0,0.857,6,0,0.652,0,0
+allsvenskan,1155663,Áki Samuelsen,39,2,0,0,0.0,6,0,0.295,0,0
+allsvenskan,1157903,Joackim Fagerjord,15,3,0,0,0.0,2,1,0.087,1,0
+allsvenskan,1160095,Martin Agnarsson,2,0,0,0,0.0,1,0,0.071,0,0
+allsvenskan,1166304,Armann Taranis,27,3,0,0,0.0,9,2,0.456,1,0
+allsvenskan,1166548,Frederik Ihler,16,2,2,0,0.112,1,0,0.424,0,0
+allsvenskan,1168520,Mayckel Lahdo,10,1,0,0,0.0,1,0,0.08,0,0
+allsvenskan,1177089,Alexander Jensen,5,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1179348,Omar Faraj,61,6,7,0,0.879,9,0,1.307,0,0
+allsvenskan,1179879,Ian Hoffmann,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1183326,Mads Agger,3,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1183601,David Kruse,30,2,6,1,0.8,10,1,1.059,1,0
+allsvenskan,1183603,Emeka Nnamani,8,0,0,0,0.0,1,0,0.086,0,0
+allsvenskan,1183631,Eskil Smidesang Edh,6,1,0,0,0.0,1,0,0.02,0,0
+allsvenskan,1185549,Mads Enggård,6,0,0,0,0.0,2,0,0.063,0,0
+allsvenskan,1187240,Busanello,16,1,0,0,0.0,6,1,0.252,1,0
+allsvenskan,1201753,Malcolm Stolt,3,0,2,0,0.133,0,0,0.0,0,0
+allsvenskan,1208730,Ibrahima Fofana,15,1,4,0,0.577,7,0,0.908,0,0
+allsvenskan,1211282,Zalán Vancsa,13,1,1,1,0.8,2,0,0.158,0,0
+allsvenskan,1214038,Eskild Dall,7,0,5,0,1.02,1,0,0.518,0,0
+allsvenskan,1214160,Melker Heier,26,1,0,0,0.0,8,0,0.234,0,0
+allsvenskan,1219503,Nasiru Moro,2,1,1,1,0.692,2,1,0.727,1,0
+allsvenskan,1226748,Julius Beck,28,1,1,0,0.064,5,0,0.521,0,0
+allsvenskan,1229267,Rocco Ascone,37,5,0,0,0.0,6,0,0.214,0,0
+allsvenskan,1231103,William Milovanovic,37,2,5,1,0.59,7,0,0.726,0,0
+allsvenskan,1231712,Oliver Zandén,29,1,5,0,0.412,9,0,0.193,0,0
+allsvenskan,1231714,Kevin Holmén,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1231776,Noah Shamoun,4,0,1,0,0.695,1,0,0.12,0,0
+allsvenskan,1233200,Adam Wikman,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1242910,Ludvig Svanberg,2,1,1,0,0.133,1,1,0.362,0,0
+allsvenskan,1245138,Hampus Dahlqvist,2,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1245530,Harun Ibrahim,3,0,1,0,0.033,2,0,0.073,0,0
+allsvenskan,1245534,Victor Larsson,14,0,3,0,0.29,4,0,0.541,0,0
+allsvenskan,1245536,Charlie Vindehall,4,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1245537,William Kenndal,3,0,0,0,0.0,1,0,0.053,0,0
+allsvenskan,1245539,Robin Dzabic,22,0,5,0,1.045,4,0,0.17,0,0
+allsvenskan,1245544,Victor Eriksson,17,2,14,1,1.885,17,2,2.812,2,0
+allsvenskan,1247088,Otso Liimatta,7,4,0,0,0.0,3,1,0.106,0,0
+allsvenskan,1248883,William Svensson,3,0,1,0,0.117,0,0,0.0,0,0
+allsvenskan,1252624,Noah Persson,31,3,6,0,1.109,12,0,1.672,0,0
+allsvenskan,1254425,Kazper Karlsson,7,0,0,0,0.0,3,0,0.286,0,0
+allsvenskan,1255835,Erik Flataker,4,0,1,0,0.095,0,0,0.0,0,0
+allsvenskan,1256237,Diego García,24,5,10,2,0.762,7,1,0.583,0,0
+allsvenskan,1262823,Ibrahim Buhari,1,0,1,0,0.076,1,0,0.076,0,0
+allsvenskan,1268432,Obilor Denzel Okeke,12,1,0,0,0.0,1,0,0.028,0,0
+allsvenskan,1268849,Gustav Lundgren,4,3,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1269208,Erko Tõugjas,6,0,3,0,0.324,4,0,0.393,0,0
+allsvenskan,1269793,Montader Madjed,107,9,0,0,0.0,20,1,0.752,1,0
+allsvenskan,1270018,Miska Ylitolva,9,0,2,0,0.277,2,0,0.071,0,0
+allsvenskan,1272349,Elliot Stroud,22,3,0,0,0.0,3,1,0.197,0,0
+allsvenskan,1276180,Viktor Ekblom,15,4,4,1,0.501,5,0,0.505,0,0
+allsvenskan,1276931,Markus Haaland,2,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1276969,Samuel Salter,53,6,15,2,2.065,6,0,1.402,0,0
+allsvenskan,1278686,Lucas Assadi,14,0,0,0,0.0,4,0,0.163,0,0
+allsvenskan,1280260,Bo Åsulv Hegland,71,11,2,1,0.352,16,0,0.712,0,0
+allsvenskan,1285706,Abdullah Iqbal,8,0,5,0,0.36,7,0,0.681,0,0
+allsvenskan,1288276,Charles Sagoe Jr.,58,3,0,0,0.0,12,0,0.535,0,0
+allsvenskan,1289105,Emmanuel Ekong,4,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1289119,Robin Frej,13,1,6,1,1.107,10,1,1.382,0,0
+allsvenskan,1289176,Aleksander Damnjanovic Nilsson,5,0,1,0,0.018,2,0,0.151,0,0
+allsvenskan,1290433,Sanders Ngabo,6,0,0,0,0.0,1,0,0.102,0,0
+allsvenskan,1298672,Sebastian Lagerlund,12,2,5,1,0.437,9,2,0.815,1,0
+allsvenskan,1308893,Ahmad Faqa,5,0,4,0,0.577,4,0,0.577,0,0
+allsvenskan,1311389,Lucas Sibelius,2,0,0,0,0.0,1,0,0.077,0,0
+allsvenskan,1315253,Herman Magnusson,17,1,3,0,0.328,10,1,0.653,0,0
+allsvenskan,1316353,Gustav Friberg,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1317576,Frank Junior Adjei,62,3,0,0,0.0,12,2,0.331,2,0
+allsvenskan,1317611,Otto Rosengren,49,3,3,1,0.514,6,1,0.419,0,0
+allsvenskan,1332214,Elias Barsoum,16,0,0,0,0.0,3,0,0.084,0,0
+allsvenskan,1332456,Gustav Lindgren,62,14,12,0,2.468,6,1,0.869,1,0
+allsvenskan,1333335,Andreas Troelsen,14,3,8,2,0.879,12,2,1.066,1,0
+allsvenskan,1338068,Alexander Almqvist,2,0,2,0,0.046,2,0,0.046,0,0
+allsvenskan,1338073,Wilmer Odefalk,16,3,1,0,0.128,3,0,0.244,0,0
+allsvenskan,1338075,Ludwig Malachowski Thorell,8,1,1,0,0.038,2,0,0.054,0,0
+allsvenskan,1338078,Fredrik Nissen,2,0,0,0,0.0,1,0,0.075,0,0
+allsvenskan,1338865,Max Andersson,29,5,7,0,1.127,4,0,0.52,0,0
+allsvenskan,1339134,Hussein Carneil,87,4,2,0,0.226,18,1,0.883,1,0
+allsvenskan,1339280,Jens Magnusson,35,4,1,0,0.19,4,0,0.33,0,0
+allsvenskan,1339591,Alexander Simmelhack,25,3,9,1,0.694,3,0,0.317,0,0
+allsvenskan,1339608,Oskar Ågren,4,0,1,0,0.102,4,0,0.232,0,0
+allsvenskan,1340848,Olle Samuelsson,4,0,1,0,0.023,1,0,0.023,0,0
+allsvenskan,1347687,David Obou,1,0,1,0,0.094,0,0,0.0,0,0
+allsvenskan,1350891,Max Larsson,18,0,2,0,0.162,9,0,0.51,0,0
+allsvenskan,1351062,William Hofvander,50,3,0,0,0.0,11,1,1.601,1,0
+allsvenskan,1351066,Markus Karlsson,20,1,1,0,0.105,4,0,0.181,0,0
+allsvenskan,1351077,Leon Hien,5,0,1,0,0.052,1,0,0.146,0,0
+allsvenskan,1351611,Adrián Helm,3,1,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1352102,Liam Andersson,3,1,1,1,0.327,0,0,0.0,0,0
+allsvenskan,1352492,Abdihakin Ali,21,1,0,0,0.0,4,0,0.12,0,0
+allsvenskan,1352548,Lukas Bergquist,4,0,0,0,0.0,1,0,0.03,0,0
+allsvenskan,1362426,Marius Söderbäck,35,2,1,0,0.041,8,0,0.4,0,0
+allsvenskan,1363108,Bork Classønn Bang-Kittilsen,6,0,0,0,0.0,1,0,0.101,0,0
+allsvenskan,1368196,Victor Svensson,31,3,9,0,0.781,11,0,0.744,0,0
+allsvenskan,1371772,Matteo de Brienne,22,0,1,0,0.065,5,0,0.134,0,0
+allsvenskan,1373211,Mikkel Ladefoged,34,9,15,5,2.79,8,4,1.467,4,0
+allsvenskan,1374586,Karl Gunnarsson,28,2,3,0,0.186,2,1,0.114,0,0
+allsvenskan,1375619,Anes Čardaklija,5,2,4,2,0.68,5,2,0.843,2,0
+allsvenskan,1375633,Malte Frejd Pålsson,8,0,4,0,0.419,7,0,0.537,0,0
+allsvenskan,1379198,Linus Carlstrand,36,5,3,0,0.35,0,0,0.0,0,0
+allsvenskan,1382196,Tobias Lauritsen,3,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1386078,Isak Bjerkebo,97,15,0,0,0.0,16,2,0.896,1,0
+allsvenskan,1388225,Victor Andersson,15,2,2,1,0.125,1,0,0.057,0,0
+allsvenskan,1390339,Kenan Busuladžić,11,2,0,0,0.0,3,1,0.449,1,0
+allsvenskan,1391009,Noah Åstrand John,6,0,3,0,0.071,1,0,0.023,0,0
+allsvenskan,1395204,Saidou Alioum,15,0,1,0,0.015,5,0,0.114,0,0
+allsvenskan,1395920,Kaare Barslund,17,1,4,1,0.499,4,0,0.169,0,0
+allsvenskan,1397566,Taha Ayari,21,2,2,0,0.145,4,0,0.39,0,0
+allsvenskan,1398486,Waylon Renecke,5,1,3,1,0.484,3,1,0.484,1,0
+allsvenskan,1398822,Felix Eriksson,24,2,0,0,0.0,7,0,0.223,0,0
+allsvenskan,1398841,Rony Jansson,10,3,0,0,0.0,2,0,0.078,0,0
+allsvenskan,1399218,Robbie Ure,45,15,6,0,0.698,6,1,1.387,0,0
+allsvenskan,1401596,Lukas Björklund,21,3,5,1,1.429,7,1,1.051,1,0
+allsvenskan,1401702,Mattias Hellisdal,9,1,1,0,0.102,3,1,0.272,0,1
+allsvenskan,1406376,Róbert Thorkelsson,45,4,2,0,0.512,9,1,0.563,0,0
+allsvenskan,1410095,Amin Boudri,12,0,0,0,0.0,2,0,0.103,0,0
+allsvenskan,1410905,Teo Helge,3,0,0,0,0.0,1,0,0.011,0,0
+allsvenskan,1413857,Jonathan Esenga,1,0,0,0,0.0,1,0,0.082,0,0
+allsvenskan,1418037,Mamadou Diagne,27,1,0,0,0.0,4,0,0.062,0,0
+allsvenskan,1424360,Andrej Djuric,19,1,14,1,0.773,16,1,0.833,1,0
+allsvenskan,1425101,Silas Andersen,18,3,7,1,1.652,9,0,1.746,0,0
+allsvenskan,1429600,Pontus Dahbo,7,0,1,0,0.028,0,0,0.0,0,0
+allsvenskan,1436612,Marcus Baggesen,13,2,1,0,0.117,4,0,0.141,0,0
+allsvenskan,1437452,Peter Langhoff,2,0,0,0,0.0,1,0,0.054,0,0
+allsvenskan,1441741,Rasmus Niklasson Petrovic,56,4,6,0,0.671,11,0,0.884,0,0
+allsvenskan,1441847,Filip Beckman,17,0,13,0,1.122,14,0,1.318,0,0
+allsvenskan,1441945,August Ljungberg,7,1,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1442466,Anton Kurochkin,26,4,0,0,0.0,1,0,0.012,0,0
+allsvenskan,1445667,Wilmer Olofsson,4,0,3,0,0.191,3,0,0.111,0,0
+allsvenskan,1447955,Daníel Guðjohnsen,21,1,9,0,1.073,5,0,0.416,0,0
+allsvenskan,1448374,Jesper Uneken,12,1,8,1,1.595,2,1,0.772,0,0
+allsvenskan,1455677,Matias Siltanen,18,1,0,0,0.0,2,0,0.081,0,0
+allsvenskan,1455689,Kasper Paananen,11,1,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1457563,Robin Wendin Thomasson,11,1,0,0,0.0,2,0,0.122,0,0
+allsvenskan,1457650,Philip Bonde,17,2,8,2,0.651,13,2,1.199,2,0
+allsvenskan,1457652,Jonathan Karlsson,17,1,1,0,0.023,4,0,0.201,0,0
+allsvenskan,1457829,Jordan Simpson,6,0,4,0,0.619,6,0,1.244,0,0
+allsvenskan,1457840,Benjamin Laturnus,9,1,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1457847,Victor Ekström,4,1,0,0,0.0,3,1,0.353,1,0
+allsvenskan,1478089,Gottfrid Rapp,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1478259,Mohamed Derbali,4,0,1,0,0.007,1,0,0.007,0,0
+allsvenskan,1481881,Evans Botchway,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1485532,Adrian Svanbäck,73,8,12,3,2.147,11,1,1.276,1,0
+allsvenskan,1499811,Tiago Coimbra,4,0,3,0,0.278,2,0,0.255,0,0
+allsvenskan,1500991,Max Nielsen,13,0,1,0,0.156,6,0,0.327,0,0
+allsvenskan,1504337,Elton Hedström,3,0,0,0,0.0,1,0,0.327,0,0
+allsvenskan,1504551,Adrian Skogmar,25,4,0,0,0.0,9,0,0.361,0,0
+allsvenskan,1505429,Marcus Rafferty,22,2,2,0,0.193,4,0,0.297,0,0
+allsvenskan,1508446,Måns Isaksson,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1510152,Mohamed Soumah,12,4,7,2,1.475,11,4,2.548,4,0
+allsvenskan,1513663,Sebastian Clemmensen,36,3,1,0,0.038,12,2,0.932,1,0
+allsvenskan,1520212,Michael Parker,7,0,1,0,0.047,1,0,0.047,0,0
+allsvenskan,1522405,Nassef Chourak,30,0,0,0,0.0,2,0,0.213,0,0
+allsvenskan,1524627,Vilmer Tyrén,31,4,5,0,0.753,3,0,0.417,0,0
+allsvenskan,1526772,Hampus Skoglund,12,0,0,0,0.0,1,0,0.026,0,0
+allsvenskan,1526779,Axel Kouame,36,6,3,0,0.764,7,0,0.472,0,0
+allsvenskan,1526793,Nikolai Skuseth,6,0,4,0,0.306,3,0,0.291,0,0
+allsvenskan,1541228,Abdul Abdulmalik,5,0,0,0,0.0,1,0,0.033,0,0
+allsvenskan,1578134,Oliver Hagen,8,0,1,0,0.029,1,0,0.058,0,0
+allsvenskan,1586415,Ludvig Tidstrand,7,0,2,0,0.216,3,0,0.264,0,0
+allsvenskan,1592637,Axel Taonsa,81,11,14,1,1.27,14,1,1.059,1,0
+allsvenskan,1603025,Rockson Yeboah,9,2,2,1,0.148,6,2,0.364,1,0
+allsvenskan,1603512,Matthias Nartey,6,1,0,0,0.0,2,0,0.08,0,0
+allsvenskan,1611469,Benjamin Brantlind,10,1,1,0,0.384,3,0,0.126,0,0
+allsvenskan,1612310,Abdoulie Manneh,33,2,4,1,0.646,6,0,1.071,0,0
+allsvenskan,1612545,Charlie Nildén,8,0,0,0,0.0,2,0,0.035,0,0
+allsvenskan,1612758,Mohamed Bawa,4,0,0,0,0.0,1,0,0.035,0,0
+allsvenskan,1612777,Zakarias Råvik,1,0,1,0,0.124,1,0,0.124,0,0
+allsvenskan,1622312,Blessing Asuman,5,0,0,0,0.0,1,0,0.01,0,0
+allsvenskan,1623779,Bleon Kurtulus,5,1,4,1,0.277,5,1,0.397,1,0
+allsvenskan,1624587,Jeremy Agbonifo,9,1,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1624639,Oscar Sjöstrand,24,1,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1625484,Oscar Steinke Brånby,3,0,0,0,0.0,1,0,0.064,0,0
+allsvenskan,1627236,Owen Parker-Price,13,0,0,0,0.0,2,0,0.071,0,0
+allsvenskan,1637613,Noah Tolf,18,1,0,0,0.0,7,0,0.228,0,0
+allsvenskan,1640205,Kamilcan Sever,24,3,5,0,0.289,3,1,0.756,0,0
+allsvenskan,1642379,Linus Järeteg,5,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1649662,Christ Wawa,3,1,0,0,0.0,1,0,0.068,0,0
+allsvenskan,1654018,Neo Jönsson,32,2,4,0,0.363,9,0,0.533,0,0
+allsvenskan,1656196,Issaka Seidu,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1665782,Leo Östman,49,11,21,2,2.409,14,2,1.32,1,0
+allsvenskan,1670054,Shalom Ekong,11,1,3,0,0.174,0,0,0.0,0,0
+allsvenskan,1670917,Leonardo Caspari Bark,3,0,0,0,0.0,1,0,0.014,0,0
+allsvenskan,1670920,Frode Aronsson,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1675383,Åke Andersson,2,0,0,0,0.0,1,0,0.045,0,0
+allsvenskan,1676682,Stanley Wilson,8,0,0,0,0.0,3,0,0.076,0,0
+allsvenskan,1681811,Rufai Mohammed,8,0,2,0,0.109,4,0,0.643,0,0
+allsvenskan,1685232,Romeo Leandersson,2,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1686036,Momoh Kamara,56,6,0,0,0.0,6,0,0.247,0,0
+allsvenskan,1688640,Filip Öhman,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1693540,Wilson Uhrström,11,0,0,0,0.0,1,0,0.076,0,0
+allsvenskan,1697410,Christos Almyras,16,1,2,0,0.17,6,1,0.604,0,0
+allsvenskan,1698157,Ahmed Saeed,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1710215,Samba Diatara,9,1,0,0,0.0,4,1,0.36,1,0
+allsvenskan,1711399,Elohim Kaboré,6,0,1,0,0.192,1,0,0.192,0,0
+allsvenskan,1711401,Charlie Pavey,5,1,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1717175,Charlie Rosenqvist,37,8,6,2,0.974,6,0,0.208,0,0
+allsvenskan,1717488,Ludvig Arvidsson,32,2,6,0,0.478,6,0,0.573,0,0
+allsvenskan,1717492,Oskar Cotton,3,0,1,0,0.062,3,0,0.326,0,0
+allsvenskan,1717493,Sion Oppong,14,2,1,0,0.374,2,0,0.077,0,0
+allsvenskan,1718165,Harry Hilvenius,5,1,3,1,0.069,5,1,0.18,1,0
+allsvenskan,1722832,Jovan Milosavljević,27,2,5,0,0.25,7,1,0.539,1,0
+allsvenskan,1724534,Alfons Borén,9,1,0,0,0.0,1,0,0.013,0,0
+allsvenskan,1727684,Victor Okeke,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1735114,Melvin Ljungqvist,1,0,0,0,0.0,1,0,0.065,0,0
+allsvenskan,1735287,Jack Tagesson,4,0,2,0,0.193,3,0,0.212,0,0
+allsvenskan,1735292,Odera Adindu,12,1,0,0,0.0,1,0,0.092,0,0
+allsvenskan,1735388,David Isso,16,1,4,0,0.488,5,0,0.655,0,0
+allsvenskan,1741096,Anton Höög,16,1,4,0,0.407,3,0,0.379,0,0
+allsvenskan,1746619,Olle Lindberg,9,3,2,2,0.313,1,0,0.031,0,0
+allsvenskan,1755781,Oliver Kapsimalis,18,0,2,0,0.227,3,0,0.072,0,0
+allsvenskan,1756960,Alexander Andersson,3,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1760369,Malte Persson,18,1,9,0,1.195,4,0,0.92,0,0
+allsvenskan,1762523,Kevin Filling,22,2,2,0,0.24,1,0,0.169,0,0
+allsvenskan,1779410,Yannick Geiger,10,1,0,0,0.0,3,0,0.127,0,0
+allsvenskan,1779576,Marvin Illary,22,1,1,0,0.055,2,0,0.106,0,0
+allsvenskan,1782168,Christian Tchouante,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1782648,Zadok Yohanna,23,2,9,1,0.84,7,0,0.396,0,0
+allsvenskan,1797845,Gideon Yiriyon,23,1,2,0,0.105,4,0,0.231,0,0
+allsvenskan,1800384,Suwaibou Kebbeh,5,0,1,0,0.087,1,0,0.087,0,0
+allsvenskan,1801948,Marlon Ebietomere,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1810204,Alexander Lindgren,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1821776,Atle Wahlund,2,0,1,0,0.038,2,0,0.108,0,0
+allsvenskan,1837419,Theodor Lundbergh,10,0,3,0,0.158,4,0,0.213,0,0
+allsvenskan,1842865,Sixten Gustafsson,20,5,3,1,0.358,6,1,1.284,0,0
+allsvenskan,1845771,Rasmus Bergvall,4,0,1,0,0.051,2,0,0.059,0,0
+allsvenskan,1896449,Olle Leonardsson,2,0,0,0,0.0,1,0,0.525,0,0
+allsvenskan,1910017,Leo Radakovic,2,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,1910671,Abdoulaye Doumbia,37,2,3,0,0.091,14,1,0.874,1,0
+allsvenskan,1915651,Bonaventure Lendambi,16,2,7,2,0.678,8,2,0.747,0,0
+allsvenskan,1918685,Simon Joergensen,16,0,0,0,0.0,3,0,0.138,0,0
+allsvenskan,1938364,Bidemi Amole,4,0,0,0,0.0,1,0,0.023,0,0
+allsvenskan,1947031,Oliver Maansson,15,0,1,0,0.013,5,0,0.246,0,0
+allsvenskan,2026558,Amadeus Sundgren,1,0,0,0,0.0,0,0,0.0,0,0
+allsvenskan,2026561,Ossian Nordvall,1,0,0,0,0.0,1,0,0.07,0,0
+allsvenskan,2070380,Bamir Sadiku,1,1,0,0,0.0,0,0,0.0,0,0
+allsvenskan,2076683,Isaac Assibu,8,0,1,0,0.181,0,0,0.0,0,0
+allsvenskan,2130645,Karim Boutera,12,0,6,0,0.431,1,0,0.073,0,0
+allsvenskan,2363618,Amara Camara,9,1,1,0,0.141,2,0,0.192,0,0
+allsvenskan,2471550,Lucas Hellstadius,1,0,0,0,0.0,1,0,0.048,0,0
+eliteserien,28115,Ruben Yttergård Jenssen,14,2,0,0,0.0,1,0,0.091,0,0
+eliteserien,29209,Magnus Retsius Grødem,24,6,7,1,0.921,3,0,0.335,0,0
+eliteserien,97323,Jo Inge Berget,4,0,1,0,0.213,1,0,0.213,0,0
+eliteserien,120432,Fredrik Gulbrandsen,25,7,7,1,0.86,4,0,0.688,0,0
+eliteserien,157888,Simen Rafn,9,1,1,1,0.183,2,0,0.071,0,0
+eliteserien,162743,Ruben Gabrielsen,14,3,10,1,0.675,13,3,1.894,0,0
+eliteserien,168832,Thomas Lehne Olsen,53,7,14,1,0.999,14,2,2.891,1,0
+eliteserien,168890,Magnar Ødegaard,2,0,0,0,0.0,1,0,0.035,0,0
+eliteserien,171548,Håvard Nielsen,8,2,4,0,0.248,2,0,0.047,0,0
+eliteserien,171647,Jonas Svensson,11,2,1,1,0.679,2,0,0.068,0,0
+eliteserien,185389,Magnus Wolff Eikrem,10,2,0,0,0.0,2,0,0.071,0,0
+eliteserien,195955,Martin Linnes,18,1,0,0,0.0,2,0,0.057,0,0
+eliteserien,196972,Elbasan Rashani,1,0,0,0,0.0,1,0,0.034,0,0
+eliteserien,201976,Dan Peter Ulvestad,13,0,10,0,0.678,12,0,0.817,0,0
+eliteserien,203548,Eirik Schulze,45,2,14,0,1.136,14,1,2.207,1,0
+eliteserien,214123,Mats Møller Dæhli,3,0,0,0,0.0,1,0,0.014,0,0
+eliteserien,215158,Haitam Aleesami,7,1,6,1,0.785,7,1,0.85,1,0
+eliteserien,245649,Fredrik Sjølstad,3,0,2,0,0.063,3,0,0.069,0,0
+eliteserien,255626,Veton Berisha,2,2,0,0,0.0,0,0,0.0,0,0
+eliteserien,255963,Ole Kristian Selnæs,13,2,4,0,0.492,8,1,0.838,1,0
+eliteserien,279191,Zlatko Tripic,42,8,1,0,0.073,9,0,0.484,0,0
+eliteserien,306987,Zymer Bytyqi,15,2,0,0,0.0,3,0,0.08,0,0
+eliteserien,310763,Ulrik Saltnes,14,0,6,0,1.038,5,0,0.456,0,0
+eliteserien,310765,Marius Lode,1,0,0,0,0.0,1,0,0.071,0,0
+eliteserien,313128,Kristoffer Haugen,18,4,6,1,0.869,12,4,1.747,4,0
+eliteserien,313814,Anders Trondsen,6,1,0,0,0.0,3,1,0.259,0,1
+eliteserien,313821,Bjørn Inge Utvik,28,0,21,0,1.561,23,0,2.083,0,0
+eliteserien,313825,Bård Finne,29,6,3,0,0.47,8,1,0.593,1,0
+eliteserien,352402,Menno Koch,4,0,4,0,1.143,4,0,1.143,0,0
+eliteserien,359367,Ghayas Zahid,7,0,0,0,0.0,1,0,0.028,0,0
+eliteserien,375712,Eirik Hestad,26,8,2,0,0.158,4,1,0.508,0,0
+eliteserien,375732,Iver Fossum,16,3,4,0,0.646,7,0,0.481,0,0
+eliteserien,429581,Ulrik Yttergård Jenssen,2,0,1,0,0.213,2,0,0.252,0,0
+eliteserien,440313,Henrik Rørvik Bjørdal,50,4,14,2,1.134,15,2,1.065,1,0
+eliteserien,440315,Håkon Lorentzen,43,4,13,1,1.263,14,0,1.282,0,0
+eliteserien,440647,Sander Svendsen,21,2,2,0,0.19,2,0,0.136,0,0
+eliteserien,441616,Fredrik Mani Pålerud,1,0,0,0,0.0,1,0,0.022,0,0
+eliteserien,441622,Ivan Näsberg,12,1,4,0,0.213,9,1,1.041,1,0
+eliteserien,444485,Thore Pedersen,1,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,457164,Vebjørn Hoff,6,1,0,0,0.0,4,1,0.964,1,0
+eliteserien,457224,Robin Rasch,22,1,2,0,0.046,8,0,0.41,0,0
+eliteserien,486921,Espen Garnås,2,0,2,0,0.284,2,0,0.284,0,0
+eliteserien,493159,Stefano Holmquist Vecchia,3,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,520171,John Olav Norheim,14,2,8,0,1.194,8,2,1.232,2,0
+eliteserien,530635,Patrick Berg,64,3,0,0,0.0,22,1,1.283,1,0
+eliteserien,530659,Petter Strand,24,2,5,0,0.278,6,0,0.441,0,0
+eliteserien,532090,Sondre Sørli,50,7,3,0,0.438,5,1,0.485,0,1
+eliteserien,532105,Kristoffer Nessø,15,0,1,0,0.06,1,0,0.064,0,0
+eliteserien,532947,Vetle Dragsnes,6,1,0,0,0.0,2,0,0.07,0,0
+eliteserien,533370,Kristian Eriksen,39,6,10,3,1.7,13,1,2.06,1,0
+eliteserien,534764,Ylldren Ibrahimaj,25,0,2,0,0.542,3,0,0.399,0,0
+eliteserien,535466,Sigurd Rosted,13,0,8,0,0.897,10,0,1.155,0,0
+eliteserien,536981,Vidar Ari Jónsson,9,0,1,0,0.109,0,0,0.0,0,0
+eliteserien,537194,Aslak Fonn Witry,26,3,1,0,0.632,6,0,0.232,0,0
+eliteserien,537936,Johannes Nuñez,18,2,1,0,0.116,3,0,0.247,0,0
+eliteserien,538279,Sondre Sørløkk,25,1,8,0,1.149,8,0,1.176,0,0
+eliteserien,538580,Sondre Bjørshol,8,1,5,1,0.711,4,1,0.701,0,0
+eliteserien,538644,Joachim Soltvedt,42,4,1,0,0.009,13,3,1.0,1,1
+eliteserien,540929,Jostein Gundersen,6,0,2,0,0.195,5,0,0.471,0,0
+eliteserien,540975,Sondre Brunstad Fet,36,4,7,0,0.816,5,1,0.69,1,0
+eliteserien,544208,Eirik Haugan,7,0,4,0,0.497,4,0,0.56,0,0
+eliteserien,557587,Dino Islamovic,17,2,3,0,1.68,6,0,0.48,0,0
+eliteserien,601990,Fredrik Pallesen Knudsen,16,1,13,1,0.981,14,1,1.223,0,0
+eliteserien,614516,Eirik Wichne,10,1,0,0,0.0,4,0,0.36,0,0
+eliteserien,615292,Andreas Helmersen,62,15,24,2,3.606,14,1,2.094,0,0
+eliteserien,627559,Eric Kitolano,11,2,0,0,0.0,1,0,0.062,0,0
+eliteserien,630228,Fredrik André Bjørkan,19,3,5,0,0.666,5,2,0.452,2,0
+eliteserien,630249,Mohamed Ofkir,18,6,2,2,0.669,2,0,0.057,0,0
+eliteserien,630258,Tobias Hammer Svendsen,11,1,1,0,0.102,3,0,0.21,0,0
+eliteserien,630280,Erlend Dahl Reitan,16,2,4,1,0.73,6,1,0.827,1,0
+eliteserien,630288,Philip Sandvik Aukland,2,0,2,0,0.108,2,0,0.108,0,0
+eliteserien,630289,Erlend Segberg,23,4,8,1,0.844,9,1,0.85,1,0
+eliteserien,630365,Simen Hestnes,10,1,2,1,0.75,3,0,0.164,0,0
+eliteserien,630366,Niklas Castro,31,2,0,0,0.0,2,0,0.089,0,0
+eliteserien,632870,Håkon Evjen,18,5,2,0,0.431,3,1,0.337,0,0
+eliteserien,632875,Håkon Hoseth,25,5,3,0,0.328,6,0,0.139,0,0
+eliteserien,632885,Felix Horn Myhre,14,2,3,0,0.319,2,0,0.287,0,0
+eliteserien,633094,Jesper Daland,3,0,1,0,0.077,3,0,0.231,0,0
+eliteserien,633572,David Hickson Gyedu,10,0,0,0,0.0,2,0,0.051,0,0
+eliteserien,635465,Morten Bjørlo,11,2,0,0,0.0,7,0,0.322,0,0
+eliteserien,635743,Kolbeinn Finnsson,15,0,0,0,0.0,6,0,0.288,0,0
+eliteserien,646621,Markus Johnsgård,23,2,9,1,0.903,2,0,0.152,0,0
+eliteserien,656886,Mathias Kristensen,1,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,659281,Alexander Munksgaard,7,0,0,0,0.0,1,0,0.066,0,0
+eliteserien,662946,Snorre Nilsen,17,2,10,1,1.461,7,1,1.078,1,0
+eliteserien,664223,Luc Mares,13,1,0,0,0.0,3,0,0.182,0,0
+eliteserien,683355,Sævar Atli Magnusson,11,0,1,0,0.105,1,0,0.097,0,0
+eliteserien,690289,Halldor Stenevik,7,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,723475,Mikael Ugland,24,1,0,0,0.0,7,0,0.255,0,0
+eliteserien,736684,Daniel Eid,18,2,1,0,0.1,2,0,0.139,0,0
+eliteserien,736686,Eirik Saunes,7,0,0,0,0.0,1,0,0.126,0,0
+eliteserien,737058,Sander Moen Foss,7,1,3,1,0.247,6,1,0.474,1,0
+eliteserien,737084,Samuel Leach Holm,23,3,0,0,0.0,9,2,0.584,1,1
+eliteserien,737091,Martin Tangen Vinjor,25,0,2,0,0.155,5,0,0.317,0,0
+eliteserien,738046,Jacob Lungi Sørensen,15,0,4,0,0.268,7,0,0.373,0,0
+eliteserien,739727,Tore André Sørås,11,0,1,0,0.297,3,0,0.165,0,0
+eliteserien,739812,Simen Bolkan Nordli,23,4,1,0,0.034,6,0,0.239,0,0
+eliteserien,740976,Sander Erik Kartum,10,0,0,0,0.0,2,0,0.053,0,0
+eliteserien,741397,Jens Petter Hauge,50,8,2,1,0.33,10,0,0.456,0,0
+eliteserien,741418,Henrik Udahl,50,8,15,1,2.509,6,1,0.897,1,0
+eliteserien,741429,Olaus Jair Skarsem,23,3,0,0,0.0,7,0,0.383,0,0
+eliteserien,741561,Erik Botheim,40,6,18,3,1.899,11,1,1.321,1,0
+eliteserien,743080,Tobias Borchgrevink Børkeeiet,4,1,2,1,0.315,3,1,0.354,1,0
+eliteserien,768821,Lucas Ravn-Haren,77,12,1,0,0.059,14,0,1.072,0,0
+eliteserien,773750,Jesper Isaksen,16,1,12,0,1.03,8,1,1.054,1,0
+eliteserien,791597,Vá,40,8,6,1,1.129,9,1,1.652,1,0
+eliteserien,836689,Birk Risa,6,0,2,0,0.201,5,0,0.364,0,0
+eliteserien,837066,Ola Brynhildsen,43,5,7,0,0.946,2,0,0.682,0,0
+eliteserien,837334,Lars Olden Larsen,37,3,10,1,1.235,9,0,0.423,0,0
+eliteserien,839973,Ulrik Fredriksen,18,1,12,1,1.648,12,0,1.224,0,0
+eliteserien,841973,Vegard Østraat Erlien,6,1,4,1,1.088,1,0,0.135,0,0
+eliteserien,842246,Jens Husebø,8,0,5,0,0.306,7,0,0.37,0,0
+eliteserien,842247,Adrian Pereira,24,2,7,1,0.483,15,2,0.986,2,0
+eliteserien,842658,Sebastian Jarl,9,3,1,0,0.074,6,3,1.518,3,0
+eliteserien,842682,Markus Seehusen Karlsbakk,29,4,0,0,0.0,5,0,0.293,0,0
+eliteserien,843274,Oscar Forsmo Kapskarmo,18,4,10,1,1.572,2,1,0.232,1,0
+eliteserien,843275,Stian Kristiansen,5,1,3,1,0.39,4,1,0.433,1,0
+eliteserien,843658,Carl Lange,51,6,1,0,0.062,13,0,0.7,0,0
+eliteserien,847591,Kevin Tshiembe,4,0,4,0,0.253,3,0,0.172,0,0
+eliteserien,848345,Joe Bell,13,0,0,0,0.0,5,0,0.141,0,0
+eliteserien,848951,Emil Konradsen Ceïde,60,7,0,0,0.0,8,1,0.239,0,0
+eliteserien,848952,Mikkel Konradsen Ceïde,3,0,2,0,0.329,3,0,0.52,0,0
+eliteserien,856936,Kristall Ingason,34,10,0,0,0.0,4,1,0.654,1,0
+eliteserien,872968,Rabbi Matondo,1,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,873236,Jón Thorsteinsson,19,2,2,1,0.933,8,1,0.868,0,1
+eliteserien,876446,Bilal Njie,36,9,8,2,1.297,3,0,0.51,0,0
+eliteserien,889167,Lars Mogstad Ranger,37,2,10,1,1.121,15,1,1.553,1,0
+eliteserien,902675,Joshua Kitolano,5,2,1,0,0.106,0,0,0.0,0,0
+eliteserien,911592,Xander Lambrix,6,0,4,0,0.336,6,0,0.566,0,0
+eliteserien,917774,Odin Lurås Bjørtuft,24,0,15,0,1.736,19,0,2.282,0,0
+eliteserien,932224,Brage Skaret,5,0,3,0,0.259,4,0,0.38,0,0
+eliteserien,934688,Fredrik Tobias Berglie,4,1,4,1,0.633,4,1,0.633,0,0
+eliteserien,934960,Kasper Waarts Høgh,35,7,14,1,2.016,4,1,0.56,1,0
+eliteserien,935100,Vetle Skjærvik,13,1,5,0,0.426,9,1,1.668,1,0
+eliteserien,935392,Anders Bærtelsen,7,0,4,0,0.287,4,0,0.287,0,0
+eliteserien,935515,Casper Øyvann,2,0,1,0,0.065,2,0,0.152,0,0
+eliteserien,935552,Magnus Westergaard,27,1,6,0,0.287,7,0,0.519,0,0
+eliteserien,935584,Altin Ujkani,4,1,0,0,0.0,2,1,0.021,1,0
+eliteserien,935956,Håkon Butli Hammer,11,0,1,0,0.078,1,0,0.032,0,0
+eliteserien,936341,Solomon Owusu,8,2,0,0,0.0,4,0,0.141,0,0
+eliteserien,936441,Ilir Kukleci,3,0,1,0,0.041,2,0,0.126,0,0
+eliteserien,937004,David Snær Johannsson,20,0,6,0,0.53,3,0,0.158,0,0
+eliteserien,937340,Fredrik Kristensen Dahl,3,0,2,0,0.417,1,0,0.184,0,0
+eliteserien,937834,Elias Hagen,44,4,3,0,0.559,15,0,1.11,0,0
+eliteserien,938023,Yaw Paintsil,7,0,1,0,0.494,3,0,0.545,0,0
+eliteserien,938028,Jakob Maslø Dunsby,60,3,6,0,0.586,4,0,0.308,0,0
+eliteserien,940963,Ulrik Mathisen,26,2,10,0,1.169,10,0,0.87,0,0
+eliteserien,942032,Santeri Väänänen,1,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,942362,Leo Cornic,28,0,4,0,0.778,12,0,1.254,0,0
+eliteserien,948063,Emil Engqvist,6,0,2,0,0.586,6,0,0.925,0,0
+eliteserien,949273,Jacob Steen Christensen,5,0,1,0,0.151,4,0,0.552,0,0
+eliteserien,952249,Peter Reinhardsen,18,0,5,0,0.608,4,0,0.171,0,0
+eliteserien,955759,Peter Christiansen,86,20,15,2,3.0,17,2,2.747,1,0
+eliteserien,957130,Jonas Søgaard Mortensen,8,1,1,0,0.092,2,0,0.112,0,0
+eliteserien,961340,Elias Sørensen,14,1,1,0,0.036,2,1,0.917,0,0
+eliteserien,962131,Caleb Zady Sery,34,3,0,0,0.0,4,0,0.16,0,0
+eliteserien,962390,Dávid Duris,17,1,0,0,0.0,2,0,0.066,0,0
+eliteserien,962795,Emil Breivik,53,10,9,0,0.569,12,1,1.192,0,0
+eliteserien,964535,Kristoffer Askildsen,39,5,4,1,0.542,10,2,0.557,1,1
+eliteserien,965796,Sander Mørk,35,2,3,0,0.196,5,0,0.212,0,0
+eliteserien,1016606,Filip Ottosson,4,0,0,0,0.0,1,0,0.012,0,0
+eliteserien,1019527,Herman Haugen,8,0,2,0,0.305,0,0,0.0,0,0
+eliteserien,1024164,Sander Sjökvist,14,0,0,0,0.0,9,0,0.312,0,0
+eliteserien,1029026,Gianni Stensness,35,6,26,5,4.394,32,6,4.929,5,0
+eliteserien,1034997,Odin Thiago Holm,4,0,1,0,0.041,0,0,0.0,0,0
+eliteserien,1035207,Max Normann Williamsen,5,0,3,0,0.182,4,0,0.299,0,0
+eliteserien,1037037,Isak Dybvik Määttä,22,1,2,0,0.643,5,0,0.875,0,0
+eliteserien,1042511,Aimar Sher,23,1,0,0,0.0,11,1,0.672,0,0
+eliteserien,1047036,Teodor Berg Haltvik,16,4,3,1,0.689,4,1,0.234,0,0
+eliteserien,1047489,Jonas Lange Hjorth,20,1,0,0,0.0,4,0,0.248,0,0
+eliteserien,1047528,Aaron Kiil Olsen,10,1,6,0,0.413,10,1,1.289,1,0
+eliteserien,1047922,Mathias Grundetjern,62,7,21,1,2.212,10,0,1.08,0,0
+eliteserien,1048395,Isak Gabriel Skotheim,19,1,3,0,0.287,4,1,0.373,0,0
+eliteserien,1048603,Marius Andresen,17,1,6,1,0.401,8,1,0.653,1,0
+eliteserien,1049395,Sturla Ottesen,15,0,7,0,0.483,8,0,0.477,0,0
+eliteserien,1049398,Ole Christian Sæter,27,3,8,0,0.955,5,0,0.342,0,0
+eliteserien,1049665,Joel Mvuka,4,1,0,0,0.0,0,0,0.0,0,0
+eliteserien,1050658,Jakob Nyland Ørsahl,7,1,0,0,0.0,3,0,0.132,0,0
+eliteserien,1069826,Romano Postema,5,0,3,0,0.535,2,0,0.371,0,0
+eliteserien,1069934,Bryan Solhaug Fiabema,13,3,4,0,0.163,4,0,0.163,0,0
+eliteserien,1073446,Evangelos Patoulidis,57,8,1,0,0.017,8,1,0.447,1,0
+eliteserien,1078375,Markus Soomets,4,0,0,0,0.0,3,0,0.089,0,0
+eliteserien,1081684,Marius Elvius,10,2,2,0,0.313,3,0,0.719,0,0
+eliteserien,1083890,Neraysho Kasanwirjo,8,0,0,0,0.0,2,0,0.133,0,0
+eliteserien,1083974,Ólafur Gudmundsson,6,0,3,0,0.239,5,0,0.313,0,0
+eliteserien,1086551,Ole Blomberg,41,11,6,2,1.517,9,0,0.987,0,0
+eliteserien,1087476,Mathias Kjølø,14,0,0,0,0.0,1,0,0.047,0,0
+eliteserien,1088860,Eggert Gudmundsson,10,1,0,0,0.0,1,0,0.04,0,0
+eliteserien,1099476,Daniel Seland Karlsbakk,70,9,20,0,2.255,8,0,0.742,0,0
+eliteserien,1104342,Tom Strannegård,14,2,1,0,0.223,2,0,0.05,0,0
+eliteserien,1110550,Henrik Falchener,13,2,10,1,1.329,11,2,1.653,2,0
+eliteserien,1126421,Magnus Bech Riisnæs,2,0,0,0,0.0,1,0,0.058,0,0
+eliteserien,1126471,Claus Niyukuri,13,2,2,0,0.15,5,0,0.306,0,0
+eliteserien,1128263,Leonard Owusu,6,0,0,0,0.0,5,0,0.186,0,0
+eliteserien,1130733,Mathias Fjørtoft Løvik,4,0,1,0,0.09,1,0,0.04,0,0
+eliteserien,1136261,Patrick Metcalfe,14,2,1,0,0.044,7,1,0.379,1,0
+eliteserien,1136641,Fredrik Holmé,17,3,9,2,1.27,15,3,2.292,2,0
+eliteserien,1136680,Isak Helstad Amundsen,7,0,6,0,0.608,5,0,0.586,0,0
+eliteserien,1145004,Jacob Blixt Flaten,1,0,0,0,0.0,1,0,0.06,0,0
+eliteserien,1145005,Marcus Melchior,10,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1156490,Isak Dahlqvist,9,0,0,0,0.0,1,0,0.029,0,0
+eliteserien,1156491,Noa Williams,28,1,0,0,0.0,7,1,0.748,1,0
+eliteserien,1159521,Paul Ngongo Iversen,8,2,2,0,0.148,2,0,0.148,0,0
+eliteserien,1160076,Sondre Auklend,41,1,1,0,0.372,5,0,0.23,0,0
+eliteserien,1161870,Anders Klynge,4,1,0,0,0.0,1,1,0.383,1,0
+eliteserien,1163230,Henrik Heggheim,26,10,13,4,1.592,6,1,0.678,0,0
+eliteserien,1165849,Dennis Gjengaar,12,0,0,0,0.0,3,0,0.093,0,0
+eliteserien,1166287,Frederik Elkær,18,1,0,0,0.0,6,0,0.215,0,0
+eliteserien,1169328,Fredrik Carson Pedersen,10,1,1,0,0.286,0,0,0.0,0,0
+eliteserien,1172556,Ruben Kristensen Alte,22,1,1,0,0.079,3,0,0.16,0,0
+eliteserien,1173371,Jesper Grundt,11,1,0,0,0.0,2,1,0.075,1,0
+eliteserien,1174725,Sander Christiansen,40,1,5,0,0.429,8,0,0.506,0,0
+eliteserien,1177437,Rocco Shein,14,2,1,0,0.062,4,1,0.479,0,0
+eliteserien,1178048,Nicolas Koutsakos,23,1,4,1,0.251,6,1,0.643,1,0
+eliteserien,1179695,Hilmir Mikaelsson,2,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1179879,Ian Hoffmann,2,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1183556,Johan Bakke,2,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1184783,Tomás Nemcík,9,0,2,0,0.231,9,0,1.103,0,0
+eliteserien,1186576,Noah Holm,71,9,31,3,4.112,25,1,3.343,1,0
+eliteserien,1192981,Mathias Christensen,59,12,3,1,0.565,13,1,0.526,0,1
+eliteserien,1195872,João Barros,5,0,4,0,0.669,4,0,0.669,0,0
+eliteserien,1196237,Gustav Nordh,10,0,0,0,0.0,2,0,0.164,0,0
+eliteserien,1197018,Mark Mampassi,1,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1199736,Nikolaj Möller,25,3,14,1,1.625,4,0,0.211,0,0
+eliteserien,1231588,Danilo Al Saed,6,1,0,0,0.0,0,0,0.0,0,0
+eliteserien,1231591,Anton Ekeroth,8,0,2,0,0.17,3,0,0.197,0,0
+eliteserien,1231795,David Edvardsson,18,1,0,0,0.0,5,0,0.422,0,0
+eliteserien,1232050,Steve Mvoué,23,2,0,0,0.0,8,0,0.301,0,0
+eliteserien,1232229,Denzel De Roeve,13,1,0,0,0.0,1,0,0.01,0,0
+eliteserien,1233201,Niklas Jensen Wassberg,5,0,1,0,0.028,0,0,0.0,0,0
+eliteserien,1245539,Robin Dzabic,2,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1250673,Tobias Guddal,10,0,6,0,0.751,8,0,0.889,0,0
+eliteserien,1250696,Ethan Amundsen-Day,11,1,4,1,0.389,3,1,0.362,1,0
+eliteserien,1250878,Bjørn Martin Kristensen,29,3,3,0,0.349,5,0,0.324,0,0
+eliteserien,1250882,Halvor Rødølen Opsahl,4,0,1,0,0.081,3,0,0.432,0,0
+eliteserien,1250883,Benjamin Thoresen Faraas,26,3,0,0,0.0,2,0,0.4,0,0
+eliteserien,1251332,Aksel Baran Potur,32,5,2,0,0.141,7,1,0.625,0,0
+eliteserien,1256204,Henrik Langaas Skogvold,47,0,17,0,2.067,4,0,0.303,0,0
+eliteserien,1256210,Vetle Walle Egeli,32,3,1,0,0.028,12,2,0.387,2,0
+eliteserien,1258119,Ervin Gigović,9,1,0,0,0.0,2,1,0.056,1,0
+eliteserien,1258452,Mathias Sauer,4,1,0,0,0.0,0,0,0.0,0,0
+eliteserien,1263483,Håkon Krogelien,2,0,1,0,0.251,0,0,0.0,0,0
+eliteserien,1263493,Henrik Melland,38,4,9,1,0.966,4,1,0.442,1,0
+eliteserien,1267374,Simen Kvia-Egeskog,30,9,2,1,0.767,3,0,0.196,0,0
+eliteserien,1268414,Aleksander Andresen,21,0,3,0,0.161,5,0,0.428,0,0
+eliteserien,1268426,Aleksander Hammer Kjelsen,10,0,5,0,0.505,7,0,0.638,0,0
+eliteserien,1276931,Markus Haaland,7,2,0,0,0.0,3,0,0.106,0,0
+eliteserien,1276944,Heine Gikling Bruseth,22,1,0,0,0.0,6,0,0.244,0,0
+eliteserien,1279168,Ousmane Toure,15,3,0,0,0.0,5,0,0.13,0,0
+eliteserien,1280548,Rasmus Eggen Vinge,33,3,0,0,0.0,6,0,0.284,0,0
+eliteserien,1280627,Syver Skundberg Skeide,10,1,0,0,0.0,2,0,0.183,0,0
+eliteserien,1280665,Gustav Kjølstad Nyheim,22,5,2,1,0.227,5,1,0.529,1,0
+eliteserien,1280717,Håkon Sjåtil,9,0,0,0,0.0,4,0,0.086,0,0
+eliteserien,1280719,Daniel Schneider,7,1,3,0,0.156,5,1,0.519,1,0
+eliteserien,1281021,Fredrik Sjøvold,27,4,1,0,0.113,6,1,0.264,1,0
+eliteserien,1281041,Isak Vådebu,7,1,2,0,0.215,5,1,0.584,0,0
+eliteserien,1281067,Sivert Hansen,14,0,9,0,0.861,11,0,1.016,0,0
+eliteserien,1281389,Rasmus Holten,7,1,5,1,0.709,5,1,0.709,1,0
+eliteserien,1283254,Niklas Ødegård,24,1,6,0,0.64,8,0,1.008,0,0
+eliteserien,1283353,David Tufekcic,14,3,0,0,0.0,2,0,0.011,0,0
+eliteserien,1294517,Camil Jebara,4,1,0,0,0.0,0,0,0.0,0,0
+eliteserien,1295653,Heine Åsen Larsen,78,12,22,1,3.034,20,3,3.038,1,0
+eliteserien,1298879,Julian Bakkeli Gonstad,7,1,1,0,0.134,0,0,0.0,0,0
+eliteserien,1299490,Loris Mettler,19,3,0,0,0.0,5,0,0.323,0,0
+eliteserien,1310473,Håkon Røsten,3,0,2,0,0.334,3,0,0.446,0,0
+eliteserien,1321578,Elias Heggland Myrlid,16,1,4,0,0.411,5,0,0.705,0,0
+eliteserien,1332216,Andreas Nibe,22,3,2,0,0.262,2,0,0.052,0,0
+eliteserien,1341533,Camil Mmaee,14,1,1,0,0.04,4,0,0.34,0,0
+eliteserien,1343933,Noah Sahsah,37,7,0,0,0.0,7,1,0.631,1,0
+eliteserien,1344554,Daniel Braut,21,2,6,0,0.533,4,0,0.226,0,0
+eliteserien,1344560,Anders Hiim,16,2,0,0,0.0,7,1,0.154,1,0
+eliteserien,1345042,Gustav Christensen,15,1,0,0,0.0,3,0,0.114,0,0
+eliteserien,1347272,Trent Koné-Doherty,32,6,2,1,0.959,6,1,1.156,1,0
+eliteserien,1351077,Leon Hien,4,0,2,0,0.252,4,0,0.435,0,0
+eliteserien,1351897,Uba Charles,28,2,0,0,0.0,1,0,0.035,0,0
+eliteserien,1352482,Leander Alvheim,81,13,31,4,4.33,17,1,1.66,0,1
+eliteserien,1353091,Sander Håvik Innvær,15,2,0,0,0.0,2,0,0.054,0,0
+eliteserien,1357994,Martin Gjone,22,3,12,3,1.709,14,3,1.942,1,0
+eliteserien,1359647,Daniel Bassi,6,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1367620,Edvin Austbø,18,2,1,0,0.033,0,0,0.0,0,0
+eliteserien,1373521,Hrannar Snær Magnusson,7,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1376639,Sebastian Holm Mathisen,15,2,10,1,1.376,4,1,0.447,1,0
+eliteserien,1376699,Jakob Segadal Hansen,4,0,0,0,0.0,1,0,0.053,0,0
+eliteserien,1376879,Tobias Solheim Dahl,1,0,1,0,0.056,0,0,0.0,0,0
+eliteserien,1377069,Victor Halvorsen,29,4,5,1,0.939,7,1,0.872,1,0
+eliteserien,1377072,Deni Dashaev,15,1,1,0,0.122,4,0,0.094,0,0
+eliteserien,1377104,Fanuel Yrga-Alem,12,0,1,0,0.041,7,0,0.239,0,0
+eliteserien,1377159,Ulrik Valderhaug Syversen,5,0,3,0,0.329,5,0,0.456,0,0
+eliteserien,1377329,Jonathan Vonheim Norbye,5,0,3,0,0.176,4,0,0.228,0,0
+eliteserien,1377361,Sigurd Prestmo,1,0,0,0,0.0,1,0,0.144,0,0
+eliteserien,1377429,Jonas Torsvik,8,1,2,0,0.238,3,0,0.379,0,0
+eliteserien,1377921,Troy Nyhammer,24,6,0,0,0.0,3,0,0.184,0,0
+eliteserien,1377949,Jens Hjertø-Dahl,37,7,5,4,1.136,4,2,0.727,2,0
+eliteserien,1381031,Sondre Milian Granaas,51,4,1,0,0.029,7,1,0.439,1,0
+eliteserien,1381344,Kjartan Kjartansson,3,0,1,0,0.093,0,0,0.0,0,0
+eliteserien,1391325,Omar Jebali,8,0,4,0,0.285,7,0,0.476,0,0
+eliteserien,1391768,Salieu Drammeh,25,2,1,0,0.422,3,0,0.085,0,0
+eliteserien,1400208,Júlíus Júlíusson,9,0,3,0,0.107,5,0,0.41,0,0
+eliteserien,1411367,Mustapha Isah,20,1,1,0,0.499,4,0,0.183,0,0
+eliteserien,1430375,Max Nilsson,21,3,5,0,0.597,5,1,0.166,1,0
+eliteserien,1432897,Daniel Daga,28,3,6,1,0.818,12,3,1.532,2,0
+eliteserien,1436906,Edvard Sundbø Pettersen,37,2,1,0,0.014,7,0,0.368,0,0
+eliteserien,1436937,Villads Nielsen,3,0,0,0,0.0,2,0,0.416,0,0
+eliteserien,1436939,Oskar Öhlenschlaeger,24,3,4,1,0.237,6,0,0.274,0,0
+eliteserien,1437454,Johan Meyer,1,0,0,0,0.0,1,0,0.073,0,0
+eliteserien,1437457,Michael Opoku,15,0,1,0,0.047,3,0,0.073,0,0
+eliteserien,1437590,Mads Bomholt,54,3,1,0,0.105,9,0,0.383,0,0
+eliteserien,1442050,Alexander Warneryd,38,5,2,1,0.577,8,0,0.342,0,0
+eliteserien,1448017,Ieltsin Camões,3,2,1,0,0.047,0,0,0.0,0,0
+eliteserien,1451086,Jakob Vester,14,2,4,2,0.757,3,1,0.637,1,0
+eliteserien,1451144,Marius Nordal,8,0,0,0,0.0,1,0,0.036,0,0
+eliteserien,1452369,Martin Hellan,7,0,0,0,0.0,1,0,0.063,0,0
+eliteserien,1452620,Oskar Spiten-Nysæter,47,7,1,0,0.176,5,0,0.334,0,0
+eliteserien,1457854,Zinedin Smajlovic,8,0,1,0,0.122,4,0,0.299,0,0
+eliteserien,1458877,Fidel Brice Ambina,20,0,1,0,0.01,4,0,0.138,0,0
+eliteserien,1459262,James Ampofo,31,0,6,0,0.506,5,0,0.329,0,0
+eliteserien,1460652,Endre Osenbroch,34,5,0,0,0.0,8,0,0.217,0,0
+eliteserien,1460660,Simen Haram,4,0,2,0,0.307,3,0,0.319,0,0
+eliteserien,1460786,Filip Thorvaldsen,35,3,1,0,0.154,4,0,0.124,0,0
+eliteserien,1463470,Jesper Reitan-Sunde,10,0,1,0,0.409,0,0,0.0,0,0
+eliteserien,1478010,Mamour N'diaye,1,0,0,0,0.0,1,0,0.014,0,0
+eliteserien,1478300,Brage Tobiassen,4,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1500343,Adrian Kurd Rønning,28,1,1,0,0.058,4,0,0.174,0,0
+eliteserien,1500344,Sander Hestetun Kilen,46,7,8,1,1.232,9,0,0.786,0,0
+eliteserien,1509545,Jalal Abdullai,41,3,13,0,3.046,6,1,2.42,0,0
+eliteserien,1525381,Duarte Moreira,7,0,1,0,0.046,1,0,0.069,0,0
+eliteserien,1526794,Wilfred George Igor,18,1,1,0,0.115,4,0,0.795,0,0
+eliteserien,1527083,William Osnes-Ringen,5,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1555050,Amin Chiakha,96,21,13,0,1.895,16,0,1.299,0,0
+eliteserien,1559560,Haakon Haugen,3,1,1,0,0.098,1,0,0.098,0,0
+eliteserien,1585827,Vetle Auklend,6,0,0,0,0.0,2,0,0.05,0,0
+eliteserien,1601100,Gustav Højbjerg,11,0,3,0,0.145,7,0,0.28,0,0
+eliteserien,1606401,Julian Lægreid,5,1,1,0,0.079,0,0,0.0,0,0
+eliteserien,1609553,Jesper Cornelius,68,6,13,0,1.605,14,1,2.212,1,0
+eliteserien,1612073,Linus Alperud,8,1,1,0,0.031,1,0,0.039,0,0
+eliteserien,1631259,Jakub Jezierski,3,0,0,0,0.0,1,0,0.038,0,0
+eliteserien,1631802,Salim Laghzaoui,16,0,0,0,0.0,1,0,0.022,0,0
+eliteserien,1636023,Kristian Hemmingsen Lonebu,55,15,7,2,1.101,8,2,0.771,2,0
+eliteserien,1636179,Ola Visted,10,0,0,0,0.0,1,0,0.089,0,0
+eliteserien,1636182,Tobias Moi,17,0,1,0,0.391,6,0,0.386,0,0
+eliteserien,1636186,Niklas Fuglestad,28,4,1,1,0.461,5,0,0.228,0,0
+eliteserien,1639621,Joachim Nysveen,1,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1641648,Sander Aske Granheim,10,0,5,0,0.496,8,0,0.766,0,0
+eliteserien,1643943,Blerton Isufi,11,1,0,0,0.0,5,0,0.425,0,0
+eliteserien,1644320,Ivan Djantou,7,1,5,1,0.5,2,0,0.186,0,0
+eliteserien,1645780,Lukas Hjelleset Gausdal,2,0,0,0,0.0,2,0,0.064,0,0
+eliteserien,1658826,Vince Osuji,1,0,1,0,0.031,1,0,0.031,0,0
+eliteserien,1659418,Luca Podlech,1,0,1,0,0.016,1,0,0.016,0,0
+eliteserien,1664802,Harald Woxen,2,0,0,0,0.0,1,0,0.03,0,0
+eliteserien,1675412,Bendik Berntsen,33,3,3,0,0.205,3,0,0.205,0,0
+eliteserien,1680293,Seydina Diop,3,1,0,0,0.0,0,0,0.0,0,0
+eliteserien,1680659,Samukelo Kabini,10,1,0,0,0.0,1,0,0.012,0,0
+eliteserien,1689485,Mame Alassane Niang,20,6,8,2,0.948,3,2,1.359,1,0
+eliteserien,1691110,Marcus Haagensen Reed,45,11,11,2,1.746,6,2,0.866,1,0
+eliteserien,1695316,Mikkel Bro,5,1,0,0,0.0,1,0,0.035,0,0
+eliteserien,1700559,David Benjamin,15,0,2,0,0.4,4,0,0.196,0,0
+eliteserien,1712222,Cheikh Mbacke Diop,7,0,4,0,0.328,6,0,0.659,0,0
+eliteserien,1726606,Frederik Flex,6,0,1,0,0.028,2,0,0.048,0,0
+eliteserien,1734316,Abubacarr Sedi Kinteh,5,0,1,0,0.024,4,0,0.255,0,0
+eliteserien,1736035,Kparobo Arierhi,10,1,2,0,0.164,3,0,0.191,0,0
+eliteserien,1746764,Gabriel Wesseh,30,4,1,0,0.022,2,2,0.272,2,0
+eliteserien,1747225,Eirik Granaas,2,1,1,1,0.161,1,0,0.023,0,0
+eliteserien,1748914,Maciej Soboczynski,5,0,1,0,0.102,1,0,0.102,0,0
+eliteserien,1751162,Amin Cosic,5,0,0,0,0.0,1,0,0.068,0,0
+eliteserien,1772316,Aleksander Lilletun Elvebu,3,1,1,0,0.066,0,0,0.0,0,0
+eliteserien,1777625,Liam West,17,0,0,0,0.0,4,0,0.434,0,0
+eliteserien,1795443,Bop Gueye,14,0,7,0,0.744,5,0,0.597,0,0
+eliteserien,1803410,Promise Meliga,11,3,0,0,0.0,4,2,0.678,0,0
+eliteserien,1898680,Viktor Bender,4,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,1921309,Gabriel Larsen Rajkovic,16,3,1,0,0.082,2,1,0.326,1,0
+eliteserien,1925123,Foster Apetorgbor,8,1,1,0,0.18,1,0,0.012,0,0
+eliteserien,1991108,Brage Haugen,5,0,2,0,0.135,1,0,0.038,0,0
+eliteserien,2097560,Santino Samuyiwa,2,0,0,0,0.0,0,0,0.0,0,0
+eliteserien,2269243,Samuel Tochukwu,2,0,1,0,0.213,0,0,0.0,0,0
+laliga2,58294,Cristhian Stuani,6,0,4,0,0.464,3,0,0.146,0,0
+laliga2,202610,Fidel,15,2,0,0,0.0,2,0,0.166,0,0
+laliga2,202639,Sergio Álvarez,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,213482,Jorge Pulido,1,0,0,0,0.0,1,0,0.092,0,0
+laliga2,213501,Álvaro Morata,17,4,3,1,0.631,5,2,1.199,1,0
+laliga2,213516,Dani Rodríguez,6,1,0,0,0.0,0,0,0.0,0,0
+laliga2,213814,Anaitz Arbilla,16,0,4,0,0.352,10,0,0.652,0,0
+laliga2,215584,David López,6,0,3,0,0.435,5,0,0.746,0,0
+laliga2,242418,Ignasi Miquel,4,0,1,0,0.081,2,0,0.117,0,0
+laliga2,245311,Abdón Prats,1,0,1,0,0.041,1,0,0.041,0,0
+laliga2,281085,Jesé,28,4,0,0,0.0,0,0,0.0,0,0
+laliga2,282472,Sergi Darder,8,2,0,0,0.0,3,0,0.148,0,0
+laliga2,282692,Portu,4,1,1,1,0.269,1,0,0.12,0,0
+laliga2,287255,Jefté Betancor,11,3,1,1,0.258,1,1,0.258,1,0
+laliga2,314605,Alberto Moreno,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,358127,Léo Baptistão,13,1,2,0,0.139,1,0,0.077,0,0
+laliga2,364239,Rubén Peña,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,391165,Higinio Marín,12,3,4,0,1.624,2,0,0.63,0,0
+laliga2,391408,Pere Pons,14,0,2,0,0.3,5,0,0.349,0,0
+laliga2,477472,José Luis Morales,7,0,0,0,0.0,3,0,0.694,0,0
+laliga2,477588,Álex Moreno,14,1,1,0,0.305,2,0,0.328,0,0
+laliga2,477600,Carlos Hernández,21,4,11,3,0.901,17,3,1.234,1,0
+laliga2,477603,Alberto Jiménez,5,0,2,0,0.125,4,0,0.259,0,0
+laliga2,477615,Sandro Ramírez,4,1,0,0,0.0,3,1,0.109,0,0
+laliga2,479217,David Costas,4,0,3,0,0.081,2,0,0.05,0,0
+laliga2,482331,Adrián Embarba,13,0,1,0,0.099,5,0,0.296,0,0
+laliga2,512040,Álex Muñoz,4,0,0,0,0.0,1,0,0.051,0,0
+laliga2,521846,Martin Valjent,3,1,1,0,0.098,2,0,0.118,0,0
+laliga2,522083,Pablo Galdames,13,1,1,0,0.027,4,0,0.27,0,0
+laliga2,522234,Gerard Gumbau,23,2,1,0,0.156,9,0,0.646,0,0
+laliga2,522579,Munir El Haddadi,6,0,0,0,0.0,2,0,0.083,0,0
+laliga2,543315,José León,2,0,1,0,0.151,2,0,0.199,0,0
+laliga2,545905,Dani Calvo,10,1,7,0,0.613,10,1,0.848,0,0
+laliga2,557396,Adam Buksa,4,2,2,1,0.512,2,1,0.512,1,0
+laliga2,563069,Yann Bodiger,4,2,0,0,0.0,2,0,0.082,0,0
+laliga2,573780,Jorge Sáenz,9,0,5,0,0.179,7,0,0.59,0,0
+laliga2,574186,Agus Medina,18,0,3,0,0.192,5,0,0.252,0,0
+laliga2,574631,Jesús Vallejo,5,1,2,1,0.218,2,0,0.164,0,0
+laliga2,580591,Anuar,6,0,1,0,0.108,2,0,0.129,0,0
+laliga2,612836,Donny van de Beek,6,2,1,0,0.186,1,0,0.186,0,0
+laliga2,616531,Javi Muñoz,9,2,1,0,0.06,0,0,0.0,0,0
+laliga2,616545,Mikel Vesga,4,0,1,0,0.076,0,0,0.0,0,0
+laliga2,625410,Israel Suero,23,7,0,0,0.0,4,2,0.321,0,1
+laliga2,629921,Nikolay Obolskiy,8,0,3,0,0.216,4,0,0.275,0,0
+laliga2,636565,Jon Bautista,32,1,12,0,0.565,10,0,0.538,0,0
+laliga2,638072,Kuki Zalazar,46,0,0,0,0.0,15,0,0.492,0,0
+laliga2,638736,Diego Alende,10,0,4,0,0.806,6,0,0.955,0,0
+laliga2,639133,José Arnáiz,29,3,2,0,0.06,6,0,0.375,0,0
+laliga2,639136,Nacho Gil,23,2,0,0,0.0,6,0,0.176,0,0
+laliga2,639144,Rubén Alcaraz,18,1,6,1,0.736,9,1,0.985,0,0
+laliga2,639458,Enric Gallego,47,9,19,2,1.771,14,0,0.768,0,0
+laliga2,640089,Iván Alejo,6,0,0,0,0.0,4,0,0.172,0,0
+laliga2,640231,Antonio Raíllo,14,1,11,1,0.823,12,1,0.868,1,0
+laliga2,640238,Nacho Vidal,7,0,0,0,0.0,3,0,0.117,0,0
+laliga2,640725,Curro Sánchez,15,4,1,1,0.961,3,1,1.019,0,0
+laliga2,643537,Juan Otero,27,1,10,0,0.697,10,0,0.679,0,0
+laliga2,643668,Mamadou Loum Ndiaye,8,0,3,0,0.115,2,0,0.081,0,0
+laliga2,647245,Mauro Pittón,1,0,0,0,0.0,1,0,0.037,0,0
+laliga2,667788,Benedikt Gimber,4,0,2,0,0.048,4,0,0.789,0,0
+laliga2,670006,Lluís López,3,0,3,0,0.218,3,0,0.218,0,0
+laliga2,670030,Iñigo Córdoba,11,0,0,0,0.0,2,0,0.113,0,0
+laliga2,670034,Yanis Rahmani,20,0,3,0,0.128,6,0,0.342,0,0
+laliga2,670416,Gerard Valentín,7,0,0,0,0.0,0,0,0.0,0,0
+laliga2,671685,Álvaro Tejero,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,674492,José Matos,3,0,0,0,0.0,1,0,0.527,0,0
+laliga2,674518,Toni Lato,2,0,0,0,0.0,2,0,0.119,0,0
+laliga2,676517,José Corpas,31,0,1,0,0.064,6,0,0.238,0,0
+laliga2,678175,Adrián Lapeña,4,0,3,0,0.1,4,0,0.213,0,0
+laliga2,693736,Unai Elgezabal,1,0,1,0,0.021,1,0,0.021,0,0
+laliga2,696449,Javi Ontiveros,3,0,0,0,0.0,0,0,0.0,0,0
+laliga2,708877,Anthony Landázuri,6,0,4,0,0.408,6,0,0.519,0,0
+laliga2,715347,Grego Sierra,5,0,3,0,0.178,3,0,0.178,0,0
+laliga2,717021,Rubén Alves,6,2,6,2,0.663,6,2,0.663,2,0
+laliga2,730472,Waldo Rubio,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,732103,Adam Jakobsen,27,4,1,0,0.131,3,1,1.121,0,0
+laliga2,746787,Juanjo Nieto,6,0,0,0,0.0,1,0,0.007,0,0
+laliga2,748380,Abel Ruiz,18,3,2,0,0.475,2,1,0.336,0,0
+laliga2,754474,Andoni López,5,0,1,0,0.195,2,0,0.206,0,0
+laliga2,784241,Manu Morlanes,3,0,0,0,0.0,0,0,0.0,0,0
+laliga2,785508,Jacobo González,25,1,2,0,0.057,8,0,0.438,0,0
+laliga2,785511,Fran Beltrán,12,1,0,0,0.0,3,0,0.055,0,0
+laliga2,787258,Sergio Ruiz,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,789544,Sergio Molina,6,0,1,0,0.295,1,0,0.295,0,0
+laliga2,791624,Pipa,1,0,0,0,0.0,1,0,0.017,0,0
+laliga2,792071,Peru Nolaskoain,3,0,1,0,0.06,3,0,0.4,0,0
+laliga2,792308,Pablo Vázquez,11,0,9,0,0.529,8,0,0.501,0,0
+laliga2,803203,Fran Gámez,3,0,0,0,0.0,1,0,0.011,0,0
+laliga2,815764,Jérémy Mellot,2,0,0,0,0.0,2,0,0.05,0,0
+laliga2,820259,Álvaro Rodríguez,6,2,0,0,0.0,2,0,0.054,0,0
+laliga2,844478,Mateu Morey,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,848035,Emanuel Gularte,3,0,0,0,0.0,1,0,0.085,0,0
+laliga2,864236,Patrick Soko,20,1,4,0,0.338,0,0,0.0,0,0
+laliga2,865030,Rominigue Kouamé,3,0,0,0,0.0,2,0,0.164,0,0
+laliga2,866969,Redru,7,0,1,0,0.175,4,0,1.322,0,0
+laliga2,867647,Víctor Mollejo,8,0,5,0,0.306,2,0,0.172,0,0
+laliga2,867669,Barri,11,1,3,0,0.161,3,0,0.532,0,0
+laliga2,873297,Carles Pérez,24,3,0,0,0.0,1,0,0.089,0,0
+laliga2,874045,Alex Corredera,8,1,0,0,0.0,2,0,0.107,0,0
+laliga2,874482,Roberto González,19,3,0,0,0.0,5,0,0.343,0,0
+laliga2,879609,Álex Suárez,5,1,4,0,0.426,4,0,0.426,0,0
+laliga2,881124,Diego Pampín,6,0,1,0,0.273,2,0,0.027,0,0
+laliga2,884262,Oier Luengo,9,2,7,2,0.845,6,2,0.812,1,0
+laliga2,887705,Taisei Miyashiro,19,5,1,0,0.053,5,0,0.469,0,0
+laliga2,887872,César Gelabert,16,1,3,1,0.238,3,0,0.285,0,0
+laliga2,889102,Thomas Carrique,20,2,0,0,0.0,6,0,0.087,0,0
+laliga2,889544,Carlos Neva,5,0,0,0,0.0,1,0,0.025,0,0
+laliga2,891059,Christopher Ramos,7,1,3,0,0.332,1,0,0.162,0,0
+laliga2,892375,Alain Ribeiro,9,1,7,0,0.622,4,0,0.325,0,0
+laliga2,895953,Álex Sola,2,0,0,0,0.0,1,0,0.071,0,0
+laliga2,902647,Chumi,2,1,2,1,0.128,2,1,0.128,1,0
+laliga2,902901,Miguel de la Fuente,39,9,4,1,0.324,7,1,1.173,0,0
+laliga2,905441,Raúl Sánchez,8,0,1,0,0.014,1,0,0.014,0,0
+laliga2,913184,Abdoul Kader Bamba,3,0,0,0,0.0,0,0,0.0,0,0
+laliga2,915168,Sergio González,4,0,2,0,0.652,3,0,0.701,0,0
+laliga2,915987,Edgar González,11,1,5,1,0.261,10,1,0.815,1,0
+laliga2,916546,Manu Fuster,23,3,0,0,0.0,3,1,0.406,1,0
+laliga2,917294,Enric Franquesa,4,0,0,0,0.0,3,0,0.092,0,0
+laliga2,920095,Pejiño,7,2,0,0,0.0,0,0,0.0,0,0
+laliga2,920741,Javi Martínez,19,1,3,0,0.239,2,0,0.038,0,0
+laliga2,922897,Álex Petxa,5,0,2,0,0.089,1,0,0.22,0,0
+laliga2,926293,Kaj de Rooij,6,0,1,0,0.07,0,0,0.0,0,0
+laliga2,929835,Alejandro Marqués,15,2,5,1,1.062,1,0,0.029,0,0
+laliga2,935788,Jari Vlak,3,0,0,0,0.0,0,0,0.0,0,0
+laliga2,936206,Kirian Rodríguez,10,0,1,0,0.059,4,0,0.163,0,0
+laliga2,936551,Ángel Baena,24,3,1,0,0.253,3,0,0.072,0,0
+laliga2,937397,Enzo Loiodice,11,1,1,0,0.04,5,1,0.2,1,0
+laliga2,938564,Miguel Rubio,9,2,6,1,0.356,9,2,0.854,2,0
+laliga2,940745,Víctor San Bartolomé,6,2,0,0,0.0,2,2,0.442,1,0
+laliga2,942375,Arnau Tenas,1,0,0,0,0.0,1,0,0.005,0,0
+laliga2,951738,Javi Montero,3,0,3,0,0.384,3,0,0.384,0,0
+laliga2,952529,Sergio López,7,0,1,0,0.029,4,0,0.13,0,0
+laliga2,953065,Stanko Jurić,4,0,2,0,0.276,3,0,0.281,0,0
+laliga2,954187,Enrique Clemente,1,1,0,0,0.0,0,0,0.0,0,0
+laliga2,955206,Julien Ponceau,16,3,2,2,0.568,4,0,0.155,0,0
+laliga2,957211,Martí Vilà,2,0,0,0,0.0,1,0,0.029,0,0
+laliga2,964579,Kévin Appin,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,967085,Roberto López,30,4,0,0,0.0,3,0,0.049,0,0
+laliga2,967871,Iván Martín,1,0,1,0,0.049,0,0,0.0,0,0
+laliga2,970550,José Gragera,4,0,2,0,0.214,3,0,0.328,0,0
+laliga2,970692,Bryan Gil,14,1,1,0,0.151,2,1,0.108,0,1
+laliga2,972407,Adrián Fuentes,33,7,9,1,1.199,5,0,0.66,0,0
+laliga2,988197,Urko Izeta,21,4,4,1,0.805,1,0,0.126,0,0
+laliga2,998300,Federico Bonini,6,1,6,1,0.429,6,1,0.429,1,0
+laliga2,1003288,Jon Morcillo,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1003309,Jordi Escobar,34,4,5,0,0.236,8,1,1.294,1,0
+laliga2,1007717,Unai Vencedor,8,0,1,0,0.037,5,0,0.276,0,0
+laliga2,1009832,Iván Jaime,25,2,0,0,0.0,0,0,0.0,0,0
+laliga2,1010186,Antonio Casas,8,3,3,0,0.369,1,1,0.169,0,1
+laliga2,1026223,Alexandru Ișfan,18,2,6,1,1.169,3,0,0.115,0,0
+laliga2,1031321,Mario Soberón,27,0,3,0,0.255,6,0,0.504,0,0
+laliga2,1033116,Ignasi Vilarrasa,5,0,0,0,0.0,2,0,0.032,0,0
+laliga2,1035341,Toni Abad,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1052993,Nico Melamed,11,2,2,0,0.401,0,0,0.0,0,0
+laliga2,1054033,Konrad de la Fuente,2,0,1,0,0.147,1,0,0.147,0,0
+laliga2,1055327,Antonio Sánchez,4,0,0,0,0.0,1,0,0.017,0,0
+laliga2,1059674,Jesús Álvarez,9,1,0,0,0.0,6,1,0.141,1,0
+laliga2,1070191,Jandro Orellana,3,0,0,0,0.0,1,0,0.013,0,0
+laliga2,1072743,Roko Jureškin,1,0,0,0,0.0,1,0,0.035,0,0
+laliga2,1076508,Marc-Olivier Doué,5,0,0,0,0.0,1,0,0.04,0,0
+laliga2,1077917,Arnau Puigmal,2,0,0,0,0.0,1,0,0.028,0,0
+laliga2,1081302,Álex Martín,2,0,1,0,0.007,2,0,0.046,0,0
+laliga2,1086527,Jordi Martín,8,0,0,0,0.0,2,0,0.067,0,0
+laliga2,1089744,Zito Luvumbo,13,1,1,0,0.056,1,1,0.36,0,0
+laliga2,1091369,Pablo García,1,1,0,0,0.0,0,0,0.0,0,0
+laliga2,1092372,Joel López,4,0,0,0,0.0,1,0,0.021,0,0
+laliga2,1093264,Cedric Teguia,13,1,3,1,0.616,3,1,0.617,1,0
+laliga2,1093297,Álex Millán,19,4,3,0,0.434,1,0,0.311,0,0
+laliga2,1093698,Aritz Aldasoro,6,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1093784,Manu Nieto,25,1,7,0,1.037,6,0,1.001,0,0
+laliga2,1094493,Lautaro de León,18,3,3,0,0.181,4,0,0.244,0,0
+laliga2,1099663,Nicholas Gioacchini,15,3,1,0,0.065,2,0,0.169,0,0
+laliga2,1101270,Iker Álvarez,1,0,1,0,0.025,1,0,0.025,0,0
+laliga2,1103823,Nikita Iosifov,11,1,1,0,0.156,2,0,0.074,0,0
+laliga2,1106895,Marvin Park,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1106969,Rubén Pulido,6,0,5,0,0.257,6,0,0.301,0,0
+laliga2,1108864,David Nzanza,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1110836,Iván Gil,28,4,2,0,0.161,4,1,0.312,0,0
+laliga2,1112503,Fran Castillo,11,1,2,0,0.081,0,0,0.0,0,0
+laliga2,1112511,Alejandro Francés,7,0,1,0,0.066,5,0,0.207,0,0
+laliga2,1116736,Gaspar Campos,18,0,0,0,0.0,1,0,0.058,0,0
+laliga2,1119683,Miguel Atienza,8,1,2,0,0.024,3,0,0.416,0,0
+laliga2,1119684,Sergio Cubero,6,0,1,0,0.022,3,0,0.219,0,0
+laliga2,1120109,Guille Rosas,16,3,3,1,0.984,2,0,0.026,0,0
+laliga2,1120767,Álex Camacho,25,1,3,0,0.322,6,1,0.898,1,0
+laliga2,1120936,Hugo Guillamón,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1121005,Alejandro Meléndez,5,0,0,0,0.0,1,0,0.029,0,0
+laliga2,1121204,Pepe Sánchez,2,0,2,0,0.172,2,0,0.172,0,0
+laliga2,1124453,Aïmen Moueffek,3,1,0,0,0.0,0,0,0.0,0,0
+laliga2,1127218,Ton Ripoll,15,0,2,0,0.065,4,0,0.17,0,0
+laliga2,1127223,Antonio Pacheco,9,1,3,0,0.347,4,0,0.417,0,0
+laliga2,1128940,Edgar Sevikyan,17,0,2,0,0.125,0,0,0.0,0,0
+laliga2,1128943,Javi Castro,6,1,6,1,1.061,5,1,0.996,1,0
+laliga2,1130568,Iván Chapela,6,1,4,1,0.883,1,0,0.1,0,0
+laliga2,1132864,Lautaro Spatz,5,0,4,0,0.145,3,0,0.068,0,0
+laliga2,1158927,Diego Bri,34,4,7,0,1.142,6,0,0.406,0,0
+laliga2,1162677,Dani Villahermosa,6,0,0,0,0.0,3,0,0.107,0,0
+laliga2,1167189,Youness Lachhab,13,0,3,0,0.333,4,0,0.381,0,0
+laliga2,1167225,Iván Morante,7,0,0,0,0.0,1,0,0.012,0,0
+laliga2,1168058,Randy Schneider,14,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1169595,Ilyas Chaira,11,1,1,0,0.218,3,0,0.257,0,0
+laliga2,1179835,Giorgi Gocholeishvili,5,0,0,0,0.0,1,0,0.013,0,0
+laliga2,1180299,Zico Buurmeester,7,0,0,0,0.0,3,0,0.139,0,0
+laliga2,1186262,Joel Priego,30,0,2,0,0.252,8,0,0.259,0,0
+laliga2,1186690,Agustín Sienra,11,3,3,0,0.19,7,2,1.677,2,0
+laliga2,1187766,Sergio Arribas,25,5,1,0,0.051,3,1,0.218,1,0
+laliga2,1194892,Arnau Martínez,3,0,1,0,0.017,1,0,0.017,0,0
+laliga2,1195885,Juan Larios,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1197497,Arthur,8,0,7,0,0.414,8,0,0.504,0,0
+laliga2,1197723,David Rodríguez,7,0,0,0,0.0,2,0,0.068,0,0
+laliga2,1198494,Jon Guruzeta,26,5,4,1,0.692,3,0,0.263,0,0
+laliga2,1199865,Jesús de Miguel,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1202049,Dani Tasende,11,0,0,0,0.0,7,0,0.259,0,0
+laliga2,1203885,Ismael Ruiz,18,2,1,0,0.462,5,0,0.577,0,0
+laliga2,1204395,Jesús Clemente,7,1,2,1,0.214,3,1,0.225,0,0
+laliga2,1204802,Christian Gomis,14,2,3,0,0.192,6,0,0.588,0,0
+laliga2,1205428,Álvaro García,9,2,4,1,1.32,1,0,0.025,0,0
+laliga2,1205433,Javi Martón,25,2,6,0,0.489,2,0,0.21,0,0
+laliga2,1210310,Iker Recio,7,0,2,0,0.303,6,0,1.25,0,0
+laliga2,1213117,Kevin Medina,17,2,0,0,0.0,2,0,0.127,0,0
+laliga2,1217550,Daijiro Chirino,6,1,1,0,0.103,1,0,0.008,0,0
+laliga2,1217644,John Donald,3,0,1,0,0.027,2,0,0.069,0,0
+laliga2,1217911,Damián Cáceres,4,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1221257,Cristian Carracedo,18,2,0,0,0.0,3,0,0.139,0,0
+laliga2,1226848,Manu Lama,10,1,7,1,0.554,8,1,0.903,1,0
+laliga2,1227376,Youssouf Diarra,6,1,1,0,0.009,1,0,0.009,0,0
+laliga2,1228047,Mathis Lachuer,8,0,1,0,0.143,2,0,0.081,0,0
+laliga2,1231032,Juanmi Latasa,17,3,8,2,1.325,4,0,0.306,0,0
+laliga2,1231073,Enol Rodríguez,15,1,4,0,0.335,4,0,0.707,0,0
+laliga2,1231648,Vladyslav Vanat,22,7,2,0,0.558,2,1,0.273,0,0
+laliga2,1233404,Pablo Torre,29,3,2,1,0.531,13,1,0.828,0,1
+laliga2,1236451,Diego Sánchez,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1242132,Jon Karrikaburu,18,4,5,1,0.608,4,1,0.652,0,0
+laliga2,1244430,Kialy Abdoul Koné,8,0,0,0,0.0,3,0,0.127,0,0
+laliga2,1244924,Ismaël Gharbi,23,2,1,0,0.201,3,0,0.114,0,0
+laliga2,1248899,Baïla Diallo,5,0,1,0,0.609,2,0,0.021,0,0
+laliga2,1254217,Carlos Domínguez,12,5,6,1,1.478,10,4,2.504,3,0
+laliga2,1254705,Nacho Quintana,15,2,2,0,0.305,2,0,0.089,0,0
+laliga2,1255085,Gael Alonso,2,0,2,0,0.096,2,0,0.096,0,0
+laliga2,1255855,Yassine Kechta,5,0,0,0,0.0,1,0,0.012,0,0
+laliga2,1256502,David Ruiz,14,0,1,0,0.018,6,0,0.187,0,0
+laliga2,1277380,Yáser Asprilla,26,5,0,0,0.0,6,0,0.246,0,0
+laliga2,1279041,Óscar Sanz,18,2,9,2,0.807,14,2,1.166,1,0
+laliga2,1280025,Grant-Leon Ranos,2,1,0,0,0.0,0,0,0.0,0,0
+laliga2,1280198,Álex Sala,41,2,2,0,0.061,7,2,0.514,0,1
+laliga2,1281236,Leonardo Lelo,5,0,0,0,0.0,1,0,0.055,0,0
+laliga2,1282447,Gui Guedes,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1283073,Justin Smith,6,1,1,0,0.04,1,0,0.04,0,0
+laliga2,1285858,Martin Pečar,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1286054,Enes Sali,5,0,0,0,0.0,1,0,0.026,0,0
+laliga2,1287470,Pablo Tomeo,2,0,1,0,0.052,2,0,0.105,0,0
+laliga2,1287785,Naim García,23,3,1,0,0.02,9,1,0.313,1,0
+laliga2,1287788,Jon Magunazelaia,9,3,0,0,0.0,1,0,0.016,0,0
+laliga2,1288206,Jorge Moreno,4,0,4,0,0.295,4,0,0.295,0,0
+laliga2,1291883,Ale García,3,1,0,0,0.0,0,0,0.0,0,0
+laliga2,1292813,Juanjo,4,0,0,0,0.0,1,0,0.012,0,0
+laliga2,1292869,Noel López,8,0,2,0,0.096,2,0,0.054,0,0
+laliga2,1294668,Álex Balboa,4,0,0,0,0.0,1,0,0.011,0,0
+laliga2,1294782,Álvaro Martín,11,1,0,0,0.0,0,0,0.0,0,0
+laliga2,1302121,Brian Cipenga,20,3,1,1,0.581,1,0,0.053,0,0
+laliga2,1304120,Álex Forés,39,5,10,0,0.5,10,2,0.982,0,0
+laliga2,1305565,Dawda Camara,2,0,1,0,0.126,0,0,0.0,0,0
+laliga2,1305626,Nacho Martín,3,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1308894,Pedro Alemañ,21,3,2,0,0.116,3,0,0.102,0,0
+laliga2,1310118,Stefan Bajčetić,2,0,1,0,0.088,1,0,0.088,0,0
+laliga2,1315828,Javi Llabrés,28,1,1,0,0.028,8,0,0.349,0,0
+laliga2,1321439,Percan,46,8,13,1,1.359,12,0,2.457,0,0
+laliga2,1321603,Estanis Pedrola,15,2,1,0,0.069,3,0,0.205,0,0
+laliga2,1322850,Albert Caparrós,8,0,3,0,0.198,7,0,0.722,0,0
+laliga2,1322880,Sergio Ortuño,8,0,0,0,0.0,3,0,0.213,0,0
+laliga2,1323207,Álex Sancris,19,0,1,0,0.085,5,0,0.152,0,0
+laliga2,1323220,Javi López-Pinto,14,0,0,0,0.0,2,0,0.026,0,0
+laliga2,1323233,Borja Calvo,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1323239,Marcos Bustillo,2,0,1,0,0.081,1,0,0.081,0,0
+laliga2,1323403,Antoniu Roca,9,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1323510,Alberto Reina,10,2,3,1,0.21,2,0,0.084,0,0
+laliga2,1323669,Lorenzo Aguado,11,0,2,0,0.252,7,0,0.769,0,0
+laliga2,1323828,Alberto Dadie,25,2,1,0,0.022,7,1,0.12,1,0
+laliga2,1323859,Aisar,4,0,0,0,0.0,1,0,0.021,0,0
+laliga2,1323983,Jon Balda,17,1,1,1,0.312,7,1,0.661,1,0
+laliga2,1324041,Jordi Cano,18,5,0,0,0.0,1,0,0.016,0,0
+laliga2,1324045,Juan Gutiérrez,4,0,3,0,0.079,4,0,0.115,0,0
+laliga2,1324054,Yeray Cabanzón,19,0,0,0,0.0,6,0,0.243,0,0
+laliga2,1324100,Lucas Alcázar,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1326046,Unai Hernández,15,2,2,0,0.187,1,0,0.042,0,0
+laliga2,1327414,Alejandro Ibarrondo,4,0,1,0,0.072,1,0,0.072,0,0
+laliga2,1327733,Aleix Garrido,9,1,0,0,0.0,1,0,0.042,0,0
+laliga2,1331037,Adu Ares,26,2,0,0,0.0,3,0,0.068,0,0
+laliga2,1333891,Genar Fornés,3,0,3,0,0.325,2,0,0.195,0,0
+laliga2,1336006,Jorge Pascual,35,6,14,3,2.741,8,2,1.54,1,0
+laliga2,1336012,Julian Rijkhoff,14,0,2,0,0.338,3,0,0.124,0,0
+laliga2,1337009,Giovanni Bonfanti,4,0,3,0,0.209,3,0,0.209,0,0
+laliga2,1337642,David González,13,3,2,1,0.325,1,0,0.099,0,0
+laliga2,1339434,Miquel Codina,11,0,2,0,0.457,3,0,0.734,0,0
+laliga2,1340594,Mikel Goti,24,2,2,0,0.066,4,1,0.191,0,1
+laliga2,1342790,Marvel,4,0,2,0,0.025,3,0,0.051,0,0
+laliga2,1345053,Brais Martínez,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1348100,Mawuli Mensah,2,0,0,0,0.0,1,0,0.013,0,0
+laliga2,1348131,Eneko Aguilar,8,1,1,0,0.011,2,0,0.084,0,0
+laliga2,1351099,Ekain Orobengoa,1,0,1,0,0.031,1,0,0.031,0,0
+laliga2,1356385,Jorge Delgado,1,0,1,0,0.59,0,0,0.0,0,0
+laliga2,1357591,Álvaro Aceves,1,0,0,0,0.0,1,0,0.028,0,0
+laliga2,1366899,Joaquín,4,0,2,0,0.073,2,0,0.073,0,0
+laliga2,1367926,Javier Boñar,5,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1367987,Damián Rodríguez,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1368330,Théo Zidane,2,0,0,0,0.0,1,0,0.007,0,0
+laliga2,1370087,Pablo Sáenz,26,2,0,0,0.0,7,0,0.271,0,0
+laliga2,1377639,Tay Abed,23,2,0,0,0.0,6,0,0.332,0,0
+laliga2,1383960,Bojan Kovačević,2,0,0,0,0.0,1,0,0.051,0,0
+laliga2,1384888,Urri,7,1,0,0,0.0,2,0,0.06,0,0
+laliga2,1385857,Antonio Gala,7,2,0,0,0.0,0,0,0.0,0,0
+laliga2,1386351,Andrés Ferrari,9,0,4,0,0.124,4,0,0.251,0,0
+laliga2,1392303,Thiago Ojeda,8,0,1,0,0.037,2,0,0.066,0,0
+laliga2,1393472,Floris Smand,2,0,1,0,0.07,1,0,0.07,0,0
+laliga2,1395716,David Torres,8,1,8,1,1.539,8,1,1.539,1,0
+laliga2,1395736,Lalo Aguilar,6,0,6,0,0.307,6,0,0.307,0,0
+laliga2,1395746,Marcos Luna,4,0,1,0,0.014,0,0,0.0,0,0
+laliga2,1396101,Saúl del Cerro,2,0,1,0,0.048,2,0,0.302,0,0
+laliga2,1396376,Bomba,4,0,1,0,0.011,3,0,0.121,0,0
+laliga2,1403389,Diego Hormigo,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1403392,Víctor Barberà,18,4,6,2,1.591,4,3,1.005,2,0
+laliga2,1403393,Anes Krdžalić,6,1,0,0,0.0,3,0,0.07,0,0
+laliga2,1407076,Ilias Kostis,2,0,0,0,0.0,2,0,0.344,0,0
+laliga2,1411822,Luis Chacón,16,1,2,1,0.52,4,0,0.089,0,0
+laliga2,1413145,Juan Sebastián,5,0,0,0,0.0,1,0,0.012,0,0
+laliga2,1413780,David Jiménez,5,0,0,0,0.0,1,0,0.043,0,0
+laliga2,1416751,Marino Illescas,11,0,0,0,0.0,2,0,0.093,0,0
+laliga2,1418119,José Antonio de la Rosa,5,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1418670,Unax Agote,4,0,0,0,0.0,3,0,0.096,0,0
+laliga2,1419315,Tincho Conde,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1422602,Eder García,26,4,2,0,0.068,4,1,0.312,0,0
+laliga2,1425168,Ibai Sanz,1,0,1,0,0.173,0,0,0.0,0,0
+laliga2,1426067,Pablo Meixus,8,0,5,0,0.622,8,0,1.177,0,0
+laliga2,1426166,Neal Viereck,2,1,1,1,0.131,2,1,0.19,1,0
+laliga2,1426185,Alex Lebarbier,4,1,1,1,0.255,1,1,0.255,0,0
+laliga2,1428550,Ousmane Nana Camara,35,5,4,0,0.538,3,0,0.2,0,0
+laliga2,1431291,Gorka Carrera,19,3,4,1,0.433,3,0,0.251,0,0
+laliga2,1432713,Markel Arana,3,0,2,0,0.066,2,0,0.066,0,0
+laliga2,1432918,Jorge Rastrojo,14,3,1,0,0.114,1,0,0.022,0,0
+laliga2,1432929,Elijah Gift,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1436230,Sergio Rodelas,24,1,4,1,0.61,2,0,0.067,0,0
+laliga2,1436231,Arkaitz Mariezkurrena,14,2,2,1,0.115,6,1,0.299,1,0
+laliga2,1439549,Yussif Owusu,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1442443,Josep Cerdà,8,0,1,0,0.209,1,0,0.042,0,0
+laliga2,1446819,Víctor Valverde,20,1,1,0,0.071,4,0,0.2,0,0
+laliga2,1448033,Alex Calvo,5,1,0,0,0.0,0,0,0.0,0,0
+laliga2,1464100,Gastón Vallés,12,1,9,1,0.797,6,0,0.242,0,0
+laliga2,1470065,Vladyslav Kopotun,15,2,3,0,0.623,2,1,0.109,1,0
+laliga2,1473706,Agustín Albarracín,8,0,0,0,0.0,2,0,0.161,0,0
+laliga2,1473997,Iñaki Rupérez,12,1,0,0,0.0,3,0,0.036,0,0
+laliga2,1477856,Ibon Sánchez,9,2,2,0,0.336,3,0,0.083,0,0
+laliga2,1489445,Salim El Jebari,7,1,0,0,0.0,1,0,0.034,0,0
+laliga2,1515132,Hugo Cuenca,14,0,1,0,0.029,2,0,0.075,0,0
+laliga2,1517798,Efe Akman,15,0,0,0,0.0,1,0,0.037,0,0
+laliga2,1526226,Iván Garriel,3,1,0,0,0.0,0,0,0.0,0,0
+laliga2,1526604,Mada,11,3,2,0,0.512,5,1,1.46,0,0
+laliga2,1526611,Juanma Herzog,9,0,8,0,0.332,8,0,0.332,0,0
+laliga2,1526614,Iñaki González,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1526620,Víctor Moreno,4,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1532255,Álex Rubio,25,3,0,0,0.0,6,0,0.171,0,0
+laliga2,1537231,Pablo Santiago,20,3,2,1,0.795,4,0,0.271,0,0
+laliga2,1541825,Adrián Liso,18,0,1,0,0.042,3,0,0.087,0,0
+laliga2,1541976,Omar Sadik,20,0,8,0,1.108,5,0,0.938,0,0
+laliga2,1552439,Álvaro Marín,38,9,8,1,0.806,7,1,1.784,1,0
+laliga2,1553774,Adrián Arnuncio,17,5,4,1,0.428,2,1,0.439,0,0
+laliga2,1553777,Jon Garro,7,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1554140,Robin van Duiven,1,0,0,0,0.0,1,0,0.014,0,0
+laliga2,1554143,Jastin García,1,1,0,0,0.0,0,0,0.0,0,0
+laliga2,1554761,Alexis Olmedo,2,1,0,0,0.0,0,0,0.0,0,0
+laliga2,1560045,Egoitz Muñoz,3,0,0,0,0.0,2,0,0.052,0,0
+laliga2,1560755,Jon Eceizabarrena,9,0,2,0,0.18,1,0,0.012,0,0
+laliga2,1575777,Aingeru Olabarrieta,21,2,0,0,0.0,5,0,0.224,0,0
+laliga2,1578120,José Luis Català,4,0,2,0,0.056,2,0,0.056,0,0
+laliga2,1578417,Guille Macho,11,1,0,0,0.0,3,1,0.057,1,0
+laliga2,1579469,Gorka Gorosabel,18,3,4,1,0.525,5,1,0.554,1,0
+laliga2,1579843,Quim Junyent,5,2,0,0,0.0,1,1,0.057,0,0
+laliga2,1580248,Aimar Duñabeitia,13,2,8,2,1.21,5,1,0.559,1,0
+laliga2,1580553,Victor Mingo,18,0,4,0,0.669,4,0,0.442,0,0
+laliga2,1580562,Andrés Rodríguez,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1580740,Diego Menéndez,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1585687,Rodrigo Rêgo,6,0,1,0,0.077,1,0,0.079,0,0
+laliga2,1585840,César Álvarez,7,0,0,0,0.0,4,0,0.147,0,0
+laliga2,1585850,Xavi Moreno,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1592621,Ramón Martínez,2,0,2,0,0.076,1,0,0.027,0,0
+laliga2,1596085,Sydney Osazuwa,2,0,1,0,0.129,1,0,0.129,0,0
+laliga2,1607524,Hamza Bellari,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1609347,Kike Ribes,5,0,3,0,0.195,3,0,0.195,0,0
+laliga2,1611191,Kazunari Kita,5,1,2,0,0.139,4,1,0.383,1,0
+laliga2,1617224,Alejo Sarco,18,3,3,0,0.116,2,0,0.071,0,0
+laliga2,1617612,Daniel Budesca,13,1,0,0,0.0,6,0,0.1,0,0
+laliga2,1622301,Borja Vázquez,27,4,3,1,0.257,7,3,0.916,2,0
+laliga2,1623141,Bernard Somuah,4,2,0,0,0.0,0,0,0.0,0,0
+laliga2,1623826,Aboubaka Soumahoro,5,0,2,0,0.184,3,0,0.41,0,0
+laliga2,1626723,Victor Sanchez,12,2,4,1,0.541,0,0,0.0,0,0
+laliga2,1637886,Oscar Naasei Oppong,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1639357,Marc Domènech,11,1,0,0,0.0,4,1,0.21,1,0
+laliga2,1642593,Adnane Ghailan,28,3,0,0,0.0,3,1,0.095,0,1
+laliga2,1646375,Pau Cabanes,7,0,2,0,0.121,0,0,0.0,0,0
+laliga2,1647543,Dani Fernández,5,0,0,0,0.0,2,0,0.071,0,0
+laliga2,1648518,Gonzalo Petit,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1649311,Eric Pérez,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1654534,Antoñito Cordero,41,6,0,0,0.0,5,0,0.134,0,0
+laliga2,1661194,Dilan Zárate,7,0,1,0,0.199,2,0,0.225,0,0
+laliga2,1665022,Oleksandr Pyshchur,16,1,7,0,0.486,5,1,1.234,1,0
+laliga2,1665436,Guille Fernández,3,0,0,0,0.0,2,0,0.056,0,0
+laliga2,1665439,Andrés Cuenca,9,0,4,0,0.319,6,0,1.12,0,0
+laliga2,1666301,Michał Willmann,1,0,1,0,0.022,0,0,0.0,0,0
+laliga2,1666511,Santiago Lencina,8,0,1,0,0.024,1,0,0.022,0,0
+laliga2,1668267,Valentín Pezzolesi,11,3,5,0,0.115,6,0,0.114,0,0
+laliga2,1669636,Carlos Guirao,8,0,0,0,0.0,3,0,0.066,0,0
+laliga2,1669653,Álex Serra,5,0,4,0,0.253,4,0,0.253,0,0
+laliga2,1670129,Iker Martínez,2,0,1,0,0.05,0,0,0.0,0,0
+laliga2,1670167,Víctor Fernández,34,3,0,0,0.0,4,0,0.159,0,0
+laliga2,1670188,Stefan Džodić,19,1,4,1,1.191,5,1,1.223,0,0
+laliga2,1678830,Álvaro Pascual,19,2,3,0,0.199,7,0,0.403,0,0
+laliga2,1683631,Izan González,10,1,0,0,0.0,3,0,0.075,0,0
+laliga2,1684578,Kim Min-Su,5,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1685541,Mariano Carmona,13,3,1,0,0.112,2,0,0.159,0,0
+laliga2,1687218,Irian Ribas,2,1,1,0,0.045,1,1,0.143,0,0
+laliga2,1692443,Tommy Fernandez,2,0,2,0,0.054,0,0,0.0,0,0
+laliga2,1693550,Diego Díaz,9,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1693583,Fabricio,10,2,2,1,0.419,3,0,0.176,0,0
+laliga2,1697334,Luken Beitia,2,0,2,0,0.024,2,0,0.024,0,0
+laliga2,1697371,Lander Astiazarán,43,3,2,0,0.317,5,0,0.152,0,0
+laliga2,1697454,Oscar Marcos,30,3,1,0,0.207,3,0,0.88,0,0
+laliga2,1698628,Juan Díaz,5,0,0,0,0.0,4,0,0.071,0,0
+laliga2,1700562,Ángel Arcos,27,1,0,0,0.0,4,1,0.146,0,1
+laliga2,1701546,Sergio Arribas,9,0,2,0,0.289,2,0,0.289,0,0
+laliga2,1704391,Thalys,4,1,3,0,0.367,1,0,0.177,0,0
+laliga2,1706627,Javier Soroeta,17,2,3,0,0.116,2,0,0.077,0,0
+laliga2,1712125,Dani Díaz,25,2,1,0,0.082,7,0,0.966,0,0
+laliga2,1713218,Hugo Solozábal,17,0,5,0,0.685,5,0,0.362,0,0
+laliga2,1714481,Elías Romero,7,1,2,0,0.168,1,0,0.02,0,0
+laliga2,1717513,Baba Diocou,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1720593,Samu Rodríguez,8,1,0,0,0.0,2,1,0.055,0,0
+laliga2,1721088,Adria Capdevila,8,1,0,0,0.0,2,0,0.033,0,0
+laliga2,1721551,Efe Aghama,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1721611,Álex Marchal,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1732791,Andrés Antañón,4,1,0,0,0.0,0,0,0.0,0,0
+laliga2,1748414,Enol Prendes,9,0,0,0,0.0,1,0,0.018,0,0
+laliga2,1755863,Álex Lizancos,11,0,1,0,0.058,5,0,0.187,0,0
+laliga2,1757894,Lucas Núñez,5,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1766338,Daniel Bernabéu,4,1,1,0,0.071,1,1,0.018,0,0
+laliga2,1792245,Seyni Ndiaye,2,0,1,0,0.248,1,0,0.248,0,0
+laliga2,1796849,Tomy Carbonell,13,0,0,0,0.0,6,0,0.295,0,0
+laliga2,1797312,Vladimir Silva,11,0,1,0,0.079,0,0,0.0,0,0
+laliga2,1797985,Andrés Campos,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1800640,Mario Jiménez,11,1,2,0,0.083,4,1,0.337,1,0
+laliga2,1805134,Matías Orozco,17,1,1,0,0.022,2,0,0.063,0,0
+laliga2,1807857,Hugo López,26,5,2,0,0.07,6,0,0.215,0,0
+laliga2,1810849,Ibai Aguirre,4,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1816688,Javier Sarasa,9,0,0,0,0.0,1,0,0.011,0,0
+laliga2,1816777,Moró Sidibe,25,2,4,0,0.205,4,0,0.195,0,0
+laliga2,1819365,Iker Calderón,2,0,2,0,0.206,2,0,0.206,0,0
+laliga2,1825696,Juanjo,2,0,1,0,0.018,2,0,0.035,0,0
+laliga2,1825995,Hugo Burcio,3,0,0,0,0.0,3,0,0.22,0,0
+laliga2,1833800,Miguel Conde,4,0,2,0,0.536,1,0,0.205,0,0
+laliga2,1838575,Pablo Gavian,1,0,1,0,0.029,1,0,0.029,0,0
+laliga2,1842712,Anxo Rodriguez,4,0,0,0,0.0,1,0,0.071,0,0
+laliga2,1842890,Manu Rodríguez,4,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1844032,Suleiman El Haddadi,5,0,1,0,0.066,1,0,0.244,0,0
+laliga2,1859341,Umaru Konare,3,0,2,0,0.202,3,0,0.273,0,0
+laliga2,1889248,Quadri Liameed,8,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1897363,Andrews Adjabeng,6,0,1,0,0.052,2,0,0.145,0,0
+laliga2,1900239,Unax del Cura,5,0,1,0,0.573,0,0,0.0,0,0
+laliga2,1910012,Germain Milla,5,0,0,0,0.0,3,0,0.647,0,0
+laliga2,1927874,Chidiebere Okoro,4,0,1,0,0.022,2,0,0.062,0,0
+laliga2,1971125,Diego Matabuena,2,0,0,0,0.0,0,0,0.0,0,0
+laliga2,1971745,Rafa Cruz,3,0,1,0,0.46,1,0,0.012,0,0
+laliga2,1981023,Miguel Calatayud,5,0,0,0,0.0,1,0,0.006,0,0
+laliga2,2018426,Owen Emeka,8,2,0,0,0.0,1,0,0.033,0,0
+laliga2,2018428,Dylan Rodriguez,1,0,0,0,0.0,1,0,0.042,0,0
+laliga2,2071072,Angel Davila,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,2119606,Holmes Júnior,7,1,3,0,0.111,5,1,0.48,1,0
+laliga2,2136736,Aldrine Kibet,14,3,0,0,0.0,1,0,0.019,0,0
+laliga2,2136950,Stefan Golubovic,19,1,5,1,1.003,3,0,0.405,0,0
+laliga2,2140576,Noah Obioma,3,0,3,0,0.128,3,0,0.128,0,0
+laliga2,2140577,Manuel Rivera,1,0,0,0,0.0,0,0,0.0,0,0
+laliga2,2140580,Bourama Dembele,2,1,1,0,0.04,2,1,0.504,1,0
+laliga2,2140585,Enzo Perez,7,1,0,0,0.0,0,0,0.0,0,0
+laliga2,2140586,Mateo Sobral,7,0,0,0,0.0,0,0,0.0,0,0
+laliga2,2140601,Chinaza Onouha,11,0,7,0,0.541,3,0,0.111,0,0
+laliga2,2297838,Abraham Bueno,3,0,0,0,0.0,2,0,0.053,0,0
+laliga2,2299893,Jorge Perez-Lafuente,1,0,1,0,0.099,0,0,0.0,0,0
+laliga2,2299895,David Sueiro,2,0,1,0,0.028,1,0,0.026,0,0
+laliga2,2392848,Raul Chirveches,2,0,2,0,0.133,2,0,0.133,0,0
+primeira_liga,37549,João Moutinho,8,0,1,0,0.048,5,0,0.188,0,0
+primeira_liga,201102,Jonathan Buatu,4,0,3,0,0.237,4,0,0.315,0,0
+primeira_liga,209503,André Geraldes,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,289254,Rafa Soares,3,0,0,0,0.0,1,0,0.08,0,0
+primeira_liga,300918,Ricardo Esgaio,2,0,0,0,0.0,1,0,0.026,0,0
+primeira_liga,309353,Seba Pérez,7,1,0,0,0.0,2,0,0.064,0,0
+primeira_liga,310768,Fredrik Aursnes,4,1,0,0,0.0,1,0,0.008,0,0
+primeira_liga,319796,Zé Rafael,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,358148,Sergi Gómez,1,0,0,0,0.0,1,0,0.141,0,0
+primeira_liga,363485,Igor Julião,5,0,0,0,0.0,2,0,0.038,0,0
+primeira_liga,387525,Cassiano,2,0,1,0,0.009,1,0,0.009,0,0
+primeira_liga,388514,Gonçalo Paciência,27,5,5,1,0.681,6,1,0.628,1,0
+primeira_liga,388523,André Silva,22,4,6,0,0.837,7,1,0.924,1,0
+primeira_liga,432591,Ricardo Horta,27,2,0,0,0.0,6,0,0.334,0,0
+primeira_liga,470810,Xeka,6,0,1,0,0.064,2,0,0.154,0,0
+primeira_liga,476945,Luís Silva,6,0,2,0,0.13,3,0,0.171,0,0
+primeira_liga,477023,Rafa Silva,18,2,1,0,0.304,6,0,0.439,0,0
+primeira_liga,488412,Clément Lenglet,8,1,6,0,0.523,7,0,0.628,0,0
+primeira_liga,490868,Jan Bednarek,10,1,8,1,0.814,10,1,0.914,0,0
+primeira_liga,500934,Raphael Guzzo,5,1,2,1,0.597,0,0,0.0,0,0
+primeira_liga,520450,Maxime Dominguez,3,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,522771,Paulo Henrique,12,1,5,0,0.307,7,1,0.422,0,0
+primeira_liga,524434,João Palhinha,18,0,7,0,0.342,10,0,0.626,0,0
+primeira_liga,554285,Rochinha,10,0,0,0,0.0,1,0,0.036,0,0
+primeira_liga,566467,Gil Dias,7,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,574662,Joan Jordán,3,1,0,0,0.0,1,0,0.053,0,0
+primeira_liga,575065,José Gomes,2,0,1,0,0.105,1,0,0.105,0,0
+primeira_liga,575229,Héctor Hernández,19,4,4,0,0.219,3,0,0.144,0,0
+primeira_liga,586719,Murilo,29,3,0,0,0.0,7,1,0.424,0,1
+primeira_liga,603808,João Carvalho,25,0,0,0,0.0,7,0,0.366,0,0
+primeira_liga,623698,In-Beom Hwang,3,1,0,0,0.0,0,0,0.0,0,0
+primeira_liga,637749,Vangelis Pavlidis,44,16,8,1,1.504,6,2,1.163,2,0
+primeira_liga,664226,Pablo Rosario,10,0,1,0,0.324,2,0,0.356,0,0
+primeira_liga,667952,Samu,25,1,2,0,0.099,5,0,0.316,0,0
+primeira_liga,671855,Fran Navarro,12,1,2,0,0.132,2,0,0.598,0,0
+primeira_liga,683761,Javi Sánchez,6,0,1,0,0.173,2,0,0.216,0,0
+primeira_liga,688876,Dodi Lukébakio,7,0,0,0,0.0,3,0,0.097,0,0
+primeira_liga,697190,Jérémy Livolant,6,0,0,0,0.0,1,0,0.049,0,0
+primeira_liga,722778,Ferro,3,0,2,0,0.148,2,0,0.148,0,0
+primeira_liga,726551,Cihan Kahraman,12,1,0,0,0.0,4,0,0.179,0,0
+primeira_liga,734287,Alexander Bah,13,1,4,1,0.555,3,0,0.215,0,0
+primeira_liga,741434,Pedro Pacheco,4,0,0,0,0.0,4,0,0.389,0,0
+primeira_liga,756255,Léo Santos,5,1,4,1,0.521,5,1,0.526,1,0
+primeira_liga,766730,Arnel Jakupovic,23,2,7,0,0.573,8,1,0.465,0,1
+primeira_liga,770328,Naïs Djouahra,27,0,0,0,0.0,8,0,0.195,0,0
+primeira_liga,776584,Pedro Amaral,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,792303,Luis Suárez,37,9,7,1,1.194,3,0,0.069,0,0
+primeira_liga,793256,Filipe Soares,4,0,1,0,0.103,1,0,0.01,0,0
+primeira_liga,814869,Rafik Guitane,13,1,0,0,0.0,4,0,0.108,0,0
+primeira_liga,816001,Carvalho,3,0,2,0,0.183,2,0,0.183,0,0
+primeira_liga,816222,Tiago Esgaio,7,0,5,0,0.34,4,0,0.303,0,0
+primeira_liga,816223,Stephen Eustaquio,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,819871,Abdu Conté,1,0,0,0,0.0,1,0,0.045,0,0
+primeira_liga,819916,André Vidigal,12,2,1,0,0.445,3,0,0.11,0,0
+primeira_liga,824642,Pedro Ferreira,8,0,0,0,0.0,2,0,0.12,0,0
+primeira_liga,850356,Pepê,20,0,2,0,0.184,6,0,0.224,0,0
+primeira_liga,861962,Toni Borevković,6,1,5,0,0.431,5,0,0.431,0,0
+primeira_liga,864304,Orest Lebedenko,7,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,869364,Tommie van de Looi,8,0,0,0,0.0,1,0,0.012,0,0
+primeira_liga,877568,Jordan Holsgrove,9,0,0,0,0.0,3,0,0.118,0,0
+primeira_liga,887683,Wesley,8,1,1,1,0.025,0,0,0.0,0,0
+primeira_liga,889785,Jonas Wind,4,1,1,0,0.086,1,0,0.086,0,0
+primeira_liga,890500,Lawrence Ofori,7,1,0,0,0.0,3,0,0.083,0,0
+primeira_liga,891744,Weverson,3,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,892175,Cristian Ferreira,1,0,0,0,0.0,1,0,0.014,0,0
+primeira_liga,892751,Alan,4,1,0,0,0.0,1,0,0.033,0,0
+primeira_liga,899701,Fotis Ioannidis,17,2,3,0,0.335,3,0,0.317,0,0
+primeira_liga,902383,Nehuén Pérez,1,1,1,1,0.382,1,1,0.382,1,0
+primeira_liga,902693,Liziero,3,1,0,0,0.0,1,0,0.048,0,0
+primeira_liga,914964,Marios Vrousai,6,0,1,0,0.031,1,0,0.019,0,0
+primeira_liga,917209,Guilherme Romão,6,0,1,0,0.014,2,0,0.083,0,0
+primeira_liga,919374,Francisco Moura,2,0,1,0,0.18,1,0,0.039,0,0
+primeira_liga,919848,Gustaf Lagerbielke,11,1,10,1,0.911,10,1,1.19,1,0
+primeira_liga,927102,Min-Kyu Song,10,1,1,0,0.029,2,0,0.04,0,0
+primeira_liga,927647,Víctor Gómez,14,0,5,0,0.342,6,0,0.434,0,0
+primeira_liga,929680,André Clovis,34,5,9,2,1.875,8,3,1.972,1,0
+primeira_liga,930065,Leandro Barreiro,11,2,3,1,0.913,4,1,0.581,1,0
+primeira_liga,933639,Yanis Begraoui,23,3,1,0,0.027,1,0,0.027,0,0
+primeira_liga,937982,Vladan Danilovic,6,1,2,0,0.167,3,0,0.171,0,0
+primeira_liga,938392,Maracás,3,0,2,0,0.161,3,0,0.241,0,0
+primeira_liga,940443,Nabili Touaizi,4,0,2,0,0.041,2,0,0.041,0,0
+primeira_liga,942377,Nils Mortimer Moreno,9,0,0,0,0.0,3,0,0.09,0,0
+primeira_liga,949666,Dominik Steczyk,1,0,1,0,0.088,0,0,0.0,0,0
+primeira_liga,950504,Mons Bassouamina,8,0,2,0,0.248,3,0,0.379,0,0
+primeira_liga,954092,Santiago Giménez,4,1,1,0,0.138,0,0,0.0,0,0
+primeira_liga,955586,Mohamed Bouldini,3,1,1,0,0.022,0,0,0.0,0,0
+primeira_liga,955806,Romain Correia,9,1,2,1,0.221,5,1,0.422,1,0
+primeira_liga,957122,Ianis Stoica,24,4,3,1,0.336,5,0,0.309,0,0
+primeira_liga,958222,Giorgos Liavas,6,0,0,0,0.0,3,0,0.203,0,0
+primeira_liga,958529,Anthony Correia,4,0,2,0,0.181,3,0,0.725,0,0
+primeira_liga,972080,Roland Galcík,6,1,0,0,0.0,0,0,0.0,0,0
+primeira_liga,976003,Tomás Tavares,1,0,0,0,0.0,1,0,0.014,0,0
+primeira_liga,982245,William Kokolo,3,0,0,0,0.0,3,0,0.047,0,0
+primeira_liga,1014983,Diogo Calila,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1021834,Jakub Kiwior,7,1,3,1,0.323,6,1,0.458,1,0
+primeira_liga,1027396,Barbero,27,6,16,4,2.498,2,1,0.107,1,0
+primeira_liga,1030839,Robinho,5,0,0,0,0.0,3,0,0.037,0,0
+primeira_liga,1031656,Maxi Araújo,18,2,0,0,0.0,5,0,0.225,0,0
+primeira_liga,1031759,Léo Realpe,2,0,1,0,0.081,1,0,0.081,0,0
+primeira_liga,1033167,Alassana Jatta,1,0,0,0,0.0,1,0,0.316,0,0
+primeira_liga,1044194,Vinícius,23,2,1,0,0.15,3,0,0.272,0,0
+primeira_liga,1067260,Jakub Kaminski,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1067806,Dario Spikic,4,0,0,0,0.0,1,0,0.016,0,0
+primeira_liga,1069628,Matchoi,6,2,2,1,0.304,0,0,0.0,0,0
+primeira_liga,1070776,Rodrigo Zalazar,13,2,0,0,0.0,4,0,0.109,0,0
+primeira_liga,1072255,Welinton,3,1,3,1,0.22,1,1,0.138,1,0
+primeira_liga,1072454,Kevin Höög Jansson,8,0,3,0,0.608,5,0,0.695,0,0
+primeira_liga,1077665,Lucas Soares,6,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1079056,Zaidu Sanusi,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1080508,Rodrigo Pinheiro,2,0,1,0,0.057,1,0,0.057,0,0
+primeira_liga,1083204,Borja Sainz,20,7,0,0,0.0,2,0,0.07,0,0
+primeira_liga,1085674,Samuel Dahl,7,1,0,0,0.0,3,0,0.187,0,0
+primeira_liga,1088053,Miguel Baeza,14,2,0,0,0.0,3,1,0.173,0,0
+primeira_liga,1088066,Jhon Durán,10,1,1,0,0.077,1,0,0.077,0,0
+primeira_liga,1088753,Geny Catamo,20,2,0,0,0.0,5,0,0.112,0,0
+primeira_liga,1089750,Antef Tsoungui,7,0,0,0,0.0,2,0,0.103,0,0
+primeira_liga,1097853,Nilton Varela,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1098366,Ricard Sánchez,5,1,1,0,0.091,1,0,0.058,0,0
+primeira_liga,1102246,Adrián Butzke,15,1,9,0,0.563,5,0,0.311,0,0
+primeira_liga,1108006,Marco Essimi,1,0,1,0,0.031,0,0,0.0,0,0
+primeira_liga,1110862,Stélios Andreou,1,0,0,0,0.0,1,0,0.056,0,0
+primeira_liga,1116734,Gabriel Veiga,31,7,0,0,0.0,3,0,0.221,0,0
+primeira_liga,1118195,Luan Patrick,3,0,1,0,0.059,2,0,0.23,0,0
+primeira_liga,1118703,Pablo Gozálbez,4,0,0,0,0.0,2,0,0.054,0,0
+primeira_liga,1118906,Nelson Abbey,1,0,0,0,0.0,1,0,0.015,0,0
+primeira_liga,1119687,Georgios Vagiannidis,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1127007,Chiquinho,24,2,3,0,0.238,8,1,0.381,0,1
+primeira_liga,1127306,Nile John,17,3,0,0,0.0,3,1,0.24,0,1
+primeira_liga,1130711,Lucas Figueiredo,20,3,1,0,0.11,5,0,0.483,0,0
+primeira_liga,1139353,Alfonso Trezza,15,1,4,0,0.876,3,0,0.387,0,0
+primeira_liga,1150326,Rúben Pereira,3,1,2,1,0.182,3,1,0.503,1,0
+primeira_liga,1150871,Kiko Bondoso,1,0,0,0,0.0,1,0,0.049,0,0
+primeira_liga,1156380,Eduardo Quaresma,2,0,2,0,0.105,2,0,0.105,0,0
+primeira_liga,1159229,Claudio Mendes,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1159237,Pau Víctor,22,5,2,0,0.202,3,0,0.493,0,0
+primeira_liga,1160390,Jose Fontán,6,2,2,0,0.112,4,1,0.304,1,0
+primeira_liga,1160747,Joelson Fernandes,12,0,0,0,0.0,3,0,0.187,0,0
+primeira_liga,1165477,Telmo Arcanjo,2,0,0,0,0.0,1,0,0.008,0,0
+primeira_liga,1165710,Gonçalo Inácio,6,1,6,1,0.692,6,1,0.692,1,0
+primeira_liga,1169353,Georgios Koutsias,18,7,2,0,0.698,4,0,0.252,0,0
+primeira_liga,1173684,Gabriel Silva,12,1,4,0,0.585,3,1,0.235,0,0
+primeira_liga,1174305,David Sousa,11,1,9,1,0.648,11,1,0.704,1,0
+primeira_liga,1174629,Rildo,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1178054,Stavros Gavriel,10,0,0,0,0.0,1,0,0.04,0,0
+primeira_liga,1183735,Nikolaos Michelis,3,0,2,0,0.082,2,0,0.082,0,0
+primeira_liga,1186684,Alan Varela,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1187131,Abraham Marcus,21,4,4,0,0.243,2,1,0.086,0,0
+primeira_liga,1187283,Tomás Araújo,7,0,6,0,0.404,6,0,0.404,0,0
+primeira_liga,1188577,João Goulart,1,0,0,0,0.0,1,0,0.018,0,0
+primeira_liga,1190493,Alioune Ndoye,29,1,16,1,1.63,8,0,0.561,0,0
+primeira_liga,1190762,Andreas Lausen,13,0,0,0,0.0,3,0,0.156,0,0
+primeira_liga,1192386,Henrique Araújo,19,1,7,0,1.193,4,0,0.464,0,0
+primeira_liga,1192398,Georgiy Sudakov,14,1,2,0,0.136,1,0,0.04,0,0
+primeira_liga,1195295,Tamble Monteiro,11,2,5,1,0.784,3,1,0.67,0,0
+primeira_liga,1198071,Manu Silva,2,0,0,0,0.0,1,0,0.036,0,0
+primeira_liga,1202918,Roko Jurišić,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1203521,Paulo Moreira,3,1,0,0,0.0,2,0,0.027,0,0
+primeira_liga,1203886,Sergio Barcia,5,0,3,0,0.186,3,0,0.184,0,0
+primeira_liga,1204394,Tamás Nikitscher,3,0,1,0,0.024,1,0,0.024,0,0
+primeira_liga,1208987,Óscar Aranda,15,2,0,0,0.0,4,0,0.145,0,0
+primeira_liga,1209573,Paulinho,2,2,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1210508,Diogo Nascimento,3,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1228558,Andreas Schjelderup,20,1,0,0,0.0,7,0,0.496,0,0
+primeira_liga,1230595,Malik Sellouki,5,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1230671,Pedro Bondo,4,0,0,0,0.0,2,0,0.026,0,0
+primeira_liga,1232172,Zeno Debast,1,0,0,0,0.0,1,0,0.059,0,0
+primeira_liga,1232793,Fernando Medrano,3,0,0,0,0.0,2,0,0.02,0,0
+primeira_liga,1235068,Denis Huseinbasic,8,0,0,0,0.0,2,0,0.076,0,0
+primeira_liga,1238148,Simo Bouzaidi,6,1,0,0,0.0,1,0,0.024,0,0
+primeira_liga,1242261,Adrian Barišić,5,0,3,0,0.182,4,0,0.3,0,0
+primeira_liga,1242634,Marvin Gilbert,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1242656,Chiheb Labidi,9,0,1,0,0.047,1,0,0.047,0,0
+primeira_liga,1254302,André Lacximicant,21,0,5,0,0.279,3,0,0.17,0,0
+primeira_liga,1254743,Ryan Guilherme,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1256650,Gustavo Garcia,2,0,1,0,0.263,1,0,0.263,0,0
+primeira_liga,1256692,Zé Vítor,12,1,5,0,0.468,8,0,0.712,0,0
+primeira_liga,1257305,Sorriso,21,2,2,0,0.367,7,1,0.832,1,0
+primeira_liga,1259680,Lovro Zvonarek,18,3,4,0,0.335,5,1,0.156,0,0
+primeira_liga,1269404,Taichi Fukui,15,1,0,0,0.0,8,0,0.256,0,0
+primeira_liga,1274539,Soufiane Messeguem,18,3,0,0,0.0,9,0,0.258,0,0
+primeira_liga,1282445,Maga,1,0,0,0,0.0,1,0,0.024,0,0
+primeira_liga,1283074,Alexandre Duville-Parsemain,6,1,1,0,0.051,1,0,0.029,0,0
+primeira_liga,1285510,Rodrigo Andrade,4,0,0,0,0.0,1,0,0.055,0,0
+primeira_liga,1285528,João Mendes,13,0,0,0,0.0,8,0,0.163,0,0
+primeira_liga,1285540,Sidney Lima,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1286192,Fally Mayulu,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1287747,Zé Carlos,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1287941,Gabri Martínez,15,3,1,0,0.066,2,1,0.704,1,0
+primeira_liga,1289171,Gábor Szalai,5,1,1,0,0.143,2,0,0.436,0,0
+primeira_liga,1292369,Jean-Baptiste Gorby,5,0,0,0,0.0,1,0,0.023,0,0
+primeira_liga,1299499,Evans Maurin,2,0,1,0,0.098,0,0,0.0,0,0
+primeira_liga,1300653,Demir Tiknaz,3,0,0,0,0.0,1,0,0.067,0,0
+primeira_liga,1302813,Martín Fernández,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1305565,Dawda Camara,17,5,5,2,0.87,1,0,0.084,0,0
+primeira_liga,1310480,Sergi Altimira,10,1,2,0,0.052,3,0,0.143,0,0
+primeira_liga,1313374,Leonardo Vonić,15,2,3,0,0.127,2,0,0.521,0,0
+primeira_liga,1315571,Tamás Szucs,5,1,0,0,0.0,3,0,0.048,0,0
+primeira_liga,1316124,Matheus França,8,1,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1318686,Alessandro Circati,2,0,2,0,0.029,2,0,0.029,0,0
+primeira_liga,1323629,Óscar Rivas,3,0,3,0,0.305,3,0,0.305,0,0
+primeira_liga,1324047,Víctor Rofino,2,1,2,1,0.118,2,1,0.118,1,0
+primeira_liga,1325525,Dinis Pinto,14,1,4,0,0.164,6,0,0.342,0,0
+primeira_liga,1325998,Iván Fresneda,10,0,1,0,0.115,1,0,0.083,0,0
+primeira_liga,1327214,Nestory Irankunda,13,0,0,0,0.0,5,0,0.187,0,0
+primeira_liga,1327518,Lohann Doucet,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1328820,Hyun-Ju Lee,6,0,0,0,0.0,1,0,0.021,0,0
+primeira_liga,1331118,Tiago Ribeiro,14,2,0,0,0.0,3,0,0.129,0,0
+primeira_liga,1336918,Daniel,4,0,0,0,0.0,2,0,0.098,0,0
+primeira_liga,1339345,Issa Doumbia,12,0,1,0,0.09,2,0,0.113,0,0
+primeira_liga,1348741,Adrian Bajrami,1,0,1,0,0.232,1,0,0.232,0,0
+primeira_liga,1350681,Dylan Nandín,12,2,2,0,0.25,1,0,0.056,0,0
+primeira_liga,1352923,Enzo Barrenechea,1,0,1,0,0.095,1,0,0.095,0,0
+primeira_liga,1353472,Brian Mansilla,3,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1356299,Pedro Santos,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1356327,Rafael Fernandes,3,0,2,0,0.319,3,0,0.754,0,0
+primeira_liga,1356599,Pedro Santos,6,1,0,0,0.0,1,0,0.042,0,0
+primeira_liga,1356804,Tom Moustier,4,0,2,0,0.154,0,0,0.0,0,0
+primeira_liga,1359270,Milan Robin,5,0,1,0,0.181,0,0,0.0,0,0
+primeira_liga,1362306,Bernardo Schappo,2,0,2,0,0.187,2,0,0.187,0,0
+primeira_liga,1362632,Leandro Antonetti,31,5,13,3,1.975,7,1,0.942,0,0
+primeira_liga,1363660,Gianluca Prestianni,41,8,1,0,0.112,8,0,0.229,0,0
+primeira_liga,1363788,Finn van Breemen,5,1,3,1,0.588,5,1,0.74,1,0
+primeira_liga,1366937,Jovan Milosevic,15,0,6,0,0.273,5,0,0.237,0,0
+primeira_liga,1367043,João Veloso,4,1,1,0,0.094,2,1,0.058,0,0
+primeira_liga,1367941,Markus Gustav Jensen,6,1,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1372284,Beni,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1374498,Diogo Prioste,9,0,0,0,0.0,1,0,0.029,0,0
+primeira_liga,1374499,Diogo Spencer,7,0,0,0,0.0,2,0,0.032,0,0
+primeira_liga,1376137,Stefan Lekovic,7,0,5,0,0.26,4,0,0.179,0,0
+primeira_liga,1380814,Matheus Dias,6,0,2,0,0.093,1,0,0.077,0,0
+primeira_liga,1383372,Leny Meyer,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1386766,Gabriel Rukavina,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1387439,Alberto Costa,12,0,2,0,0.23,4,0,1.113,0,0
+primeira_liga,1388078,Mohamed El Boukammiri,13,1,0,0,0.0,3,0,0.089,0,0
+primeira_liga,1388225,Victor Andersson,2,0,1,0,0.243,0,0,0.0,0,0
+primeira_liga,1393510,Gustavo Silva,30,2,9,0,1.054,7,0,0.306,0,0
+primeira_liga,1393659,Danel Dongmo,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1393748,Joel da Silva,1,0,1,0,0.031,1,0,0.031,0,0
+primeira_liga,1395939,Mario Dorgeles,11,0,0,0,0.0,2,0,0.423,0,0
+primeira_liga,1401581,Álvaro Zamora,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1402324,Vivaldo Semedo,10,3,2,1,0.375,2,1,0.375,1,0
+primeira_liga,1403350,Andreas-Richardos Ntoi,3,0,1,0,0.016,1,0,0.016,0,0
+primeira_liga,1404134,Carlos Eduardo,3,0,2,0,0.279,0,0,0.0,0,0
+primeira_liga,1404949,Martim Fernandes,4,1,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1406300,Deniz Gül,4,0,1,0,0.131,0,0,0.0,0,0
+primeira_liga,1413282,Fabrício Garcia,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1413628,Gonçalo Nogueira,6,1,2,0,0.116,0,0,0.0,0,0
+primeira_liga,1413843,Gilberto Batista,2,0,1,0,0.012,1,0,0.012,0,0
+primeira_liga,1413926,Max Scholze,5,1,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1414859,Samuel Aghehowa,12,1,6,0,0.434,5,0,0.426,0,0
+primeira_liga,1418042,Xavi Sintes,2,0,0,0,0.0,1,0,0.062,0,0
+primeira_liga,1418639,Tiago Andrade,15,3,0,0,0.0,5,0,0.152,0,0
+primeira_liga,1418747,João Rego,19,1,3,0,0.09,5,0,0.138,0,0
+primeira_liga,1422964,Samuel Bamba,7,1,1,0,0.027,1,0,0.077,0,0
+primeira_liga,1425101,Silas Andersen,3,0,1,0,0.224,3,0,0.666,0,0
+primeira_liga,1425768,Antonio Espigares,2,0,1,0,0.019,2,0,0.089,0,0
+primeira_liga,1432570,Michael Dacosta,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1433007,Ismael Sierra,9,0,6,0,0.226,8,0,0.349,0,0
+primeira_liga,1435030,Francisco Petrasso,3,1,2,1,0.208,2,1,0.208,1,0
+primeira_liga,1435443,Patrick Ouotro,3,0,2,0,0.121,2,0,0.398,0,0
+primeira_liga,1436250,Gabi Pereira,2,0,0,0,0.0,1,0,0.057,0,0
+primeira_liga,1436856,Victor Froholdt,17,3,5,0,0.375,3,0,0.144,0,0
+primeira_liga,1436985,Tidjany Touré,12,0,1,0,0.017,2,0,0.054,0,0
+primeira_liga,1437469,Martín Tejón,31,1,1,0,0.103,9,1,0.587,1,0
+primeira_liga,1437856,Mateja Stjepanović,1,0,1,0,0.017,1,0,0.017,0,0
+primeira_liga,1442442,Pedro Silva Rosas,7,0,0,0,0.0,3,0,0.043,0,0
+primeira_liga,1446701,Cédric Nuozzi,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1452500,Julien Lomboto,1,0,1,0,0.137,1,0,0.137,0,0
+primeira_liga,1458757,Luís Guilherme,11,2,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1459257,Pedro Lima,8,1,1,0,0.023,1,0,0.023,0,0
+primeira_liga,1459547,Ian Luccas,13,2,7,2,0.836,8,1,1.631,1,0
+primeira_liga,1459916,Tiago Brito,2,0,0,0,0.0,1,0,0.014,0,0
+primeira_liga,1461827,Robinho,3,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1463449,Tony Strata,8,0,0,0,0.0,4,0,0.082,0,0
+primeira_liga,1470001,Santi García,22,1,2,0,0.207,3,0,0.228,0,0
+primeira_liga,1477415,Daniel de la Cruz,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1477586,Marcos Peña,3,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1477850,Alejandro Mestanza,6,0,0,0,0.0,1,0,0.079,0,0
+primeira_liga,1481890,Roméo Beney,9,1,0,0,0.0,1,0,0.265,0,0
+primeira_liga,1482775,Allen Obando,6,0,5,0,0.284,3,0,0.185,0,0
+primeira_liga,1486264,Claudio Echeverri,11,1,0,0,0.0,2,0,0.046,0,0
+primeira_liga,1507906,Vasconcelos,3,1,0,0,0.0,2,1,0.057,1,0
+primeira_liga,1510990,Nail Omerović,9,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1513185,Patricio Salas,2,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1513663,Sebastian Clemmensen,7,1,0,0,0.0,1,0,0.054,0,0
+primeira_liga,1521007,Maurice Boakye,8,1,2,0,0.074,2,0,0.129,0,0
+primeira_liga,1521229,Emanuel Moreira,3,0,2,0,0.068,3,0,0.093,0,0
+primeira_liga,1521234,Diogo Travassos,8,0,0,0,0.0,3,0,0.063,0,0
+primeira_liga,1523092,Francisco Gonçalves,3,0,1,0,0.013,1,0,0.013,0,0
+primeira_liga,1524512,Peixinho,5,1,0,0,0.0,2,0,0.047,0,0
+primeira_liga,1524670,Diego Rodrigues,7,1,0,0,0.0,1,0,0.035,0,0
+primeira_liga,1524671,Francisco Chissumba,6,1,0,0,0.0,2,0,0.034,0,0
+primeira_liga,1524672,Vasco Moreira,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1525010,Kiko,5,1,0,0,0.0,2,0,0.025,0,0
+primeira_liga,1525164,Pedro Carvalho,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1525414,Manuel Mendonça,14,2,0,0,0.0,5,1,0.489,0,0
+primeira_liga,1525416,Rafael Nel,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1525452,Brenner,17,3,0,0,0.0,1,0,0.02,0,0
+primeira_liga,1526558,Selvi Clua,10,2,5,0,0.268,7,1,0.592,0,0
+primeira_liga,1526602,Espen van Ee,4,1,0,0,0.0,1,0,0.027,0,0
+primeira_liga,1526704,Jesse Derry,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1526773,Lucas Mincarelli Davin,1,0,0,0,0.0,1,0,0.01,0,0
+primeira_liga,1527142,Mathias De Amorim,7,0,0,0,0.0,2,0,0.038,0,0
+primeira_liga,1533783,Rudi Almeida,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1536269,Pablo Ruan,12,1,2,0,0.128,1,0,0.02,0,0
+primeira_liga,1553104,Matija Mitrović,6,0,1,0,0.069,2,0,0.127,0,0
+primeira_liga,1553491,José Silva,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1558067,Leandro Santos,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1558824,Songa Chipyoka,5,0,0,0,0.0,1,0,0.012,0,0
+primeira_liga,1559610,Beni Souza,6,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1562034,Steven Baseya,3,0,2,0,0.096,3,0,0.256,0,0
+primeira_liga,1570655,Luis Fernando,14,2,1,0,0.009,2,0,0.022,0,0
+primeira_liga,1573564,David Moreira,6,0,1,0,0.062,2,0,0.101,0,0
+primeira_liga,1574202,Gil Martins,17,1,1,0,0.107,2,0,0.167,0,0
+primeira_liga,1578180,Rayan Lucas,3,0,2,0,0.513,3,0,0.604,0,0
+primeira_liga,1579303,Simón García,1,0,1,0,0.09,1,0,0.09,0,0
+primeira_liga,1580427,William Gomes,22,2,0,0,0.0,4,0,0.183,0,0
+primeira_liga,1604179,Yaya Bojang,3,0,3,0,0.09,3,0,0.09,0,0
+primeira_liga,1609327,Ibrahima Ba,3,0,2,0,0.167,2,0,0.167,0,0
+primeira_liga,1611573,Jalen Blesa,13,3,2,1,0.163,1,0,0.028,0,0
+primeira_liga,1613999,Maranhão,7,0,2,0,0.112,1,0,0.086,0,0
+primeira_liga,1615930,Daniel Borges,6,0,2,0,0.147,2,0,0.185,0,0
+primeira_liga,1623143,Njoya Kader,5,2,1,1,0.199,2,1,0.398,1,0
+primeira_liga,1627205,Yeimar Mosquera,1,1,1,1,0.083,1,1,0.083,1,0
+primeira_liga,1636513,Souza,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1637671,João Pedro,1,0,0,0,0.0,1,0,0.06,0,0
+primeira_liga,1641845,João Guilherme,24,3,7,0,0.716,6,0,0.555,0,0
+primeira_liga,1647807,Oskar Pietuszewski,4,1,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1653548,Alisson Jesus,3,0,2,0,0.118,2,0,0.135,0,0
+primeira_liga,1663855,João Simões,3,0,1,0,0.13,0,0,0.0,0,0
+primeira_liga,1664552,Mateo Flores,7,0,2,0,0.045,0,0,0.0,0,0
+primeira_liga,1665354,Benjamin Pauwels,7,1,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1668273,Guilherme Liberato,4,0,1,0,0.007,3,0,0.305,0,0
+primeira_liga,1670286,Israel Isaac Ayuma,2,1,0,0,0.0,1,0,0.033,0,0
+primeira_liga,1670614,Isaac James,3,0,0,0,0.0,2,0,0.05,0,0
+primeira_liga,1681988,Ahmed Sidibé,4,0,2,0,0.052,2,0,0.052,0,0
+primeira_liga,1683704,Khaly,2,0,2,0,0.056,2,0,0.056,0,0
+primeira_liga,1685327,Kevin Prieto,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1688253,Guilherme Gomes,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1691190,Flávio Gonçalves,14,3,3,0,0.293,4,0,0.173,0,0
+primeira_liga,1692879,Oumar Camara,28,1,0,0,0.0,5,0,0.284,0,0
+primeira_liga,1693611,Diogo Bezerra,20,1,0,0,0.0,4,0,0.215,0,0
+primeira_liga,1695981,Lorougnon Gohi,10,1,0,0,0.0,1,0,0.049,0,0
+primeira_liga,1707494,Davy Gui,16,0,0,0,0.0,4,0,0.137,0,0
+primeira_liga,1709721,Thiago Balieiro,9,0,5,0,0.163,7,0,0.219,0,0
+primeira_liga,1712396,Gu Costa,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1757280,Ibrahim Alani,1,0,0,0,0.0,1,0,0.081,0,0
+primeira_liga,1759728,Djé Tavares,11,1,1,0,0.029,3,0,0.149,0,0
+primeira_liga,1759734,Henrique Silva,2,0,1,0,0.153,1,0,0.153,0,0
+primeira_liga,1763613,Daniel Banjaqui,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1777474,Tomás Marqués,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1783963,Umar Abubakar,6,0,5,0,0.545,3,0,0.457,0,0
+primeira_liga,1791597,Deivison,5,0,1,0,0.013,1,0,0.013,0,0
+primeira_liga,1791693,Álvaro Martínez,1,0,0,0,0.0,1,0,0.039,0,0
+primeira_liga,1793477,Miguel Nogueira,10,0,5,0,0.423,2,0,0.165,0,0
+primeira_liga,1797326,Santiago Serra,6,0,1,0,0.227,2,0,0.246,0,0
+primeira_liga,1797925,Landerson,6,1,0,0,0.0,2,0,0.075,0,0
+primeira_liga,1799316,Matheus Colombo,1,0,1,0,0.011,1,0,0.011,0,0
+primeira_liga,1801079,Léo Jacó,2,1,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1802474,Mohamed Kaba,7,0,4,0,0.534,1,0,0.016,0,0
+primeira_liga,1807642,Kevyn Monteiro,2,0,1,0,0.166,1,0,0.166,0,0
+primeira_liga,1813121,Zakaria Kassary,2,0,0,0,0.0,1,0,0.024,0,0
+primeira_liga,1876835,Tomas Rodrigues,1,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1897206,Eddy Doué,6,0,0,0,0.0,1,0,0.051,0,0
+primeira_liga,1927888,Sorriso,10,0,0,0,0.0,0,0,0.0,0,0
+primeira_liga,1927905,Walace França,16,4,9,2,0.787,6,1,0.228,1,0
+primeira_liga,1948618,Abdu Dafe,4,0,0,0,0.0,2,0,0.039,0,0
+primeira_liga,2129387,Jordan Arnolin,4,0,3,0,0.084,4,0,0.119,0,0
+primeira_liga,2131164,Miguel Patricio,8,1,1,1,0.224,1,0,0.016,0,0
+serie_b,56994,Nicolò Brighenti,3,1,1,0,0.27,2,1,0.848,1,0
+serie_b,73873,Matteo Baldi,3,0,1,0,0.008,3,0,0.22,0,0
+serie_b,111739,Simone Romagnoli,1,0,1,0,0.137,1,0,0.137,0,0
+serie_b,168727,Artur Ioniţă,13,1,7,1,0.576,5,1,0.301,0,0
+serie_b,182836,Marco D'Alessandro,3,1,0,0,0.0,0,0,0.0,0,0
+serie_b,187360,Simone Verdi,5,1,0,0,0.0,0,0,0.0,0,0
+serie_b,193441,Lorenzo Insigne,20,4,1,1,0.125,4,0,0.226,0,0
+serie_b,195416,Antonio Caracciolo,2,0,0,0,0.0,2,0,0.034,0,0
+serie_b,242711,Dimitri Bisoli,7,0,1,0,0.089,1,0,0.089,0,0
+serie_b,244809,Mattia Valoti,17,0,4,0,0.467,5,0,0.513,0,0
+serie_b,252650,Gianluca Caprari,4,0,0,0,0.0,2,0,0.078,0,0
+serie_b,267260,Gastón Brugman,10,0,0,0,0.0,3,0,0.132,0,0
+serie_b,267374,Hernani,16,1,1,0,0.183,2,0,0.166,0,0
+serie_b,279820,Matteo Bianchetti,2,0,1,0,0.023,2,0,0.041,0,0
+serie_b,282700,Stefano Scognamillo,6,0,3,0,0.296,5,0,0.414,0,0
+serie_b,290604,Joel Pohjanpalo,36,6,8,0,0.738,7,1,0.677,0,0
+serie_b,299393,Salvatore Molina,8,1,1,0,0.077,4,0,0.191,0,0
+serie_b,299875,Matteo Brunori,22,6,3,0,0.478,7,1,1.049,1,0
+serie_b,299886,Kevin Lasagna,9,0,4,0,0.315,3,0,0.15,0,0
+serie_b,299949,Pietro Iemmello,33,4,3,1,0.26,3,0,0.386,0,0
+serie_b,301023,Armando Izzo,7,1,2,0,0.086,5,0,0.188,0,0
+serie_b,309726,Andrea Belotti,24,7,6,2,1.162,6,2,1.162,2,0
+serie_b,365268,Dimitrios Sounas,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,365447,Francesco Forte,4,0,1,0,0.023,1,0,0.056,0,0
+serie_b,365448,Gennaro Acampora,4,1,0,0,0.0,2,0,0.055,0,0
+serie_b,395651,Stefan Gartenmann,2,0,1,0,0.028,1,0,0.028,0,0
+serie_b,406505,Paweł Dawidowicz,4,0,3,0,0.281,4,0,0.345,0,0
+serie_b,413160,Andrea Petagna,10,0,1,0,0.015,2,0,0.048,0,0
+serie_b,413546,Niccolò Belloni,4,0,1,0,0.172,0,0,0.0,0,0
+serie_b,414924,Francesco Zampano,8,0,0,0,0.0,3,0,0.054,0,0
+serie_b,415017,Mattia Bani,2,0,2,0,0.332,2,0,0.332,0,0
+serie_b,415404,Leonardo Mancuso,19,3,1,0,0.014,1,0,0.053,0,0
+serie_b,421773,Filippo Costa,6,0,0,0,0.0,3,0,0.104,0,0
+serie_b,424614,Caleb Ekuban,4,0,2,0,0.194,2,0,0.148,0,0
+serie_b,435983,Alberto Cerri,14,0,8,0,0.673,5,0,0.224,0,0
+serie_b,438507,Federico Di Francesco,4,0,0,0,0.0,0,0,0.0,0,0
+serie_b,439148,Morten Thorsby,7,0,2,0,0.087,1,0,0.061,0,0
+serie_b,447488,Alex Ferrari,4,0,1,0,0.018,3,0,0.951,0,0
+serie_b,465404,Gennaro Tutino,28,3,6,1,0.892,10,0,1.101,0,0
+serie_b,466113,Jari Vandeputte,13,0,0,0,0.0,4,0,0.154,0,0
+serie_b,469939,Liam Henderson,25,2,2,1,0.181,5,0,0.213,0,0
+serie_b,478081,Mattia Maita,13,0,0,0,0.0,4,0,0.102,0,0
+serie_b,480014,Pietro Ceccaroni,5,0,4,0,0.137,3,0,0.099,0,0
+serie_b,482419,Tommaso Biasci,9,0,1,0,0.054,0,0,0.0,0,0
+serie_b,488525,Luca Palmiero,4,0,0,0,0.0,2,0,0.058,0,0
+serie_b,491798,Alessandro Bellemo,6,0,0,0,0.0,4,0,0.134,0,0
+serie_b,500759,Francesco Di Mariano,9,1,2,0,0.086,2,0,0.152,0,0
+serie_b,506248,Ivan Marconi,4,0,4,0,0.227,4,0,0.227,0,0
+serie_b,506309,Gian Marco Ferrari,1,0,1,0,0.014,1,0,0.014,0,0
+serie_b,506776,Stefano Moreo,19,2,3,0,0.171,3,1,0.713,0,0
+serie_b,513982,Luca Mazzitelli,7,0,0,0,0.0,4,0,0.785,0,0
+serie_b,517829,Ettore Gliozzi,18,2,1,0,0.03,0,0,0.0,0,0
+serie_b,518522,Andrea Tiritiello,13,2,7,0,0.404,9,1,0.512,1,0
+serie_b,519192,Lorenzo Venuti,3,0,3,0,0.221,1,0,0.041,0,0
+serie_b,521964,Gabriele Moncini,15,1,6,0,0.581,5,1,0.642,1,0
+serie_b,526237,Mauro Coppolaro,1,0,0,0,0.0,1,0,0.089,0,0
+serie_b,526450,Emmanuel Quartsin Gyasi,3,0,2,0,0.115,0,0,0.0,0,0
+serie_b,527563,Paulo Azzi,7,0,1,0,0.091,1,0,0.019,0,0
+serie_b,543306,Federico Bonazzoli,44,7,5,1,0.193,6,0,0.319,0,0
+serie_b,545703,Nicolás Schiavi,17,1,0,0,0.0,5,0,0.116,0,0
+serie_b,553401,Davide Adorni,1,0,0,0,0.0,1,0,0.205,0,0
+serie_b,566560,Marcos Curado,7,0,7,0,1.173,7,0,1.173,0,0
+serie_b,566776,Alessandro Gabrielloni,5,0,3,0,0.204,1,0,0.117,0,0
+serie_b,571306,Antonio Palumbo,16,2,1,0,0.064,2,0,0.085,0,0
+serie_b,571454,Julián Illanes,3,0,3,0,0.205,3,0,0.205,0,0
+serie_b,574850,Fabio Gerli,8,0,0,0,0.0,1,0,0.019,0,0
+serie_b,575364,Alberto Grassi,2,0,0,0,0.0,1,0,0.02,0,0
+serie_b,575731,Jacopo Petriccione,10,0,0,0,0.0,5,0,0.22,0,0
+serie_b,583659,Arturo Calabresi,5,2,1,1,0.1,1,1,0.1,1,0
+serie_b,591809,Mattia Bortolussi,6,0,3,0,0.303,0,0,0.0,0,0
+serie_b,604330,Sebastiano Luperto,9,0,4,0,0.249,6,0,0.314,0,0
+serie_b,607149,Andrea Favilli,11,0,8,0,0.521,0,0,0.0,0,0
+serie_b,612526,Simone Pontisso,4,0,0,0,0.0,0,0,0.0,0,0
+serie_b,617057,Kevin Varas,8,1,0,0,0.0,1,0,0.044,0,0
+serie_b,624591,Luca Parodi,2,0,1,0,0.055,2,0,0.082,0,0
+serie_b,625427,Mattia Finotto,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,625797,Grigoris Kastanos,7,0,0,0,0.0,3,0,0.067,0,0
+serie_b,630278,Tobias Lauritsen,14,0,8,0,0.705,2,0,0.032,0,0
+serie_b,643283,Claudio Morra,16,2,2,0,0.146,3,1,0.239,0,0
+serie_b,650613,Oliver Abildgaard,22,0,13,0,0.919,13,0,0.826,0,0
+serie_b,664607,Luca Vignali,13,0,1,0,0.039,5,0,0.175,0,0
+serie_b,665297,Manuel Cicconi,8,0,0,0,0.0,3,0,0.111,0,0
+serie_b,665312,Francesco Paolo Salvemini,35,4,10,2,0.937,8,0,0.46,0,0
+serie_b,665313,Leonardo Sernicola,7,1,0,0,0.0,2,1,0.42,0,0
+serie_b,667790,Suat Serdar,2,0,0,0,0.0,0,0,0.0,0,0
+serie_b,670928,Giuseppe Pezzella,3,1,0,0,0.0,2,1,0.043,1,0
+serie_b,674829,Filippo Bandinelli,11,1,0,0,0.0,3,0,0.083,0,0
+serie_b,675023,Danel Sinani,10,0,0,0,0.0,2,0,0.413,0,0
+serie_b,686102,Yann Karamoh,3,0,0,0,0.0,0,0,0.0,0,0
+serie_b,693160,Tommaso Augello,3,1,0,0,0.0,1,0,0.015,0,0
+serie_b,693591,Emil Bohinen,2,0,0,0,0.0,1,0,0.024,0,0
+serie_b,699398,Marco Tumminello,13,1,2,0,0.391,2,0,0.199,0,0
+serie_b,701801,Filippo Sgarbi,2,0,2,0,0.046,2,0,0.046,0,0
+serie_b,702395,Massimiliano Mangraviti,5,0,3,0,0.091,5,0,0.181,0,0
+serie_b,706967,Pietro Cianci,11,2,3,1,0.633,2,0,0.129,0,0
+serie_b,718850,Cristian Cauz,3,0,2,0,0.099,2,0,0.099,0,0
+serie_b,719946,Riccardo Marchizza,6,0,1,0,0.025,2,0,0.209,0,0
+serie_b,722983,Fabio Depaoli,10,0,3,0,0.089,3,0,0.159,0,0
+serie_b,725773,Loris Zonta,8,0,0,0,0.0,2,0,0.023,0,0
+serie_b,740161,David Okereke,37,5,2,1,0.752,2,0,0.207,0,0
+serie_b,743743,Leonardo Candellone,21,1,7,1,1.578,0,0,0.0,0,0
+serie_b,746831,Nicola Mosti,16,1,0,0,0.0,3,0,0.059,0,0
+serie_b,746835,Samuele Damiani,9,0,0,0,0.0,2,0,0.243,0,0
+serie_b,750029,Marco Olivieri,3,1,0,0,0.0,0,0,0.0,0,0
+serie_b,754438,Joseph Ceesay,16,2,2,0,0.604,2,1,0.342,1,0
+serie_b,767013,Antoine Bernede,6,0,0,0,0.0,1,0,0.029,0,0
+serie_b,772683,Luca Pandolfi,15,1,5,0,0.317,3,0,0.119,0,0
+serie_b,774716,Michele Collocolo,8,1,1,0,0.18,3,1,0.231,1,0
+serie_b,776970,Lorenzo Carissoni,3,0,1,0,0.108,1,0,0.056,0,0
+serie_b,782695,Luca Zanimacchia,2,0,0,0,0.0,0,0,0.0,0,0
+serie_b,789064,Giuseppe Cuomo,5,2,3,2,0.508,3,2,0.508,2,0
+serie_b,790725,Marco Curto,4,0,1,0,0.043,4,0,0.988,0,0
+serie_b,793048,Manuel De Luca,11,0,5,0,0.361,1,0,0.05,0,0
+serie_b,794245,Don Bolsius,9,1,0,0,0.0,0,0,0.0,0,0
+serie_b,799230,Federico Baschirotto,8,0,2,0,0.095,4,0,0.267,0,0
+serie_b,813711,Matias Antonini,14,4,9,2,0.944,11,3,1.131,0,0
+serie_b,814284,Filippo Delli Carri,10,1,8,1,0.272,10,1,0.398,1,0
+serie_b,814400,Antonio Candela,8,1,1,0,0.46,1,0,0.011,0,0
+serie_b,815366,Nahuel Estévez,5,0,0,0,0.0,2,0,0.033,0,0
+serie_b,815733,Francesco Mezzoni,6,0,1,0,0.583,5,0,0.842,0,0
+serie_b,816781,Fabio Maistro,34,1,2,0,0.11,10,0,0.401,0,0
+serie_b,818162,Jacopo Segre,18,2,2,1,0.104,5,0,0.145,0,0
+serie_b,818778,Shaka Mawuli,7,1,0,0,0.0,3,0,0.184,0,0
+serie_b,819874,Luca Magnino,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,820736,Marco Pompetti,13,1,0,0,0.0,5,0,0.624,0,0
+serie_b,820982,Gianluca Frabotta,14,0,2,0,0.351,4,0,0.4,0,0
+serie_b,822236,Dennis Tørset Johnsen,55,11,1,0,0.026,13,3,1.356,1,0
+serie_b,824623,Martin Frese,10,0,1,0,0.291,3,0,0.329,0,0
+serie_b,825823,Luigi Cuppone,41,2,3,0,0.165,9,0,0.655,0,0
+serie_b,834956,Giangiacomo Magnani,3,0,2,0,0.053,3,0,0.096,0,0
+serie_b,836436,Gabriel Strefezza,5,1,0,0,0.0,0,0,0.0,0,0
+serie_b,836682,Antonio Di Nardo,43,9,6,1,0.72,7,5,1.437,1,0
+serie_b,843153,Davide Buglio,2,0,1,0,0.059,0,0,0.0,0,0
+serie_b,844954,Luca Ravanelli,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,846006,Andrias Edmundsson,7,0,6,0,0.507,7,0,0.819,0,0
+serie_b,846647,Nunzio Lella,8,0,0,0,0.0,4,0,0.14,0,0
+serie_b,847357,Mehdi Léris,21,1,7,1,0.415,6,1,0.217,1,0
+serie_b,863130,Pedro Mendes,2,0,0,0,0.0,1,0,0.038,0,0
+serie_b,864006,Mattéo Tramoni,38,4,2,0,0.235,3,0,0.239,0,0
+serie_b,864770,Pietro Beruatto,20,0,0,0,0.0,8,0,0.259,0,0
+serie_b,867418,Leonardo Benedetti,4,0,1,0,0.137,0,0,0.0,0,0
+serie_b,867796,Marco Bellich,7,2,2,1,0.18,5,2,0.497,2,0
+serie_b,868449,Marco Carraro,9,0,0,0,0.0,5,0,0.136,0,0
+serie_b,878860,Andrea Ciofi,4,0,1,0,0.136,1,0,0.004,0,0
+serie_b,879064,Simone Santoro,22,1,2,0,0.168,6,1,0.295,1,0
+serie_b,881770,Kevin Piscopo,3,0,0,0,0.0,1,0,0.097,0,0
+serie_b,887689,Claudio Gomes,4,0,0,0,0.0,2,0,0.214,0,0
+serie_b,897315,Simone Canestrelli,3,1,3,1,0.344,3,1,0.344,1,0
+serie_b,909030,Abdou Harroui,28,2,1,0,0.035,4,0,0.133,0,0
+serie_b,912369,Christian Kouan,24,1,2,0,0.078,3,0,0.095,0,0
+serie_b,915238,Antoine Makoumbou,3,0,0,0,0.0,1,0,0.03,0,0
+serie_b,917808,Jérémy Le Douaron,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,918067,Marco Imperiale,4,0,2,0,0.217,3,0,0.252,0,0
+serie_b,921594,Domagoj Bradarić,4,0,0,0,0.0,1,0,0.055,0,0
+serie_b,923222,Samuele Mulattieri,16,3,3,1,0.354,2,0,0.257,0,0
+serie_b,931689,Mattia Viviani,5,0,0,0,0.0,1,0,0.022,0,0
+serie_b,933838,Salvatore Esposito,2,0,0,0,0.0,2,0,0.092,0,0
+serie_b,934873,Salvatore Elia,3,0,0,0,0.0,0,0,0.0,0,0
+serie_b,935405,Gabriele Gori,19,3,5,1,0.431,3,1,0.303,1,0
+serie_b,940440,Filippo Ranocchia,28,2,0,0,0.0,7,0,0.394,0,0
+serie_b,942203,Bjarki Steinn Bjarkason,5,0,0,0,0.0,0,0,0.0,0,0
+serie_b,949213,Colin Dagba,2,0,0,0,0.0,1,0,0.022,0,0
+serie_b,949731,Gabriele Zappa,12,1,0,0,0.0,3,0,0.103,0,0
+serie_b,951711,Alessandro Di Pardo,3,0,0,0,0.0,0,0,0.0,0,0
+serie_b,952496,Pietro Fusi,15,1,3,0,0.135,3,0,0.38,0,0
+serie_b,953590,Simone Zanon,11,0,0,0,0.0,5,0,0.137,0,0
+serie_b,953635,Armand Rada,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,953637,Emiliano Pattarello,22,1,1,0,0.02,5,0,0.13,0,0
+serie_b,954422,Michael Venturi,8,0,3,0,0.229,4,0,0.329,0,0
+serie_b,956291,Federico Gattoni,3,1,3,1,0.942,3,1,0.942,1,0
+serie_b,958401,Alessandro Vogliacco,4,0,1,0,0.066,1,0,0.012,0,0
+serie_b,959370,Lucas Felippe,6,0,0,0,0.0,4,0,0.131,0,0
+serie_b,959858,Davide Bettella,7,0,7,0,0.427,7,0,0.427,0,0
+serie_b,960598,Pier Luigi Simonetti,3,0,0,0,0.0,0,0,0.0,0,0
+serie_b,960601,Nicolò Buso,6,1,2,0,0.17,2,0,0.17,0,0
+serie_b,970922,Abdoul Guiébré,23,1,1,0,0.068,4,0,0.096,0,0
+serie_b,976226,Stefano Cella,1,0,1,0,0.013,1,0,0.013,0,0
+serie_b,979789,Giuseppe Caso,23,3,1,0,0.231,4,0,0.161,0,0
+serie_b,981048,Giuseppe Sibilli,17,2,0,0,0.0,5,1,0.467,1,0
+serie_b,988793,Yari Verschaeren,16,1,0,0,0.0,3,0,0.136,0,0
+serie_b,1015263,Luca Belardinelli,3,0,2,0,0.578,1,0,0.55,0,0
+serie_b,1019019,Simone Trimboli,15,1,0,0,0.0,3,0,0.301,0,0
+serie_b,1022843,Luca Moro,25,1,5,0,0.553,3,0,0.184,0,0
+serie_b,1031127,Thomas Battistella,15,0,1,0,0.62,6,0,0.804,0,0
+serie_b,1031128,Karim Zedadka,16,0,1,0,0.021,2,0,0.047,0,0
+serie_b,1032823,Filippo Oliana,10,0,7,0,0.454,9,0,0.709,0,0
+serie_b,1033343,Terrence Douglas,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1034330,Raffaele Russo,31,6,4,0,0.555,7,0,0.399,0,0
+serie_b,1047570,Matteo Lovato,1,0,1,0,0.024,1,0,0.024,0,0
+serie_b,1050184,Christian Pastina,9,2,3,0,0.398,9,2,1.04,1,0
+serie_b,1050190,Marco Ruggero,3,1,3,1,0.246,3,1,0.246,0,0
+serie_b,1050818,Samuel Giovane,7,1,2,0,0.099,2,0,0.091,0,0
+serie_b,1055824,Seid Korač,1,0,0,0,0.0,1,0,0.244,0,0
+serie_b,1059658,Bernat Guiu,27,3,3,0,0.405,6,0,0.271,0,0
+serie_b,1066581,Nicholas Rizzo,5,1,0,0,0.0,4,1,1.041,1,0
+serie_b,1069645,Nicola Rauti,18,2,4,0,0.212,6,1,0.646,0,0
+serie_b,1070046,Tommaso Cassandro,11,1,0,0,0.0,4,0,0.068,0,0
+serie_b,1072056,Tommaso Barbieri,4,0,0,0,0.0,2,0,0.035,0,0
+serie_b,1073496,Matthias Braunöder,16,1,0,0,0.0,4,1,0.113,0,0
+serie_b,1078113,Walid Cheddira,34,7,12,3,1.586,11,3,1.75,3,0
+serie_b,1078477,Alessandro Arena,16,1,0,0,0.0,2,0,0.034,0,0
+serie_b,1078707,Emanuele Adamo,3,1,0,0,0.0,0,0,0.0,0,0
+serie_b,1083430,Simone Davì,7,1,1,0,0.047,2,1,0.128,0,0
+serie_b,1091015,Nermin Karić,17,0,0,0,0.0,4,0,0.086,0,0
+serie_b,1100598,Niklas Pyyhtiä,2,0,0,0,0.0,1,0,0.044,0,0
+serie_b,1107281,Nicolo Cudrig,2,0,1,0,0.022,1,0,0.022,0,0
+serie_b,1112769,Manuel Ricciardi,9,0,0,0,0.0,2,0,0.029,0,0
+serie_b,1115001,Niccolò Corrado,14,0,0,0,0.0,6,0,0.188,0,0
+serie_b,1117307,Gabriele Artistico,13,3,4,2,0.667,3,0,0.181,0,0
+serie_b,1121796,Emanuele Zuelli,17,1,2,1,0.651,2,0,0.252,0,0
+serie_b,1127035,Samuele Righetti,12,0,0,0,0.0,3,0,0.084,0,0
+serie_b,1127054,Tomás Suslov,3,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1128077,Mattia Tirelli,10,2,3,0,0.176,4,0,0.507,0,0
+serie_b,1130473,Christian Dalle Mura,3,0,2,0,0.086,3,0,0.22,0,0
+serie_b,1130732,Daniel Mosquera,42,11,12,3,1.006,8,3,1.153,2,0
+serie_b,1138748,Andrea Papetti,2,0,0,0,0.0,2,0,0.095,0,0
+serie_b,1146635,Martin Palumbo,27,1,7,0,0.72,4,0,0.463,0,0
+serie_b,1156568,Amin Sarr,35,4,2,0,0.081,5,1,0.523,0,0
+serie_b,1158934,Giacomo Olzer,22,4,1,1,0.279,6,2,0.597,0,0
+serie_b,1164361,Matteo Piacentini,1,0,0,0,0.0,1,0,0.321,0,0
+serie_b,1165467,Christian Pierobon,12,1,3,1,0.159,1,0,0.041,0,0
+serie_b,1169327,Kacper Sezonienko,3,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1169352,Mattia Compagnon,6,0,0,0,0.0,1,0,0.072,0,0
+serie_b,1172045,Patrick Enrici,8,0,2,0,0.151,2,0,0.151,0,0
+serie_b,1172405,Tjaš Begić,21,1,2,0,0.044,6,0,0.317,0,0
+serie_b,1183741,Simone Tronchin,11,0,0,0,0.0,2,0,0.081,0,0
+serie_b,1189161,Davide Lamesta,23,1,0,0,0.0,5,0,0.281,0,0
+serie_b,1189214,Tommaso Maggioni,3,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1189227,Emanuele Pecorino,18,3,2,0,0.259,3,1,0.289,0,1
+serie_b,1189402,Nicolas Galazzi,2,1,0,0,0.0,0,0,0.0,0,0
+serie_b,1189424,Fabio Abiuso,41,3,8,1,1.152,10,0,0.981,0,0
+serie_b,1189492,Aljoša Vasić,15,2,4,0,0.196,5,2,1.347,0,0
+serie_b,1189692,Edoardo Iannoni,16,2,6,1,0.479,8,1,0.454,0,0
+serie_b,1190051,Luca Schirone,2,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1190053,Camillo Tavernelli,22,1,0,0,0.0,4,0,0.234,0,0
+serie_b,1190208,Rareş Ilie,24,3,1,0,0.024,2,0,0.118,0,0
+serie_b,1190381,Lorenzo Caferri,14,1,0,0,0.0,5,0,0.084,0,0
+serie_b,1195358,Filippo Pittarello,33,5,5,1,0.719,5,3,1.735,3,0
+serie_b,1197040,Niccolò Squizzato,10,0,0,0,0.0,2,0,0.041,0,0
+serie_b,1198009,Luigi Caccavo,2,1,1,0,0.108,0,0,0.0,0,0
+serie_b,1201000,Tommaso Milanese,11,1,0,0,0.0,1,0,0.037,0,0
+serie_b,1204343,Edoardo Pierozzi,6,1,3,1,0.16,2,1,0.126,1,0
+serie_b,1209977,Pietro Saio,7,0,4,0,0.368,7,0,0.699,0,0
+serie_b,1217159,Amine Chakir,18,0,15,0,2.419,4,0,0.307,0,0
+serie_b,1226778,Francesco Ruocco,29,5,1,0,0.036,7,2,0.326,1,0
+serie_b,1228840,Alessandro Bianco,25,1,1,0,0.107,10,0,0.396,0,0
+serie_b,1228979,Luca Chierico,5,1,0,0,0.0,3,1,0.121,1,0
+serie_b,1241308,Vasco Lopes,28,1,0,0,0.0,2,0,0.031,0,0
+serie_b,1243495,Federico Artioli,8,0,0,0,0.0,2,0,0.069,0,0
+serie_b,1245669,Patryk Peda,5,1,1,0,0.029,4,1,0.293,0,0
+serie_b,1254184,Andrea Silipo,33,5,0,0,0.0,7,2,0.268,1,0
+serie_b,1256178,Bjorn Meijer,2,1,1,0,0.052,1,0,0.052,0,0
+serie_b,1270264,Simone D'Uffizi,26,3,4,0,0.217,5,0,0.227,0,0
+serie_b,1280137,Cristian Shpendi,35,12,8,2,1.883,3,0,0.327,0,0
+serie_b,1280142,Matteo Francesconi,1,1,0,0,0.0,0,0,0.0,0,0
+serie_b,1280158,Tommaso Berti,19,3,0,0,0.0,6,0,0.218,0,0
+serie_b,1280172,Giuseppe Leone,8,1,0,0,0.0,3,0,0.072,0,0
+serie_b,1283069,Antonis Siatounis,20,5,7,0,0.692,7,1,0.903,0,0
+serie_b,1286272,Rareş Burnete,17,1,5,0,0.458,2,0,0.279,0,0
+serie_b,1289054,Gerard Yepes,11,1,0,0,0.0,0,0,0.0,0,0
+serie_b,1289520,Gabriele Piccinini,5,0,1,0,0.133,0,0,0.0,0,0
+serie_b,1289940,Giovanni Corradini,13,2,2,0,0.211,1,0,0.061,0,0
+serie_b,1289942,Samuele Angori,11,0,0,0,0.0,2,0,0.089,0,0
+serie_b,1289962,Thomas Sandon,6,0,2,0,0.069,2,0,0.069,0,0
+serie_b,1295898,N'Dri Koffi,15,1,3,0,0.439,2,0,0.163,0,0
+serie_b,1305760,Andrea Oliveri,9,0,3,0,0.616,4,0,0.624,0,0
+serie_b,1306108,Alessandro Capelli,11,1,0,0,0.0,2,0,0.199,0,0
+serie_b,1307979,Filippo Missori,16,0,2,0,0.115,4,0,0.097,0,0
+serie_b,1309634,Dailon Livramento,21,0,1,0,0.051,3,0,0.613,0,0
+serie_b,1310433,Silvio Merkaj,17,3,5,0,0.479,4,0,0.414,0,0
+serie_b,1310477,Carlo Faedo,1,0,0,0,0.0,1,0,0.04,0,0
+serie_b,1310608,Steven Nador,3,0,0,0,0.0,2,0,0.084,0,0
+serie_b,1315426,Filippo Distefano,13,2,3,1,0.178,6,1,0.402,1,0
+serie_b,1316205,Giuseppe Ambrosino,58,5,13,1,0.724,18,2,1.197,0,1
+serie_b,1318247,Filippo Alessio,9,0,2,0,0.267,2,0,0.286,0,0
+serie_b,1320317,Kleis Bozhanaj,9,1,0,0,0.0,1,0,0.041,0,0
+serie_b,1326861,Justin Kumi,9,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1327978,Riccardo Stivanello,8,1,2,0,0.219,6,1,1.351,0,0
+serie_b,1328627,Antonio Prisco,6,2,0,0,0.0,2,0,0.068,0,0
+serie_b,1337926,Vanja Vlahović,16,4,2,0,0.389,4,0,1.009,0,0
+serie_b,1338946,Daniele Montevago,21,6,5,3,1.302,3,0,0.231,0,0
+serie_b,1340806,Andrea Giorgini,7,1,2,1,0.347,4,1,0.317,1,0
+serie_b,1343374,Felipe Loyola,5,0,1,0,0.08,3,0,0.165,0,0
+serie_b,1343910,Mihajlo Ilić,7,0,2,0,0.08,4,0,0.093,0,0
+serie_b,1344928,Moustapha Cissé,15,0,2,0,0.179,1,0,0.048,0,0
+serie_b,1354820,Rosen Bozhinov,3,0,2,0,0.487,3,0,0.98,0,0
+serie_b,1357947,Alvin Okoro,13,1,1,0,0.03,0,0,0.0,0,0
+serie_b,1359124,Riccardo Turicchia,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1366034,Simone Pafundi,9,0,0,0,0.0,1,0,0.017,0,0
+serie_b,1367915,Tobias Slotsager,5,0,4,0,0.158,4,0,0.176,0,0
+serie_b,1368060,Duccio Degli Innocenti,2,0,0,0,0.0,2,0,0.098,0,0
+serie_b,1368381,Luca Di Maggio,13,1,0,0,0.0,5,1,0.18,1,0
+serie_b,1384625,Giacomo Faticanti,3,0,0,0,0.0,1,0,0.044,0,0
+serie_b,1386005,Marco Nasti,27,2,11,1,1.17,7,0,0.681,0,0
+serie_b,1387381,Omar Correia,21,1,1,0,0.018,8,1,0.304,1,0
+serie_b,1391528,Michele Besaggio,11,3,0,0,0.0,4,2,0.617,1,0
+serie_b,1391712,Federico Davi,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1391722,Mehdi Dorval,13,3,1,0,0.065,3,1,0.13,0,0
+serie_b,1393475,Raul Talarico,2,0,1,0,0.134,0,0,0.0,0,0
+serie_b,1395738,Giovanni Giunti,9,1,3,1,0.223,4,0,0.141,0,0
+serie_b,1396088,Gabriele Indragoli,1,0,1,0,0.101,1,0,0.101,0,0
+serie_b,1396405,Luca D'Andrea,18,0,0,0,0.0,2,0,0.322,0,0
+serie_b,1400859,İsak Vural,6,0,2,0,0.05,0,0,0.0,0,0
+serie_b,1401612,Davide Veroli,5,0,2,0,0.164,1,0,0.09,0,0
+serie_b,1401758,Bryant Nieling,12,0,4,0,0.372,5,0,0.404,0,0
+serie_b,1402629,Stiven Shpendi,25,1,7,1,1.145,9,1,1.056,1,0
+serie_b,1403339,Gennaro Iaccarino,4,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1410621,Matteo Gilli,8,0,3,0,0.12,6,0,0.477,0,0
+serie_b,1412943,Lorenzo Anghelè,3,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1413759,Gabriele Alesi,18,0,2,0,0.286,7,0,0.125,0,0
+serie_b,1417286,Luigi Cherubini,25,2,1,0,0.033,6,0,0.224,0,0
+serie_b,1427017,Jonas Rouhi,10,2,1,0,0.161,3,0,0.272,0,0
+serie_b,1428560,Ichem Ferrah,2,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1429907,Flavio Paoletti,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1432542,Antonio Imputato,10,0,0,0,0.0,3,0,0.05,0,0
+serie_b,1432581,Davide Bragantini,25,2,1,0,0.022,4,0,0.313,0,0
+serie_b,1434429,Emanuele Rao,16,1,0,0,0.0,3,0,0.117,0,0
+serie_b,1439776,Rachid Kouda,23,3,0,0,0.0,7,0,0.294,0,0
+serie_b,1440966,Edoardo Saporiti,29,5,2,1,0.177,3,0,0.138,0,0
+serie_b,1441894,Ruggero Frosinini,9,0,6,0,0.318,6,0,0.295,0,0
+serie_b,1444197,Fabio Ruggeri,9,0,7,0,0.428,9,0,0.513,0,0
+serie_b,1444613,Alessandro Seghetti,7,0,1,0,0.127,3,0,0.157,0,0
+serie_b,1446625,Kevin Zeroli,4,0,2,0,0.261,1,0,0.232,0,0
+serie_b,1451177,Daniel Tonoli,14,0,3,0,0.124,3,0,0.374,0,0
+serie_b,1455441,Bruno Verrengia,1,1,0,0,0.0,1,1,0.937,1,0
+serie_b,1459763,Matteo Guidi,13,1,3,0,0.134,1,0,0.016,0,0
+serie_b,1469656,Luka Topalović,18,1,0,0,0.0,4,0,0.608,0,0
+serie_b,1481098,Francesco Coppola,2,1,0,0,0.0,2,1,0.295,1,0
+serie_b,1483108,Giacomo De Pieri,11,0,2,0,0.11,1,0,0.091,0,0
+serie_b,1484827,Riccardo Pagano,25,0,0,0,0.0,6,0,0.211,0,0
+serie_b,1485381,Lorenzo Ignacchiti,15,0,1,0,0.093,6,0,0.456,0,0
+serie_b,1489117,Alessandro Renzi,4,0,0,0,0.0,1,0,0.028,0,0
+serie_b,1489556,Tommaso Del Lungo,2,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1507646,Kenny Mixtur,16,5,1,1,0.384,0,0,0.0,0,0
+serie_b,1518564,Giacomo Stabile,3,0,1,0,0.033,2,0,0.112,0,0
+serie_b,1520368,Fahem Benaïssa-Yahia,5,1,0,0,0.0,0,0,0.0,0,0
+serie_b,1526283,Tommaso Corazza,19,3,1,0,0.072,3,0,0.17,0,0
+serie_b,1526880,Alessandro Pietrelli,12,1,2,1,0.124,1,1,0.025,1,0
+serie_b,1529149,Nicola Patanè,10,0,0,0,0.0,2,0,0.041,0,0
+serie_b,1532181,Saná Fernandes,4,0,0,0,0.0,1,0,0.024,0,0
+serie_b,1536509,Yuri Rocchetti,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1553106,Antonio Fiori,28,2,2,1,0.042,9,1,0.297,1,0
+serie_b,1557497,Jacopo Martini,7,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1560409,Brando Moruzzi,25,2,5,0,0.301,6,0,0.228,0,0
+serie_b,1560751,Matteo Cocchi,10,0,2,0,0.097,4,0,0.15,0,0
+serie_b,1566363,Nicolas Previtali,3,0,1,0,0.051,2,0,0.063,0,0
+serie_b,1572463,Andrea Franzoni,29,1,10,0,0.457,11,0,0.573,0,0
+serie_b,1573566,Matteo Spinaccè,16,2,4,1,0.33,5,1,0.594,1,0
+serie_b,1586275,Fabio Rispoli,17,3,0,0,0.0,2,0,0.082,0,0
+serie_b,1592431,Federico Chinetti,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1596106,Francesco Folino,2,0,1,0,0.036,2,0,0.065,0,0
+serie_b,1596404,Gabriele Parlanti,17,3,1,0,0.055,6,0,0.195,0,0
+serie_b,1603723,Giacomo Corona,12,4,5,2,1.127,3,0,0.284,0,0
+serie_b,1603822,Jean-Pierre Longonda,4,1,0,0,0.0,0,0,0.0,0,0
+serie_b,1606310,Filippo Reale,4,0,0,0,0.0,1,0,0.02,0,0
+serie_b,1613261,Alessio Castellini,21,1,9,0,1.037,15,0,1.289,0,0
+serie_b,1616142,Mattia Sala,18,0,2,0,0.214,3,0,0.13,0,0
+serie_b,1639413,Jonathan Silva,4,0,0,0,0.0,1,0,0.039,0,0
+serie_b,1639457,Maat Caprini,14,1,2,0,0.557,1,0,0.154,0,0
+serie_b,1640961,Alessandro Dellavalle,5,0,2,0,0.14,3,0,0.16,0,0
+serie_b,1642587,Alessandro Debenedetti,8,0,5,0,0.401,3,0,0.268,0,0
+serie_b,1645665,Adin Ličina,14,2,0,0,0.0,0,0,0.0,0,0
+serie_b,1659853,Bodin Tomašević,11,1,7,0,0.822,7,1,1.202,1,0
+serie_b,1666015,Andrea Primasso,8,0,6,0,0.792,8,0,1.032,0,0
+serie_b,1667686,Tommaso Marras,34,5,1,0,0.161,6,1,0.127,0,0
+serie_b,1668212,Kevin Leone,4,0,0,0,0.0,1,0,0.007,0,0
+serie_b,1668221,David Stückler,10,2,2,0,0.722,1,0,0.288,0,0
+serie_b,1668225,Dachi Lordkipanidze,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1668965,Dominic Vavassori,44,9,5,0,0.294,5,1,0.958,0,0
+serie_b,1669645,Bogdan Popov,13,3,6,1,0.352,3,1,0.655,1,0
+serie_b,1675658,Dhirar Brik,9,0,0,0,0.0,2,0,0.078,0,0
+serie_b,1676530,Marco Dalla Vecchia,7,1,0,0,0.0,1,0,0.02,0,0
+serie_b,1678624,Guglielmo Mignani,9,1,2,0,0.072,2,0,0.224,0,0
+serie_b,1685569,Stefano Di Mario,14,0,1,0,0.328,4,0,0.082,0,0
+serie_b,1685576,Luca Bacchin,3,0,0,0,0.0,1,0,0.017,0,0
+serie_b,1690112,Rubén Akalé,1,0,0,0,0.0,1,0,0.014,0,0
+serie_b,1690267,Tommaso Rubino,28,5,3,1,0.538,3,0,0.087,0,0
+serie_b,1694382,Xavello Druiventak,11,0,1,0,0.058,1,0,0.058,0,0
+serie_b,1697239,Dawid Bembnista,3,0,3,0,0.265,3,0,0.265,0,0
+serie_b,1700207,Sergiu Perciun,6,0,1,0,0.086,1,0,0.04,0,0
+serie_b,1703787,Raffaele Romano,2,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1724744,Filippo Vesentini,3,0,1,0,0.047,1,0,0.007,0,0
+serie_b,1728482,Enrico Silletti,1,0,1,0,0.016,1,0,0.016,0,0
+serie_b,1742992,Lorenzo Romani,4,0,2,0,0.426,3,0,0.458,0,0
+serie_b,1783599,Giacomo Marconi,14,0,4,0,0.075,3,0,0.091,0,0
+serie_b,1784312,Mattia Valori,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1790181,Andréa Le Borgne,11,0,0,0,0.0,1,0,0.014,0,0
+serie_b,1791781,Pietro Pinelli,1,1,0,0,0.0,0,0,0.0,0,0
+serie_b,1801121,Jacopo Gelli,14,2,9,1,0.293,13,2,0.563,1,0
+serie_b,1805105,Fallou Cham,2,0,1,0,0.034,2,0,0.066,0,0
+serie_b,1807590,Franky Tchaouna,5,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1810277,Franck Tchaouna,6,0,0,0,0.0,1,0,0.048,0,0
+serie_b,1810881,Mattia Alborghetti,3,1,2,1,0.128,3,1,0.173,0,0
+serie_b,1816282,Alessandro Di Bitonto,3,0,3,0,0.198,3,0,0.198,0,0
+serie_b,1816329,Davide De Battisti,5,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1821785,Ismale Cajazzo,7,1,0,0,0.0,0,0,0.0,0,0
+serie_b,1838678,Sebastiano Di Paolo,3,0,0,0,0.0,1,0,0.017,0,0
+serie_b,1841063,Adrian Lickūnas,1,0,0,0,0.0,0,0,0.0,0,0
+serie_b,1897605,Giulio Scuderi,4,0,0,0,0.0,3,0,0.142,0,0
+serie_b,1920299,Salvatore Cerbone,4,2,0,0,0.0,1,0,0.033,0,0
+serie_b,1958786,Simone Lottici Tessadri,5,0,0,0,0.0,0,0,0.0,0,0
+serie_b,2013009,Edoardo Biondini,9,0,1,0,0.074,1,0,0.074,0,0
+serie_b,2097157,Romeo Sandrucci,1,1,0,0,0.0,0,0,0.0,0,0
+serie_b,2139262,Tommaso Annoni,3,0,0,0,0.0,1,0,0.264,0,0
+serie_b,2140588,Giulio Pellizzari,7,1,1,0,0.112,3,0,0.29,0,0
+serie_b,2155178,Elias Schrott,1,0,1,0,0.026,0,0,0.0,0,0
+serie_b,2155260,Matteo Egan,6,0,0,0,0.0,0,0,0.0,0,0
+serie_b,2173276,Lorenzo Mezzotero,15,4,7,1,0.68,5,0,0.311,0,0
+serie_b,2218790,Florijan Mežnar,2,0,1,0,0.44,1,0,0.44,0,0
+serie_b,2481956,Pietro Bertolino,1,0,0,0,0.0,0,0,0.0,0,0
+superligaen,62329,Patrick Mortensen,16,2,9,1,2.0,1,0,0.105,0,0
+superligaen,74169,Daniel Wass,2,0,1,0,0.022,2,0,0.108,0,0
+superligaen,161937,Victor Pálsson,13,0,9,0,1.19,10,0,1.454,0,0
+superligaen,165547,Jeppe Grønning,4,0,0,0,0.0,1,0,0.051,0,0
+superligaen,170218,Thomas Delaney,2,0,1,0,0.076,1,0,0.076,0,0
+superligaen,172768,Daniel Høegh,9,0,8,0,0.369,8,0,0.369,0,0
+superligaen,180283,Fredrik Ulvestad,10,0,6,0,0.409,0,0,0.0,0,0
+superligaen,180465,Peter Ankersen,12,1,0,0,0.0,3,0,0.281,0,0
+superligaen,199818,Rasmus Falk,11,1,1,0,0.249,4,1,0.129,1,0
+superligaen,261936,Mohamed Elyounoussi,43,7,5,2,1.176,5,1,0.291,0,0
+superligaen,274334,Jens Jønsson,2,1,1,1,0.248,1,0,0.017,0,0
+superligaen,288832,Jakob Bonde,16,3,6,2,1.137,4,0,0.528,0,0
+superligaen,289237,Daníel Grétarsson,10,1,5,1,0.601,8,1,0.773,1,0
+superligaen,313981,Andreas Cornelius,23,2,6,1,0.314,5,0,0.257,0,0
+superligaen,359361,Frederik Gytkjær,21,3,8,0,0.606,8,2,1.923,1,0
+superligaen,371728,Frederik Tingager,4,1,3,1,0.173,4,1,0.21,1,0
+superligaen,401004,Jordi Vanlerberghe,8,1,0,0,0.0,5,1,0.412,1,0
+superligaen,408570,Andreas Maxsø,2,0,1,0,0.243,2,0,0.341,0,0
+superligaen,429581,Ulrik Yttergård Jenssen,9,1,2,0,0.294,5,1,0.461,0,0
+superligaen,436075,Mikael Uhre,1,0,0,0,0.0,1,0,0.14,0,0
+superligaen,437889,Kasper Junker,13,1,5,1,0.96,0,0,0.0,0,0
+superligaen,438618,Jens Martin Gammelby,20,2,3,0,0.146,5,1,0.291,1,0
+superligaen,491440,Stefan Velkov,8,1,7,0,0.366,8,1,0.521,1,0
+superligaen,502717,Tobias Salquist,5,0,5,0,0.54,5,0,0.54,0,0
+superligaen,509349,Asger Sørensen,5,1,1,0,0.05,4,1,1.12,1,0
+superligaen,525592,Frederik Lauenborg,2,0,0,0,0.0,1,0,0.026,0,0
+superligaen,532743,Philip Billing,15,2,1,0,0.028,5,0,0.344,0,0
+superligaen,539586,Mathias Hebo,2,0,0,0,0.0,0,0,0.0,0,0
+superligaen,543295,Jens Jakob Thomasen,12,2,0,0,0.0,2,0,0.036,0,0
+superligaen,553554,Mathias Greve,10,0,0,0,0.0,1,0,0.043,0,0
+superligaen,560853,Wessel Dammers,3,0,2,0,0.05,3,0,0.134,0,0
+superligaen,566681,Birger Meling,11,5,0,0,0.0,6,1,0.33,1,0
+superligaen,586712,Tobias Mølgaard,9,0,4,0,0.088,5,0,0.15,0,0
+superligaen,616170,Martin Erlic,3,1,2,1,0.384,3,1,0.475,0,0
+superligaen,623169,Oskar Buur,6,0,0,0,0.0,0,0,0.0,0,0
+superligaen,628816,Felix Beijmo,10,2,4,0,0.665,5,1,0.643,1,0
+superligaen,630488,Warren Caddy,2,0,0,0,0.0,0,0,0.0,0,0
+superligaen,641597,Janni Serra,17,5,6,1,0.365,4,1,0.35,0,0
+superligaen,652278,Adrian Justinussen,15,2,2,0,0.111,7,1,0.339,0,1
+superligaen,659018,Mads Bech,7,1,5,1,1.104,6,1,1.15,1,0
+superligaen,659281,Alexander Munksgaard,5,1,0,0,0.0,2,0,0.043,0,0
+superligaen,666957,Jay-Roy Grot,2,0,0,0,0.0,1,0,0.028,0,0
+superligaen,683894,Mark Brink,10,1,2,1,0.556,1,0,0.264,0,0
+superligaen,722207,Rasmus Kristensen,15,2,5,1,0.177,8,2,0.726,1,0
+superligaen,723695,Mikael Anderson,13,0,2,0,0.204,6,0,0.531,0,0
+superligaen,742332,Bartosz Slisz,11,1,1,0,0.057,3,1,0.352,1,0
+superligaen,742410,Markus Solbakken,6,0,1,0,0.219,2,0,0.242,0,0
+superligaen,768860,Magnus Jensen,8,2,6,1,0.761,6,2,0.786,2,0
+superligaen,769673,Emmanuel Dennis,2,0,0,0,0.0,0,0,0.0,0,0
+superligaen,775246,Mads Emil Madsen,21,2,3,0,0.656,6,0,0.806,0,0
+superligaen,776594,Victor Nelsson,3,0,1,0,0.017,1,0,0.017,0,0
+superligaen,787031,Gift Links,9,0,0,0,0.0,2,0,0.295,0,0
+superligaen,788379,Mats Köhlert,3,0,0,0,0.0,0,0,0.0,0,0
+superligaen,803342,Nicklas Røjkjær,17,2,1,0,0.111,7,0,0.353,0,0
+superligaen,814349,Andreas Poulsen,3,0,0,0,0.0,1,0,0.011,0,0
+superligaen,823209,Marcos López,8,1,0,0,0.0,4,0,0.079,0,0
+superligaen,836797,Alex Král,15,1,2,0,0.084,5,0,0.396,0,0
+superligaen,838494,John Björkengren,2,0,1,0,0.121,2,0,0.151,0,0
+superligaen,839130,Rasmus Vinderslev,4,0,0,0,0.0,1,0,0.092,0,0
+superligaen,842807,Ole Kolskogen,2,1,1,0,0.278,2,1,0.82,0,0
+superligaen,844432,Jann-Fiete Arp,29,4,0,0,0.0,8,0,0.338,0,0
+superligaen,848352,Callum McCowatt,34,3,2,0,0.178,4,0,0.227,0,0
+superligaen,852424,Brynjar Ingi Bjarnason,1,1,1,1,0.015,1,1,0.015,0,0
+superligaen,860545,Peter Therkildsen,2,0,0,0,0.0,0,0,0.0,0,0
+superligaen,861992,Marko Divkovic,12,1,1,0,0.265,3,0,0.87,0,0
+superligaen,864989,Lirim Qamili,1,0,0,0,0.0,0,0,0.0,0,0
+superligaen,865687,Kristian Kirkegaard,8,1,1,0,0.028,3,0,0.074,0,0
+superligaen,878832,Maxime Soulas,13,0,8,0,0.584,11,0,0.712,0,0
+superligaen,921546,Adam Sørensen,7,0,3,0,0.133,1,0,0.012,0,0
+superligaen,925345,Hyun-Seok Hong,1,0,0,0,0.0,1,0,0.03,0,0
+superligaen,927874,Mads Larsen,8,0,1,0,0.218,2,0,0.286,0,0
+superligaen,937078,Valgeir Lunddal,2,1,0,0,0.0,2,1,1.015,0,0
+superligaen,937242,Martin André Sjølstad,7,1,3,1,0.333,0,0,0.0,0,0
+superligaen,942363,Nikolas Dyhr,2,0,1,0,0.251,0,0,0.0,0,0
+superligaen,949266,Mads Frøkjær-Jensen,31,6,1,0,0.257,7,1,1.112,0,0
+superligaen,949273,Jacob Steen Christensen,5,0,1,0,0.13,1,0,0.13,0,0
+superligaen,952307,Younes Bakiz,5,0,0,0,0.0,0,0,0.0,0,0
+superligaen,954929,Sebastian Jørgensen,21,0,1,0,0.075,4,0,0.264,0,0
+superligaen,960491,Mileta Rajović,12,1,4,0,0.648,1,0,0.234,0,0
+superligaen,962024,Luis Binks,12,1,10,1,0.683,10,1,0.742,0,0
+superligaen,962074,Colin Rösler,3,0,2,0,0.682,3,0,0.755,0,0
+superligaen,965327,Alexander Ahl Holmström,18,2,8,1,1.248,2,0,0.787,0,0
+superligaen,975446,Simon Colyn,44,6,8,1,0.872,18,1,1.891,1,0
+superligaen,981047,Tobias Bech,28,1,5,0,0.687,4,0,0.352,0,0
+superligaen,1012607,Ebube Duru,5,0,3,0,0.076,3,0,0.132,0,0
+superligaen,1024169,Frederik Alves Ibsen,4,0,3,0,0.116,4,0,0.689,0,0
+superligaen,1025560,Magnus Knudsen,6,1,0,0,0.0,2,0,0.213,0,0
+superligaen,1026781,Gue-Sung Cho,21,3,5,0,1.305,5,0,1.428,0,0
+superligaen,1026834,Rasmus Carstensen,11,1,4,0,0.333,6,1,0.922,0,0
+superligaen,1027551,Rami Al Hajj,14,1,3,0,0.325,3,0,0.164,0,0
+superligaen,1034138,Tobias Klysner,1,0,0,0,0.0,1,0,0.022,0,0
+superligaen,1034139,Oliver Bundgaard Kristensen,26,0,2,0,0.272,12,0,0.392,0,0
+superligaen,1047036,Teodor Berg Haltvik,6,1,1,0,0.021,2,0,0.528,0,0
+superligaen,1050895,Zan Zaletel,6,0,2,0,0.033,6,0,0.356,0,0
+superligaen,1053293,Kristian Arnstad,26,4,0,0,0.0,5,1,0.197,0,1
+superligaen,1053732,Dalton Wilkins,3,1,0,0,0.0,1,0,0.063,0,0
+superligaen,1068863,Sefer Emini,13,0,0,0,0.0,3,0,0.188,0,0
+superligaen,1069402,Oliver Villadsen,7,0,0,0,0.0,1,0,0.017,0,0
+superligaen,1089478,Mathias Olesen,5,0,0,0,0.0,1,0,0.079,0,0
+superligaen,1093043,Ísak Thorvaldsson,33,3,8,1,1.199,7,0,0.926,0,0
+superligaen,1096495,Eric Kahl,4,0,0,0,0.0,1,0,0.023,0,0
+superligaen,1099641,Casper Winther,11,1,0,0,0.0,7,1,0.44,0,1
+superligaen,1116945,Mohamed Sankoh,23,4,3,1,0.976,3,1,1.996,1,0
+superligaen,1117908,Alexander Lind,30,8,7,1,0.858,4,0,0.327,0,0
+superligaen,1127584,James Gomez,2,0,2,0,0.168,2,0,0.168,0,0
+superligaen,1131988,Lucas Lissens,2,0,1,0,0.068,1,0,0.068,0,0
+superligaen,1136487,Osaze De Rosario,35,3,6,1,0.306,7,1,0.816,1,0
+superligaen,1165444,Filip Bundgaard,23,1,1,0,0.13,5,1,0.28,0,1
+superligaen,1169301,Sofus Berger,3,0,0,0,0.0,1,0,0.046,0,0
+superligaen,1172556,Ruben Kristensen Alte,2,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1174708,Youssoufa Moukoko,2,0,0,0,0.0,1,0,0.126,0,0
+superligaen,1179167,Ivan Milicevic,13,2,0,0,0.0,6,2,0.161,1,1
+superligaen,1179673,Mads Søndergaard,29,5,9,4,0.945,5,1,0.345,1,0
+superligaen,1183836,Mads Freundlich,4,0,0,0,0.0,1,0,0.06,0,0
+superligaen,1184685,Elies Mahmoud,29,3,2,0,0.764,3,0,0.072,0,0
+superligaen,1186437,Runar Robinsønn Norheim,17,2,3,1,1.393,5,1,1.601,0,0
+superligaen,1188035,Jimi Tauriainen,8,0,0,0,0.0,3,0,0.244,0,0
+superligaen,1188049,Kelvin Ehibhatiomhan,35,6,9,0,0.553,5,1,0.77,0,0
+superligaen,1193683,Julius Madsen,29,2,2,0,0.137,8,0,0.402,0,0
+superligaen,1202104,Matthew Hoppe,7,0,2,0,0.132,1,0,0.069,0,0
+superligaen,1218237,Lauge Sandgrav,15,0,3,0,0.061,4,0,0.142,0,0
+superligaen,1239553,Axel Henriksson,6,0,3,0,0.389,3,0,0.304,0,0
+superligaen,1244640,Rodrigo Huescas,3,0,2,0,0.127,1,0,0.09,0,0
+superligaen,1255796,Nikolai Hopland,3,0,3,0,0.209,3,0,0.209,0,0
+superligaen,1255833,Mikkel Rakneberg,1,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1258304,Jacob Andersen,14,2,1,0,0.009,2,0,0.034,0,0
+superligaen,1261804,Topi Keskinen,39,2,0,0,0.0,0,0,0.0,0,0
+superligaen,1261814,Ismahila Ouédraogo,8,0,0,0,0.0,3,0,0.078,0,0
+superligaen,1272272,Pedro Bravo,6,0,0,0,0.0,1,0,0.021,0,0
+superligaen,1272436,Ibrahim Adel,48,6,3,0,0.307,6,1,1.284,1,0
+superligaen,1273298,Victor Bak,11,1,0,0,0.0,6,0,0.282,0,0
+superligaen,1274568,Anssi Suhonen,6,0,1,0,0.017,1,0,0.017,0,0
+superligaen,1276685,Lasso Coulibaly,3,0,0,0,0.0,1,0,0.044,0,0
+superligaen,1280872,Bilal Brahimi,4,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1282005,Zidan Sertdemir,2,0,1,0,0.16,1,0,0.072,0,0
+superligaen,1283967,Alexander Lyng,4,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1288187,Gabriel Pereira,3,0,2,0,0.094,3,0,0.257,0,0
+superligaen,1288333,Jona Niemiec,3,0,1,0,0.123,0,0,0.0,0,0
+superligaen,1290433,Sanders Ngabo,2,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1296347,Daníel Kristjánsson,3,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1305769,Christian Gammelgaard,11,2,1,1,0.06,1,1,0.06,1,0
+superligaen,1311196,Oliver Ross,33,8,2,0,0.128,4,0,0.151,0,0
+superligaen,1312559,Dorian Hanza,44,7,12,3,1.914,9,0,0.876,0,0
+superligaen,1320887,William Clem,18,1,1,0,0.294,5,1,0.205,1,0
+superligaen,1328716,Friday Etim,38,7,12,1,1.0,16,2,2.076,0,0
+superligaen,1329007,Darío Osorio,13,1,0,0,0.0,6,1,0.238,0,0
+superligaen,1332217,Valdemar Byskov,6,1,0,0,0.0,2,0,0.062,0,0
+superligaen,1337765,Junnosuke Suzuki,11,0,3,0,0.178,5,0,0.173,0,0
+superligaen,1338994,Noah Ganaus,36,5,9,2,1.509,5,0,0.94,0,0
+superligaen,1339591,Alexander Illum Simmelhack,1,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1340075,Cornelius Allen,3,0,0,0,0.0,1,0,0.032,0,0
+superligaen,1353002,Asker Beck,31,3,4,0,0.325,9,0,0.411,0,0
+superligaen,1353490,Munashe Garananga,7,0,4,0,0.393,5,0,0.472,0,0
+superligaen,1362290,Amin Al-Hamawi,1,0,0,0,0.0,1,0,0.019,0,0
+superligaen,1367264,Bubacarr Tambedou,6,1,2,1,0.34,2,1,0.34,0,0
+superligaen,1374500,Franculino,4,1,0,0,0.0,1,0,0.419,0,0
+superligaen,1382135,Charly Horneman,47,5,0,0,0.0,6,0,0.196,0,0
+superligaen,1382364,Srdjan Kuzmic,4,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1385819,Adam Herdonsson,8,0,2,0,0.045,2,0,0.113,0,0
+superligaen,1389698,Max Ejdum,22,2,2,0,0.103,6,0,0.27,0,0
+superligaen,1394951,Thapelo Maseko,8,4,0,0,0.0,0,0,0.0,0,0
+superligaen,1401331,Sami Jalal Karchoud,25,0,4,0,0.453,9,0,0.641,0,0
+superligaen,1403060,Anders Bergholt,6,2,1,0,0.064,2,1,0.085,0,0
+superligaen,1415942,Oliver Jones,1,0,1,0,0.053,1,0,0.053,0,0
+superligaen,1418385,Marcus McCoy,18,0,5,0,0.52,7,0,1.127,0,0
+superligaen,1432615,Marcus Younis,34,1,6,1,0.59,6,0,1.005,0,0
+superligaen,1433735,Alagie Saine,12,2,5,1,1.383,4,1,1.384,1,0
+superligaen,1434859,Renzo Tytens,15,1,0,0,0.0,5,0,0.167,0,0
+superligaen,1436893,Mikkel Fischer,2,0,2,0,0.087,2,0,0.087,0,0
+superligaen,1436905,Gustav Fraulo,35,3,0,0,0.0,8,1,0.337,0,1
+superligaen,1451137,Sho Fukuda,4,0,1,0,0.118,0,0,0.0,0,0
+superligaen,1451493,Sabil Hansen,6,0,3,0,0.264,2,0,0.202,0,0
+superligaen,1459681,Asbjørn Bøndergaard,6,0,2,0,0.191,1,0,0.075,0,0
+superligaen,1463682,Laurits Raun Pedersen,5,2,2,1,0.632,4,2,1.193,1,0
+superligaen,1467240,Villads Westh,15,2,0,0,0.0,1,0,0.04,0,0
+superligaen,1477417,Denil Castillo,9,2,1,0,0.087,1,0,0.017,0,0
+superligaen,1481910,Thomas Jørgensen,3,1,0,0,0.0,1,0,0.051,0,0
+superligaen,1482728,Kjell Wätjen,19,1,0,0,0.0,1,0,0.084,0,0
+superligaen,1489961,Julius Körkkö,7,1,2,0,0.084,2,0,0.166,0,0
+superligaen,1494913,Robert,48,2,3,0,0.519,6,0,0.293,0,0
+superligaen,1509069,Viktor Dadason,19,1,6,0,1.069,4,0,0.407,0,0
+superligaen,1511009,Karlo Lusavec,6,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1515220,Amady Camara,8,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1517340,Lukas Kirkegaard,14,2,5,0,0.424,14,2,1.178,0,0
+superligaen,1523758,Lucas Riisgaard,21,2,0,0,0.0,2,0,0.447,0,0
+superligaen,1525187,Ousmane Diao,2,0,2,0,0.144,1,0,0.07,0,0
+superligaen,1537807,Markus Anderson,4,2,1,0,0.049,1,1,0.09,0,0
+superligaen,1539232,Stanley Iheanacho,17,3,9,0,1.005,5,0,0.373,0,0
+superligaen,1562725,Frederik Damkjer,1,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1571179,Julian Pauli,1,1,0,0,0.0,1,1,0.304,0,0
+superligaen,1573232,David Boison,4,0,1,0,0.019,2,0,0.032,0,0
+superligaen,1575143,Olti Hyseni,35,4,8,1,0.807,9,0,0.438,0,0
+superligaen,1576706,Pachanga Kristensen,3,0,2,0,0.074,2,0,0.074,0,0
+superligaen,1579475,Noah Markmann,11,0,2,0,0.115,4,0,0.152,0,0
+superligaen,1591669,Ákos Markgráf,3,0,1,0,0.134,3,0,0.166,0,0
+superligaen,1593370,Hjalte Bidstrup,5,1,1,1,0.559,1,0,0.005,0,0
+superligaen,1601931,Beni Junior,2,0,0,0,0.0,1,0,0.05,0,0
+superligaen,1614318,Mike Themsen,38,6,1,0,0.081,3,0,0.159,0,0
+superligaen,1615927,Caleb Yirenkyi,1,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1618860,Maher Carrizo,4,1,0,0,0.0,1,0,0.032,0,0
+superligaen,1622055,Ismaïl Seydi,11,2,2,0,0.146,2,0,0.077,0,0
+superligaen,1637630,Luka Callø,1,0,1,0,0.171,1,0,0.171,0,0
+superligaen,1637975,Julius Nielsen,2,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1639458,Fallou Sene,2,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1642365,Oliver Höjer,10,0,0,0,0.0,3,0,0.282,0,0
+superligaen,1644469,Mohamed Cherif,31,4,8,1,0.596,13,1,1.115,0,0
+superligaen,1645317,Frederik Emmery,41,3,0,0,0.0,4,0,0.188,0,0
+superligaen,1646398,Sofus Johannesen,16,2,2,0,0.124,8,1,0.278,0,0
+superligaen,1653810,Nikolaj Juul-Sandberg,3,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1653997,Stefen Tchamche,13,3,6,1,1.126,3,1,0.808,0,0
+superligaen,1656197,Levy Néné,5,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1661169,Julius Askou,6,0,6,0,0.791,6,0,0.791,0,0
+superligaen,1661265,Alexander Madsen,6,1,2,0,0.104,3,1,0.15,1,0
+superligaen,1663161,Christopher Olivier,4,0,0,0,0.0,1,0,0.016,0,0
+superligaen,1664205,Davíd Aronsson,1,1,1,1,0.072,1,1,0.072,1,0
+superligaen,1666791,Justin Janssen,18,3,1,1,0.086,7,1,0.542,1,0
+superligaen,1669408,Abdul Moro,7,1,0,0,0.0,1,1,0.053,0,0
+superligaen,1669515,John Batigi,5,1,0,0,0.0,1,0,0.008,0,0
+superligaen,1687775,Abdou Aziz Ndiaye,1,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1692417,Magnus Andersen,3,0,0,0,0.0,1,0,0.029,0,0
+superligaen,1692794,Julius Emefile,11,1,2,0,0.198,2,0,0.124,0,0
+superligaen,1694703,Mohamed Bangoura,9,2,1,1,0.176,0,0,0.0,0,0
+superligaen,1713875,Stephen Acquah,7,0,2,0,0.093,3,0,0.168,0,0
+superligaen,1713876,Villum Berthelsen,17,1,2,0,0.052,1,0,0.006,0,0
+superligaen,1717020,Jacob Ambæk,11,3,2,0,0.15,2,0,0.15,0,0
+superligaen,1717547,Juho Lähteenmäki,11,1,1,0,0.054,0,0,0.0,0,0
+superligaen,1717551,Markus Walker,3,2,0,0,0.0,2,1,0.045,1,0
+superligaen,1729323,Yamirou Ouorou,26,3,0,0,0.0,5,0,0.222,0,0
+superligaen,1735791,Hjalte Boe Rasmussen,28,4,1,0,0.06,3,0,0.349,0,0
+superligaen,1777651,Malte Heyde,4,1,0,0,0.0,1,0,0.054,0,0
+superligaen,1780090,Simon Stüker,3,0,2,0,0.164,2,0,0.11,0,0
+superligaen,1785785,Prince Junior,34,0,0,0,0.0,2,0,0.056,0,0
+superligaen,1792258,Ousseynou Fall Seck,1,0,1,0,0.117,0,0,0.0,0,0
+superligaen,1800982,Hector Lux Høyrup,3,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1816682,Anders Hoeg,5,0,0,0,0.0,2,0,0.076,0,0
+superligaen,1830727,Oskar Fenger,6,2,2,0,0.25,2,0,0.151,0,0
+superligaen,1830739,Marvin Nasnas,5,1,0,0,0.0,1,0,0.021,0,0
+superligaen,1841026,Adam Kleis-Kristoffersen,10,1,3,0,0.773,4,0,0.957,0,0
+superligaen,1843410,James Bogere,21,2,3,0,0.263,2,0,0.211,0,0
+superligaen,1861009,Philip Keller,3,0,0,0,0.0,1,0,0.012,0,0
+superligaen,1881331,Lasse Legolas,2,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1881339,Lamine Sadio,9,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1881633,William Kirk,21,1,4,0,0.385,6,0,0.554,0,0
+superligaen,1901848,Geovanni Vianney,4,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1905639,Giulio,4,1,0,0,0.0,1,0,0.061,0,0
+superligaen,1950851,Raphael Canut,3,0,2,0,0.075,2,0,0.075,0,0
+superligaen,1988823,Felix Sommer,2,0,0,0,0.0,0,0,0.0,0,0
+superligaen,1988825,Malthe Soegaard,4,1,0,0,0.0,1,0,0.276,0,0
+superligaen,2093305,Mouhammade Camara,2,0,0,0,0.0,1,0,0.041,0,0
+superligaen,2174596,Kristian Boglid,4,0,0,0,0.0,0,0,0.0,0,0
+superligaen,2182265,Christian Joergensen,2,1,0,0,0.0,0,0,0.0,0,0
+superligaen,2263510,Kingsley Bimpong,11,2,1,0,0.289,1,1,0.918,1,0
