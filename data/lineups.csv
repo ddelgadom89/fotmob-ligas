@@ -26509,3 +26509,1037 @@ match_id,team_id,team,formation,player_id,player,position_id,minutes,league,date
 5739562,8487.0,Sønderjyske,4-2-3-1,1644469.0,Mohamed Cherif,85.0,90.0,superligaen,2026-12-07
 5739562,8487.0,Sønderjyske,4-2-3-1,1622055.0,Ismaïl Seydi,87.0,75.0,superligaen,2026-12-07
 5739562,8487.0,Sønderjyske,4-2-3-1,1136487.0,Osaze De Rosario,115.0,90.0,superligaen,2026-12-07
+5967197,9882.0,Sampdoria,4-4-2,1717226.0,Andrey Krastev,11.0,90.0,serie_b,2026-12-08
+5967197,9882.0,Sampdoria,4-4-2,350472.0,Kevin Mbabu,32.0,90.0,serie_b,2026-12-08
+5967197,9882.0,Sampdoria,4-4-2,814284.0,Filippo Delli Carri,34.0,90.0,serie_b,2026-12-08
+5967197,9882.0,Sampdoria,4-4-2,844954.0,Luca Ravanelli,36.0,87.0,serie_b,2026-12-08
+5967197,9882.0,Sampdoria,4-4-2,395651.0,Stefan Gartenmann,38.0,90.0,serie_b,2026-12-08
+5967197,9882.0,Sampdoria,4-4-2,1172405.0,Tjaš Begić,72.0,78.0,serie_b,2026-12-08
+5967197,9882.0,Sampdoria,4-4-2,915238.0,Antoine Makoumbou,74.0,90.0,serie_b,2026-12-08
+5967197,9882.0,Sampdoria,4-4-2,650613.0,Oliver Abildgaard,76.0,90.0,serie_b,2026-12-08
+5967197,9882.0,Sampdoria,4-4-2,722983.0,Fabio Depaoli,78.0,67.0,serie_b,2026-12-08
+5967197,9882.0,Sampdoria,4-4-2,630278.0,Tobias Lauritsen,104.0,46.0,serie_b,2026-12-08
+5967197,9882.0,Sampdoria,4-4-2,465404.0,Gennaro Tutino,106.0,67.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,163805.0,Leandro Chichizola,11.0,90.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,1596106.0,Francesco Folino,32.0,90.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,1310608.0,Steven Nador,34.0,90.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,553401.0,Davide Adorni,36.0,67.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,1599292.0,Diego Ronco,38.0,70.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,879064.0,Simone Santoro,63.0,90.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,267260.0,Gastón Brugman,65.0,70.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,1228840.0,Alessandro Bianco,67.0,90.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,1316205.0,Giuseppe Ambrosino,85.0,90.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,309726.0,Andrea Belotti,104.0,80.0,serie_b,2026-12-08
+5967197,9887.0,Modena,4-3-1-2,1338946.0,Daniele Montevago,106.0,90.0,serie_b,2026-12-08
+5967198,9876.0,Hellas Verona,4-1-4-1,364515.0,Simone Perilli,11.0,90.0,serie_b,2026-12-09
+5967198,9876.0,Hellas Verona,4-1-4-1,949731.0,Gabriele Zappa,32.0,90.0,serie_b,2026-12-09
+5967198,9876.0,Hellas Verona,4-1-4-1,1367915.0,Tobias Slotsager,34.0,90.0,serie_b,2026-12-09
+5967198,9876.0,Hellas Verona,4-1-4-1,846006.0,Andrias Edmundsson,36.0,90.0,serie_b,2026-12-09
+5967198,9876.0,Hellas Verona,4-1-4-1,824623.0,Martin Frese,38.0,90.0,serie_b,2026-12-09
+5967198,9876.0,Hellas Verona,4-1-4-1,846647.0,Nunzio Lella,65.0,46.0,serie_b,2026-12-09
+5967198,9876.0,Hellas Verona,4-1-4-1,1169327.0,Kacper Sezonienko,82.0,90.0,serie_b,2026-12-09
+5967198,9876.0,Hellas Verona,4-1-4-1,923222.0,Samuele Mulattieri,84.0,67.0,serie_b,2026-12-09
+5967198,9876.0,Hellas Verona,4-1-4-1,1189692.0,Edoardo Iannoni,86.0,88.0,serie_b,2026-12-09
+5967198,9876.0,Hellas Verona,4-1-4-1,1309634.0,Dailon Livramento,88.0,46.0,serie_b,2026-12-09
+5967198,9876.0,Hellas Verona,4-1-4-1,1130732.0,Daniel Mosquera,115.0,90.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,1420260.0,Tommaso Martinelli,11.0,90.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,299934.0,Tommaso Cancellotti,33.0,61.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,954422.0,Michael Venturi,35.0,90.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,1172045.0,Patrick Enrici,37.0,90.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,1307979.0,Filippo Missori,71.0,90.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,1146635.0,Martin Palumbo,73.0,70.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,1384625.0,Giacomo Faticanti,75.0,81.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,1391528.0,Michele Besaggio,77.0,90.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,1560409.0,Brando Moruzzi,79.0,90.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,1034330.0,Raffaele Russo,104.0,61.0,serie_b,2026-12-09
+5967198,6722.0,Avellino,3-5-2,1078113.0,Walid Cheddira,106.0,70.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,150464.0,Andrea Seculin,11.0,90.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,526237.0,Mauro Coppolaro,33.0,90.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,1410621.0,Matteo Gilli,35.0,90.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,903079.0,Andrea Cagnano,37.0,90.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,953637.0,Emiliano Pattarello,71.0,65.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,1616142.0,Mattia Sala,73.0,90.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,931689.0,Mattia Viviani,75.0,78.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,168727.0,Artur Ioniţă,77.0,90.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,1127035.0,Samuele Righetti,79.0,46.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,415404.0,Leonardo Mancuso,104.0,83.0,serie_b,2026-12-09
+5967189,9849.0,Arezzo,3-5-2,435983.0,Alberto Cerri,106.0,66.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,1668235.0,Alessandro Siano,11.0,90.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,878860.0,Andrea Ciofi,32.0,90.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,1343910.0,Mihajlo Ilić,34.0,90.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,1801121.0,Jacopo Gelli,36.0,90.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,1217271.0,Mark Natta,38.0,46.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,1280142.0,Matteo Francesconi,73.0,57.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,1484827.0,Riccardo Pagano,75.0,90.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,1459763.0,Matteo Guidi,77.0,90.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,1694382.0,Xavello Druiventak,103.0,57.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,1280137.0,Cristian Shpendi,105.0,80.0,serie_b,2026-12-09
+5967189,584022.0,Cesena,4-3-3,1553106.0,Antonio Fiori,107.0,57.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,282437.0,Mirko Pigliacelli,11.0,90.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,1441894.0,Ruggero Frosinini,33.0,74.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,813711.0,Matias Antonini,35.0,90.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,918067.0,Marco Imperiale,37.0,90.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,814400.0,Antonio Candela,71.0,90.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,1807590.0,Franky Tchaouna,73.0,68.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,575731.0,Jacopo Petriccione,75.0,90.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,1050818.0,Samuel Giovane,77.0,86.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,1391722.0,Mehdi Dorval,79.0,90.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,299949.0,Pietro Iemmello,104.0,86.0,serie_b,2026-12-09
+5967193,10168.0,Catanzaro,3-5-2,1810277.0,Franck Tchaouna,106.0,68.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,774643.0,Federico Del Frate,11.0,90.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,624591.0,Luca Parodi,33.0,80.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,1566363.0,Nicolas Previtali,35.0,90.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,1685569.0,Stefano Di Mario,37.0,90.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,664607.0,Luca Vignali,51.0,90.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,1682696.0,Marwane Kritta,59.0,64.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,959370.0,Lucas Felippe,73.0,64.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,1197040.0,Niccolò Squizzato,75.0,90.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,1572463.0,Andrea Franzoni,77.0,90.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,1059658.0,Bernat Guiu,104.0,90.0,serie_b,2026-12-09
+5967193,208932.0,Virtus Entella,5-3-2,1603723.0,Giacomo Corona,106.0,90.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,1414496.0,Jacopo Seghetti,11.0,90.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,2155260.0,Matteo Egan,32.0,64.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,1697239.0,Dawid Bembnista,34.0,90.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,1396088.0,Gabriele Indragoli,36.0,90.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,1115001.0,Niccolò Corrado,38.0,90.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,1289054.0,Gerard Yepes,64.0,90.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,1015263.0,Luca Belardinelli,66.0,65.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,1031128.0,Karim Zedadka,83.0,90.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,1837406.0,Lapo Deli,85.0,74.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,754438.0,Joseph Ceesay,87.0,23.0,serie_b,2026-12-09
+5967194,8534.0,Empoli,4-2-3-1,1402629.0,Stiven Shpendi,115.0,90.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,783635.0,Alessandro Plizzari,11.0,90.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,1327978.0,Riccardo Stivanello,33.0,90.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,1340806.0,Andrea Giorgini,35.0,90.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,1401612.0,Davide Veroli,37.0,90.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,299393.0,Salvatore Molina,62.0,90.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,1675658.0,Dhirar Brik,64.0,61.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,1183741.0,Simone Tronchin,66.0,90.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,1189492.0,Aljoša Vasić,68.0,74.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,1586275.0,Fabio Rispoli,84.0,83.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,1446625.0,Kevin Zeroli,86.0,46.0,serie_b,2026-12-09
+5967194,189475.0,Südtirol,3-4-2-1,1507646.0,Kenny Mixtur,105.0,74.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,181910.0,Mattia Perin,11.0,68.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,1070046.0,Tommaso Cassandro,32.0,90.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,834956.0,Giangiacomo Magnani,34.0,90.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,1245669.0,Patryk Peda,36.0,90.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,693160.0,Tommaso Augello,38.0,90.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,818162.0,Jacopo Segre,73.0,90.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,940440.0,Filippo Ranocchia,75.0,62.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,267374.0,Hernani,77.0,62.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,1668965.0,Dominic Vavassori,103.0,90.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,290604.0,Joel Pohjanpalo,105.0,83.0,serie_b,2026-12-09
+5967196,8540.0,Palermo,4-3-3,822236.0,Dennis Tørset Johnsen,107.0,83.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,410411.0,Andrea Fulignati,11.0,90.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,1072056.0,Tommaso Barbieri,32.0,90.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,799230.0,Federico Baschirotto,34.0,90.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,604330.0,Sebastiano Luperto,36.0,90.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,670928.0,Giuseppe Pezzella,38.0,90.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,1645665.0,Adin Ličina,72.0,68.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,1280158.0,Tommaso Berti,74.0,90.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,612526.0,Simone Pontisso,76.0,77.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,1841063.0,Adrian Lickūnas,78.0,68.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,543306.0,Federico Bonazzoli,104.0,90.0,serie_b,2026-12-09
+5967196,7801.0,Cremonese,4-4-2,793048.0,Manuel De Luca,106.0,68.0,serie_b,2026-12-09
+5967203,6106.0,Juve Stabia,3-5-2,1470404.0,Ante Vuković,11.0,90.0,serie_b,2026-12-12
+5967203,6106.0,Juve Stabia,3-5-2,73873.0,Matteo Baldi,33.0,90.0,serie_b,2026-12-12
+5967203,6106.0,Juve Stabia,3-5-2,959858.0,Davide Bettella,35.0,90.0,serie_b,2026-12-12
+5967203,6106.0,Juve Stabia,3-5-2,1189214.0,Tommaso Maggioni,37.0,90.0,serie_b,2026-12-12
+5967203,6106.0,Juve Stabia,3-5-2,1112769.0,Manuel Ricciardi,71.0,46.0,serie_b,2026-12-12
+5967203,6106.0,Juve Stabia,3-5-2,1091015.0,Nermin Karić,73.0,57.0,serie_b,2026-12-12
+5967203,6106.0,Juve Stabia,3-5-2,1243495.0,Federico Artioli,75.0,65.0,serie_b,2026-12-12
+5967203,6106.0,Juve Stabia,3-5-2,1165467.0,Christian Pierobon,77.0,76.0,serie_b,2026-12-12
+5967203,6106.0,Juve Stabia,3-5-2,1897605.0,Giulio Scuderi,79.0,90.0,serie_b,2026-12-12
+5967203,6106.0,Juve Stabia,3-5-2,836682.0,Antonio Di Nardo,104.0,90.0,serie_b,2026-12-12
+5967203,6106.0,Juve Stabia,3-5-2,981048.0,Giuseppe Sibilli,106.0,46.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,1517673.0,Louis Mouquet,11.0,90.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,1310477.0,Carlo Faedo,33.0,90.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,1728482.0,Enrico Silletti,35.0,90.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,1050184.0,Christian Pastina,37.0,13.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,1306108.0,Alessandro Capelli,71.0,90.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,952496.0,Pietro Fusi,73.0,90.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,1121796.0,Emanuele Zuelli,75.0,90.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,1395738.0,Giovanni Giunti,77.0,58.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,776970.0,Lorenzo Carissoni,79.0,41.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,1022843.0,Luca Moro,104.0,90.0,serie_b,2026-12-12
+5967203,583944.0,Padova,3-5-2,1444613.0,Alessandro Seghetti,106.0,58.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,181920.0,Francesco Bardi,11.0,90.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,1489556.0,Tommaso Del Lungo,33.0,90.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,976226.0,Stefano Cella,35.0,90.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,1613261.0,Alessio Castellini,37.0,64.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,1639413.0,Jonathan Silva,62.0,90.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,1019019.0,Simone Trimboli,64.0,90.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,1485381.0,Lorenzo Ignacchiti,66.0,90.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,1520368.0,Fahem Benaïssa-Yahia,68.0,90.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,1190208.0,Rareş Ilie,84.0,46.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,1439776.0,Rachid Kouda,86.0,64.0,serie_b,2026-12-12
+5967204,9889.0,Mantova,3-4-2-1,1337926.0,Vanja Vlahović,105.0,46.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,491222.0,Gianmarco Vannucchi,11.0,90.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,1209977.0,Pietro Saio,33.0,90.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,154245.0,Luca Caldirola,35.0,79.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,864770.0,Pietro Beruatto,37.0,46.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,665313.0,Leonardo Sernicola,62.0,90.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,478081.0,Mattia Maita,64.0,90.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,912369.0,Christian Kouan,66.0,79.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,960598.0,Pier Luigi Simonetti,68.0,90.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,1417286.0,Luigi Cherubini,84.0,64.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,740161.0,David Okereke,86.0,64.0,serie_b,2026-12-12
+5967204,6266.0,Benevento,3-4-2-1,665312.0,Francesco Paolo Salvemini,105.0,90.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,423223.0,Simone Scuffet,11.0,90.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,953590.0,Simone Zanon,32.0,90.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,195416.0,Antonio Caracciolo,34.0,79.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,1666015.0,Andrea Primasso,36.0,90.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,847357.0,Mehdi Léris,38.0,90.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,1667686.0,Tommaso Marras,63.0,90.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,1400859.0,İsak Vural,65.0,89.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,1387381.0,Omar Correia,67.0,90.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,1289520.0,Gabriele Piccinini,85.0,67.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,506776.0,Stefano Moreo,104.0,90.0,serie_b,2026-12-12
+5967206,6479.0,Pisa,4-3-1-2,1434429.0,Emanuele Rao,106.0,67.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,1201803.0,Samuele Vitale,11.0,90.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,1305760.0,Andrea Oliveri,32.0,68.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,956291.0,Federico Gattoni,34.0,90.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,1066581.0,Nicholas Rizzo,36.0,90.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,970922.0,Abdoul Guiébré,38.0,90.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,1289940.0,Giovanni Corradini,64.0,59.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,746835.0,Samuele Damiani,66.0,90.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,1254184.0,Andrea Silipo,83.0,59.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,1201000.0,Tommaso Milanese,85.0,80.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,1270264.0,Simone D'Uffizi,87.0,90.0,serie_b,2026-12-12
+5967206,8522.0,Ascoli,4-2-3-1,299875.0,Matteo Brunori,115.0,68.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,1668235.0,Alessandro Siano,11.0,90.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,878860.0,Andrea Ciofi,32.0,90.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,1343910.0,Mihajlo Ilić,34.0,90.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,1801121.0,Jacopo Gelli,36.0,90.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,2139516.0,Antonio David,38.0,90.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,1280142.0,Matteo Francesconi,73.0,75.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,1484827.0,Riccardo Pagano,75.0,90.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,1676530.0,Marco Dalla Vecchia,77.0,78.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,1396405.0,Luca D'Andrea,103.0,78.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,1280137.0,Cristian Shpendi,105.0,90.0,serie_b,2026-12-12
+5967200,584022.0,Cesena,4-3-3,1642587.0,Alessandro Debenedetti,107.0,90.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,181910.0,Mattia Perin,11.0,90.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,1245669.0,Patryk Peda,32.0,61.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,834956.0,Giangiacomo Magnani,34.0,90.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,480014.0,Pietro Ceccaroni,36.0,90.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,693160.0,Tommaso Augello,38.0,90.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,887689.0,Claudio Gomes,64.0,71.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,940440.0,Filippo Ranocchia,66.0,90.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,1668965.0,Dominic Vavassori,83.0,90.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,267374.0,Hernani,85.0,61.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,822236.0,Dennis Tørset Johnsen,87.0,84.0,serie_b,2026-12-12
+5967200,8540.0,Palermo,4-2-3-1,290604.0,Joel Pohjanpalo,115.0,84.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,1717226.0,Andrey Krastev,11.0,90.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,350472.0,Kevin Mbabu,32.0,90.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,844954.0,Luca Ravanelli,34.0,80.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,814284.0,Filippo Delli Carri,36.0,90.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,1256178.0,Bjorn Meijer,38.0,76.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,469939.0,Liam Henderson,73.0,67.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,915238.0,Antoine Makoumbou,75.0,90.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,650613.0,Oliver Abildgaard,77.0,90.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,2173276.0,Lorenzo Mezzotero,103.0,67.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,465404.0,Gennaro Tutino,105.0,90.0,serie_b,2026-12-12
+1000024316,9882.0,Sampdoria,4-3-3,1172405.0,Tjaš Begić,107.0,90.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,1393977.0,Elia Tantalocchi,11.0,90.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,1138748.0,Andrea Papetti,33.0,84.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,789064.0,Giuseppe Cuomo,35.0,90.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,1289962.0,Thomas Sandon,37.0,90.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,1190381.0,Lorenzo Caferri,71.0,46.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,2140588.0,Giulio Pellizzari,73.0,90.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,491798.0,Alessandro Bellemo,75.0,90.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,725773.0,Loris Zonta,77.0,46.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,1526283.0,Tommaso Corazza,79.0,77.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,1310433.0,Silvio Merkaj,104.0,90.0,serie_b,2026-12-12
+1000024316,9877.0,Vicenza,3-5-2,1069645.0,Nicola Rauti,106.0,24.0,serie_b,2026-12-12
+5967201,7801.0,Cremonese,4-4-1-1,410411.0,Andrea Fulignati,11.0,90.0,serie_b,2026-12-13
+5967201,7801.0,Cremonese,4-4-1-1,1668225.0,Dachi Lordkipanidze,32.0,90.0,serie_b,2026-12-13
+5967201,7801.0,Cremonese,4-4-1-1,279820.0,Matteo Bianchetti,34.0,90.0,serie_b,2026-12-13
+5967201,7801.0,Cremonese,4-4-1-1,799230.0,Federico Baschirotto,36.0,90.0,serie_b,2026-12-13
+5967201,7801.0,Cremonese,4-4-1-1,1677221.0,Fellipe Jack,38.0,90.0,serie_b,2026-12-13
+5967201,7801.0,Cremonese,4-4-1-1,1645665.0,Adin Ličina,72.0,46.0,serie_b,2026-12-13
+5967201,7801.0,Cremonese,4-4-1-1,1958786.0,Simone Lottici Tessadri,74.0,73.0,serie_b,2026-12-13
+5967201,7801.0,Cremonese,4-4-1-1,612526.0,Simone Pontisso,76.0,46.0,serie_b,2026-12-13
+5967201,7801.0,Cremonese,4-4-1-1,1841063.0,Adrian Lickūnas,78.0,73.0,serie_b,2026-12-13
+5967201,7801.0,Cremonese,4-4-1-1,1280158.0,Tommaso Berti,95.0,58.0,serie_b,2026-12-13
+5967201,7801.0,Cremonese,4-4-1-1,543306.0,Federico Bonazzoli,115.0,90.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,917464.0,Semuel Pizzignacco,11.0,90.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,1858596.0,Tommaso Macchioni,33.0,46.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,1032823.0,Filippo Oliana,35.0,90.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,1606310.0,Filippo Reale,37.0,90.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,413546.0,Niccolò Belloni,51.0,65.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,1742992.0,Lorenzo Romani,59.0,90.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,1469656.0,Luka Topalović,72.0,73.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,1073496.0,Matthias Braunöder,74.0,90.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,1596404.0,Gabriele Parlanti,76.0,90.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,1427017.0,Jonas Rouhi,78.0,90.0,serie_b,2026-12-13
+5967201,6488.0,Carrarese,5-4-1,1189424.0,Fabio Abiuso,115.0,87.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,783635.0,Alessandro Plizzari,11.0,90.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,1327978.0,Riccardo Stivanello,33.0,90.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,1340806.0,Andrea Giorgini,35.0,90.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,1401612.0,Davide Veroli,37.0,90.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,299393.0,Salvatore Molina,62.0,90.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,1586275.0,Fabio Rispoli,64.0,83.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,1183741.0,Simone Tronchin,66.0,90.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,1189492.0,Aljoša Vasić,68.0,67.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,1241308.0,Vasco Lopes,84.0,83.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,1412943.0,Lorenzo Anghelè,86.0,57.0,serie_b,2026-12-13
+5967208,189475.0,Südtirol,3-4-2-1,1507646.0,Kenny Mixtur,105.0,67.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,364515.0,Simone Perilli,11.0,90.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,949731.0,Gabriele Zappa,32.0,90.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,1367915.0,Tobias Slotsager,34.0,90.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,846006.0,Andrias Edmundsson,36.0,90.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,824623.0,Martin Frese,38.0,90.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,846647.0,Nunzio Lella,64.0,65.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,1189692.0,Edoardo Iannoni,66.0,70.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,1169327.0,Kacper Sezonienko,83.0,46.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,909030.0,Abdou Harroui,85.0,85.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,1309634.0,Dailon Livramento,87.0,65.0,serie_b,2026-12-13
+5967208,9876.0,Hellas Verona,4-2-3-1,923222.0,Samuele Mulattieri,115.0,90.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,774643.0,Federico Del Frate,11.0,90.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,624591.0,Luca Parodi,33.0,85.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,518522.0,Andrea Tiritiello,35.0,90.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,506248.0,Ivan Marconi,37.0,90.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,815733.0,Francesco Mezzoni,71.0,90.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,2139262.0,Tommaso Annoni,73.0,66.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,1197040.0,Niccolò Squizzato,75.0,66.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,1572463.0,Andrea Franzoni,77.0,90.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,1685569.0,Stefano Di Mario,79.0,90.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,1603723.0,Giacomo Corona,104.0,69.0,serie_b,2026-12-13
+5967202,208932.0,Virtus Entella,3-5-2,1059658.0,Bernat Guiu,106.0,90.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,150464.0,Andrea Seculin,11.0,90.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,526237.0,Mauro Coppolaro,33.0,46.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,1410621.0,Matteo Gilli,35.0,90.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,571454.0,Julián Illanes,37.0,90.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,1190053.0,Camillo Tavernelli,71.0,90.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,1616142.0,Mattia Sala,73.0,90.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,931689.0,Mattia Viviani,75.0,46.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,168727.0,Artur Ioniţă,77.0,90.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,903079.0,Andrea Cagnano,79.0,90.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,415404.0,Leonardo Mancuso,104.0,76.0,serie_b,2026-12-13
+5967202,9849.0,Arezzo,3-5-2,435983.0,Alberto Cerri,106.0,64.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,1420260.0,Tommaso Martinelli,11.0,90.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,301023.0,Armando Izzo,33.0,90.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,954422.0,Michael Venturi,35.0,79.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,1172045.0,Patrick Enrici,37.0,90.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,1307979.0,Filippo Missori,71.0,59.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,1146635.0,Martin Palumbo,73.0,90.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,488525.0,Luca Palmiero,75.0,59.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,1391528.0,Michele Besaggio,77.0,90.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,1560409.0,Brando Moruzzi,79.0,90.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,1078113.0,Walid Cheddira,104.0,90.0,serie_b,2026-12-13
+5967199,6722.0,Avellino,3-5-2,1034330.0,Raffaele Russo,106.0,90.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,1414496.0,Jacopo Seghetti,11.0,90.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,2155260.0,Matteo Egan,32.0,79.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,1697239.0,Dawid Bembnista,34.0,90.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,790725.0,Marco Curto,36.0,90.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,1115001.0,Niccolò Corrado,38.0,90.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,1289054.0,Gerard Yepes,64.0,90.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,1015263.0,Luca Belardinelli,66.0,68.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,1031128.0,Karim Zedadka,83.0,90.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,1440966.0,Edoardo Saporiti,85.0,67.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,1315426.0,Filippo Distefano,87.0,87.0,serie_b,2026-12-13
+5967199,8534.0,Empoli,4-2-3-1,1402629.0,Stiven Shpendi,115.0,68.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,163805.0,Leandro Chichizola,11.0,90.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,1451177.0,Daniel Tonoli,32.0,90.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,1596106.0,Francesco Folino,34.0,90.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,1310608.0,Steven Nador,36.0,90.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,1432542.0,Antonio Imputato,38.0,87.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,267260.0,Gastón Brugman,64.0,90.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,879064.0,Simone Santoro,66.0,90.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,1158934.0,Giacomo Olzer,83.0,90.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,1316205.0,Giuseppe Ambrosino,85.0,87.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,1320317.0,Kleis Bozhanaj,87.0,58.0,serie_b,2026-12-13
+5967205,9887.0,Modena,4-2-3-1,309726.0,Andrea Belotti,115.0,63.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,282437.0,Mirko Pigliacelli,11.0,90.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,1050190.0,Marco Ruggero,33.0,56.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,813711.0,Matias Antonini,35.0,74.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,1455441.0,Bruno Verrengia,37.0,46.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,814400.0,Antonio Candela,71.0,90.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,746831.0,Nicola Mosti,73.0,63.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,1807590.0,Franky Tchaouna,75.0,90.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,438507.0,Federico Di Francesco,77.0,56.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,1391722.0,Mehdi Dorval,79.0,90.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,299949.0,Pietro Iemmello,104.0,90.0,serie_b,2026-12-13
+5967205,10168.0,Catanzaro,3-5-2,1810277.0,Franck Tchaouna,106.0,90.0,serie_b,2026-12-13
+5868528,10279.0,Castellón,3-4-2-1,883272.0,Romain Matthys,11.0,90.0,laliga2,2026-12-09
+5868528,10279.0,Castellón,3-4-2-1,815764.0,Jérémy Mellot,33.0,90.0,laliga2,2026-12-09
+5868528,10279.0,Castellón,3-4-2-1,1407076.0,Ilias Kostis,35.0,90.0,laliga2,2026-12-09
+5868528,10279.0,Castellón,3-4-2-1,1186690.0,Agustín Sienra,37.0,68.0,laliga2,2026-12-09
+5868528,10279.0,Castellón,3-4-2-1,1537231.0,Pablo Santiago,62.0,56.0,laliga2,2026-12-09
+5868528,10279.0,Castellón,3-4-2-1,1294782.0,Álvaro Martín,64.0,90.0,laliga2,2026-12-09
+5868528,10279.0,Castellón,3-4-2-1,1805134.0,Matías Orozco,66.0,56.0,laliga2,2026-12-09
+5868528,10279.0,Castellón,3-4-2-1,670030.0,Iñigo Córdoba,68.0,90.0,laliga2,2026-12-09
+5868528,10279.0,Castellón,3-4-2-1,625410.0,Israel Suero,84.0,68.0,laliga2,2026-12-09
+5868528,10279.0,Castellón,3-4-2-1,1385857.0,Antonio Gala,86.0,90.0,laliga2,2026-12-09
+5868528,10279.0,Castellón,3-4-2-1,1428550.0,Ousmane Nana Camara,105.0,77.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,1233601.0,Jonmi Magunagoitia,11.0,90.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,1119684.0,Sergio Cubero,32.0,90.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,792071.0,Peru Nolaskoain,34.0,90.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,693736.0,Unai Elgezabal,36.0,90.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,1432713.0,Markel Arana,38.0,90.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,1327733.0,Aleix Garrido,64.0,90.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,1526604.0,Mada,66.0,69.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,1331037.0,Adu Ares,83.0,63.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,1287788.0,Jon Magunazelaia,85.0,46.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,1649311.0,Eric Pérez,87.0,82.0,laliga2,2026-12-09
+5868528,8372.0,Eibar,4-2-3-1,636565.0,Jon Bautista,115.0,63.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,532942.0,Pau López,11.0,90.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,1413145.0,Juan Sebastián,32.0,62.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,1255085.0,Gael Alonso,34.0,90.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,1396376.0,Bomba,36.0,90.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,889102.0,Thomas Carrique,38.0,90.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,1713218.0,Hugo Solozábal,64.0,90.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,1639357.0,Marc Domènech,66.0,62.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,1693550.0,Diego Díaz,83.0,71.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,1807857.0,Hugo López,85.0,71.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,1816777.0,Moró Sidibe,87.0,84.0,laliga2,2026-12-09
+5868525,494050.0,FC Andorra,4-2-3-1,1094493.0,Lautaro de León,115.0,90.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,942375.0,Arnau Tenas,11.0,90.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,1981023.0,Miguel Calatayud,32.0,90.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,521846.0,Martin Valjent,34.0,90.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,1623826.0,Aboubaka Soumahoro,36.0,90.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,674518.0,Toni Lato,38.0,46.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,1665436.0,Guille Fernández,72.0,65.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,1217644.0,John Donald,74.0,79.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,1280198.0,Álex Sala,76.0,90.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,1442443.0,Josep Cerdà,78.0,20.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,1089744.0,Zito Luvumbo,104.0,90.0,laliga2,2026-12-09
+5868525,8661.0,Mallorca,4-4-2,972407.0,Adrián Fuentes,106.0,65.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,1329320.0,Alberto Flores,11.0,90.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,952529.0,Sergio López,32.0,90.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,667788.0,Benedikt Gimber,34.0,90.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,2140580.0,Bourama Dembele,36.0,90.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,2018427.0,Pablo Jimenez,38.0,85.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,1800640.0,Mario Jiménez,72.0,57.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,639144.0,Rubén Alcaraz,74.0,75.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,2018428.0,Dylan Rodriguez,76.0,57.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,639133.0,José Arnáiz,78.0,90.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,1336006.0,Jorge Pascual,104.0,57.0,laliga2,2026-12-09
+5868531,7878.0,Granada,4-4-2,929835.0,Alejandro Marqués,106.0,90.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,882408.0,Dani Martín,11.0,90.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,1288206.0,Jorge Moreno,33.0,90.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,708877.0,Anthony Landázuri,35.0,90.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,1197723.0,David Rodríguez,37.0,90.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,1585840.0,César Álvarez,62.0,90.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,1292813.0,Juanjo,64.0,69.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,1403393.0,Anes Krdžalić,66.0,76.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,1072743.0,Roko Jureškin,68.0,90.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,670416.0,Gerard Valentín,84.0,85.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,639136.0,Nacho Gil,86.0,69.0,laliga2,2026-12-09
+5868531,9867.0,Tenerife,3-4-2-1,1280025.0,Grant-Leon Ranos,105.0,46.0,laliga2,2026-12-09
+5868580,9865.0,Almería,4-2-3-1,104986.0,Andrés Fernández,11.0,90.0,laliga2,2026-12-11
+5868580,9865.0,Almería,4-2-3-1,1217550.0,Daijiro Chirino,32.0,84.0,laliga2,2026-12-11
+5868580,9865.0,Almería,4-2-3-1,902647.0,Chumi,34.0,90.0,laliga2,2026-12-11
+5868580,9865.0,Almería,4-2-3-1,998300.0,Federico Bonini,36.0,90.0,laliga2,2026-12-11
+5868580,9865.0,Almería,4-2-3-1,1281236.0,Leonardo Lelo,38.0,84.0,laliga2,2026-12-11
+5868580,9865.0,Almería,4-2-3-1,616545.0,Mikel Vesga,64.0,90.0,laliga2,2026-12-11
+5868580,9865.0,Almería,4-2-3-1,1282447.0,Gui Guedes,66.0,68.0,laliga2,2026-12-11
+5868580,9865.0,Almería,4-2-3-1,1579843.0,Quim Junyent,83.0,89.0,laliga2,2026-12-11
+5868580,9865.0,Almería,4-2-3-1,1187766.0,Sergio Arribas,85.0,90.0,laliga2,2026-12-11
+5868580,9865.0,Almería,4-2-3-1,1003288.0,Jon Morcillo,87.0,68.0,laliga2,2026-12-11
+5868580,9865.0,Almería,4-2-3-1,902901.0,Miguel de la Fuente,115.0,90.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,213504.0,Diego Mariño,11.0,90.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,574631.0,Jesús Vallejo,33.0,90.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,670006.0,Lluís López,35.0,76.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,889544.0,Carlos Neva,37.0,90.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,1127223.0,Antonio Pacheco,65.0,90.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,1446819.0,Víctor Valverde,72.0,29.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,522579.0,Munir El Haddadi,74.0,58.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,1322880.0,Sergio Ortuño,76.0,90.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,1766338.0,Daniel Bernabéu,78.0,90.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,676517.0,José Corpas,104.0,58.0,laliga2,2026-12-11
+5868580,8393.0,Albacete,3-1-4-2,1532255.0,Álex Rubio,106.0,76.0,laliga2,2026-12-11
+5868586,7854.0,Leganés,4-4-2,770880.0,Luca Zidane,11.0,90.0,laliga2,2026-12-12
+5868586,7854.0,Leganés,4-4-2,671685.0,Álvaro Tejero,32.0,90.0,laliga2,2026-12-12
+5868586,7854.0,Leganés,4-4-2,1106969.0,Rubén Pulido,34.0,90.0,laliga2,2026-12-12
+5868586,7854.0,Leganés,4-4-2,242418.0,Ignasi Miquel,36.0,90.0,laliga2,2026-12-12
+5868586,7854.0,Leganés,4-4-2,917294.0,Enric Franquesa,38.0,90.0,laliga2,2026-12-12
+5868586,7854.0,Leganés,4-4-2,1323207.0,Álex Sancris,72.0,81.0,laliga2,2026-12-12
+5868586,7854.0,Leganés,4-4-2,1797985.0,Andrés Campos,74.0,63.0,laliga2,2026-12-12
+5868586,7854.0,Leganés,4-4-2,1119683.0,Miguel Atienza,76.0,90.0,laliga2,2026-12-12
+5868586,7854.0,Leganés,4-4-2,1244924.0,Ismaël Gharbi,78.0,81.0,laliga2,2026-12-12
+5868586,7854.0,Leganés,4-4-2,213501.0,Álvaro Morata,104.0,36.0,laliga2,2026-12-12
+5868586,7854.0,Leganés,4-4-2,1093297.0,Álex Millán,106.0,81.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,513707.0,Pedro López,11.0,90.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,1035341.0,Toni Abad,32.0,90.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,477600.0,Carlos Hernández,34.0,83.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,678175.0,Adrián Lapeña,36.0,90.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,674492.0,José Matos,38.0,70.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,1121005.0,Alejandro Meléndez,64.0,70.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,1416751.0,Marino Illescas,66.0,70.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,1128940.0,Edgar Sevikyan,83.0,61.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,638072.0,Kuki Zalazar,85.0,90.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,580591.0,Anuar,87.0,90.0,laliga2,2026-12-12
+5868586,357259.0,AD Ceuta FC,4-2-3-1,1541976.0,Omar Sadik,115.0,90.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,496728.0,David Gil,11.0,90.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,1622301.0,Borja Vázquez,32.0,90.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,2140576.0,Noah Obioma,34.0,90.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,1128943.0,Javi Castro,36.0,90.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,1701546.0,Sergio Arribas,38.0,90.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,1477856.0,Ibon Sánchez,72.0,75.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,1070191.0,Jandro Orellana,74.0,90.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,1124453.0,Aïmen Moueffek,76.0,75.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,1654534.0,Antoñito Cordero,78.0,90.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,988197.0,Urko Izeta,104.0,66.0,laliga2,2026-12-12
+5868581,8385.0,Cádiz,4-4-2,1678830.0,Álvaro Pascual,106.0,90.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,1106952.0,Diego Fuoli,11.0,90.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,1279041.0,Óscar Sanz,33.0,90.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,915987.0,Edgar González,35.0,90.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,1333891.0,Genar Fornés,37.0,46.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,1127218.0,Ton Ripoll,71.0,90.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,1889248.0,Quadri Liameed,73.0,87.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,1186262.0,Joel Priego,75.0,90.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,391408.0,Pere Pons,77.0,90.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,1339434.0,Miquel Codina,79.0,79.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,670034.0,Yanis Rahmani,104.0,46.0,laliga2,2026-12-12
+5868581,4033.0,Sabadell,3-5-2,936551.0,Ángel Baena,106.0,71.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,534955.0,Aarón Escandell,11.0,90.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,1413780.0,David Jiménez,32.0,90.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,479217.0,David Costas,34.0,71.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,243419.0,Juan Cruz,36.0,90.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,1720593.0,Samu Rodríguez,38.0,90.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,1169595.0,Ilyas Chaira,72.0,90.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,1093698.0,Aritz Aldasoro,74.0,71.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,1162677.0,Dani Villahermosa,76.0,90.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,1580740.0,Diego Menéndez,78.0,63.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,1340594.0,Mikel Goti,104.0,81.0,laliga2,2026-12-12
+5868589,8670.0,Real Oviedo,4-4-2,516854.0,Carlos Fernández,106.0,63.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1529105.0,Aitor Fraga,11.0,90.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1473997.0,Iñaki Rupérez,32.0,90.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1819365.0,Iker Calderón,34.0,90.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1611191.0,Kazunari Kita,36.0,83.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1323983.0,Jon Balda,38.0,90.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1697371.0,Lander Astiazarán,72.0,90.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1796849.0,Tomy Carbonell,74.0,90.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1810849.0,Ibai Aguirre,76.0,76.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1721611.0,Álex Marchal,78.0,83.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1579469.0,Gorka Gorosabel,104.0,63.0,laliga2,2026-12-12
+5868589,161744.0,Real Sociedad B,4-4-2,1431291.0,Gorka Carrera,106.0,63.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,783699.0,José Antonio Caro,11.0,71.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,1106895.0,Marvin Park,32.0,90.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,879609.0,Álex Suárez,34.0,90.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,1526611.0,Juanma Herzog,36.0,90.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,2305260.0,Adrián Rodríguez,38.0,46.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,1009832.0,Iván Jaime,72.0,90.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,937397.0,Enzo Loiodice,74.0,71.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,936206.0,Kirian Rodríguez,76.0,90.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,1291883.0,Ale García,78.0,59.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,281085.0,Jesé,104.0,59.0,laliga2,2026-12-12
+5868587,8306.0,Las Palmas,4-4-2,916546.0,Manu Fuster,106.0,90.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,1308413.0,Coke Carrillo,11.0,90.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,1842712.0,Anxo Rodríguez,33.0,46.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,1609347.0,Kike Ribes,35.0,90.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,1092372.0,Joel López,37.0,90.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,1910012.0,Germain Milla,72.0,90.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,1426067.0,Pablo Meixús,74.0,83.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,1721088.0,Adrià Capdevila,76.0,67.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,1329533.0,Jan Oliveras,78.0,68.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,2136736.0,Aldrine Kibet,103.0,90.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,1552439.0,Álvaro Marín,105.0,79.0,laliga2,2026-12-12
+5868587,161743.0,Celta Fortuna,3-4-3,1700562.0,Ángel Arcos,107.0,90.0,laliga2,2026-12-12
+5868583,8372.0,Eibar,4-2-3-1,1233601.0,Jonmi Magunagoitia,11.0,90.0,laliga2,2026-12-13
+5868583,8372.0,Eibar,4-2-3-1,820259.0,Álvaro Rodríguez,32.0,90.0,laliga2,2026-12-13
+5868583,8372.0,Eibar,4-2-3-1,693736.0,Unai Elgezabal,34.0,90.0,laliga2,2026-12-13
+5868583,8372.0,Eibar,4-2-3-1,1432713.0,Markel Arana,36.0,90.0,laliga2,2026-12-13
+5868583,8372.0,Eibar,4-2-3-1,213814.0,Anaitz Arbilla,38.0,90.0,laliga2,2026-12-13
+5868583,8372.0,Eibar,4-2-3-1,1526604.0,Mada,64.0,90.0,laliga2,2026-12-13
+5868583,8372.0,Eibar,4-2-3-1,1327733.0,Aleix Garrido,66.0,90.0,laliga2,2026-12-13
+5868583,8372.0,Eibar,4-2-3-1,1331037.0,Adu Ares,83.0,76.0,laliga2,2026-12-13
+5868583,8372.0,Eibar,4-2-3-1,1287788.0,Jon Magunazelaia,85.0,90.0,laliga2,2026-12-13
+5868583,8372.0,Eibar,4-2-3-1,1198494.0,Jon Guruzeta,87.0,56.0,laliga2,2026-12-13
+5868583,8372.0,Eibar,4-2-3-1,1205433.0,Javi Martón,115.0,56.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,477594.0,Rubén Yáñez,11.0,90.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,1120109.0,Guille Rosas,32.0,90.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,573780.0,Jorge Sáenz,34.0,90.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,792308.0,Pablo Vázquez,36.0,90.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,1665439.0,Andrés Cuenca,38.0,90.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,1748414.0,Enol Prendes,72.0,67.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,1305626.0,Nacho Martín,74.0,85.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,1971125.0,Diego Matabuena,76.0,67.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,1116736.0,Gaspar Campos,78.0,90.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,643537.0,Juan Otero,104.0,85.0,laliga2,2026-12-13
+5868583,9869.0,Sporting Gijón,4-4-2,1617224.0,Alejo Sarco,106.0,26.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,1329320.0,Alberto Flores,11.0,90.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,952529.0,Sergio López,32.0,90.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,1825696.0,Juanjo,34.0,90.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,1226848.0,Manu Lama,36.0,90.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,1248899.0,Baïla Diallo,38.0,90.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,1308894.0,Pedro Alemañ,73.0,80.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,639144.0,Rubén Alcaraz,75.0,90.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,522234.0,Gerard Gumbau,77.0,90.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,1436230.0,Sergio Rodelas,103.0,21.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,1336006.0,Jorge Pascual,105.0,65.0,laliga2,2026-12-13
+5868585,7878.0,Granada,4-3-3,913184.0,Abdoul Kader Bamba,107.0,65.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,278285.0,Paulo Gazzaniga,11.0,90.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,844478.0,Mateu Morey,32.0,71.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,215584.0,David López,34.0,90.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,1112511.0,Alejandro Francés,36.0,90.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,477588.0,Álex Moreno,38.0,72.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,1277380.0,Yáser Asprilla,72.0,86.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,1683631.0,Izan González,74.0,90.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,785511.0,Fran Beltrán,76.0,90.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,873297.0,Carles Pérez,78.0,72.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,1231648.0,Vladyslav Vanat,104.0,90.0,laliga2,2026-12-13
+5868585,7732.0,Girona,4-4-2,1326046.0,Unai Hernández,106.0,63.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,1101270.0,Iker Álvarez,11.0,90.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,1617612.0,Daniel Budesca,32.0,90.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,1324045.0,Juan Gutiérrez,34.0,46.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,717021.0,Rubén Alves,36.0,90.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,282478.0,Carlos Albarrán,38.0,75.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,1422602.0,Eder García,64.0,75.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,1203885.0,Ismael Ruiz,66.0,90.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,1221257.0,Cristian Carracedo,83.0,86.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,1642593.0,Adnane Ghailan,85.0,90.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,1158927.0,Diego Bri,87.0,82.0,laliga2,2026-12-13
+5868582,7869.0,Córdoba,4-2-3-1,1321439.0,Percan,115.0,90.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,883272.0,Romain Matthys,11.0,90.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,746787.0,Juanjo Nieto,32.0,46.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,815764.0,Jérémy Mellot,34.0,90.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,477603.0,Alberto Jiménez,36.0,90.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,1186690.0,Agustín Sienra,38.0,89.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,1805134.0,Matías Orozco,72.0,24.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,1294782.0,Álvaro Martín,74.0,90.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,867669.0,Barri,76.0,90.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,670030.0,Iñigo Córdoba,78.0,89.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,1428550.0,Ousmane Nana Camara,104.0,90.0,laliga2,2026-12-13
+5868582,10279.0,Castellón,4-4-2,732103.0,Adam Jakobsen,106.0,73.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,942375.0,Arnau Tenas,11.0,90.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,1981023.0,Miguel Calatayud,32.0,90.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,1217644.0,John Donald,34.0,90.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,521846.0,Martin Valjent,36.0,90.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,314605.0,Alberto Moreno,38.0,90.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,1233404.0,Pablo Torre,72.0,73.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,282472.0,Sergi Darder,74.0,90.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,1280198.0,Álex Sala,76.0,90.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,1442443.0,Josep Cerdà,78.0,73.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,972407.0,Adrián Fuentes,104.0,90.0,laliga2,2026-12-13
+5868588,8661.0,Mallorca,4-4-2,557396.0,Adam Buksa,106.0,90.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,518534.0,Ander Cantero,11.0,90.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,1755863.0,Álex Lizancos,32.0,90.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,915168.0,Sergio González,34.0,90.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,1396101.0,Saúl del Cerro,36.0,75.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,1345053.0,Brais Martínez,38.0,65.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,1323828.0,Alberto Dadie,72.0,86.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,1007717.0,Unai Vencedor,74.0,90.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,522083.0,Pablo Galdames,76.0,86.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,1315828.0,Javi Llabrés,78.0,90.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,1242132.0,Jon Karrikaburu,104.0,65.0,laliga2,2026-12-13
+5868588,7876.0,Burgos CF,4-4-2,640725.0,Curro Sánchez,106.0,76.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,1357591.0,Álvaro Aceves,11.0,90.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,640089.0,Iván Alejo,32.0,90.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,938564.0,Miguel Rubio,34.0,90.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,1395716.0,David Torres,36.0,90.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,282471.0,Carlos Clerc,38.0,90.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,1392303.0,Thiago Ojeda,65.0,69.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,1418942.0,Dani Pérez,83.0,90.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,1670167.0,Víctor Fernández,85.0,69.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,955206.0,Julien Ponceau,87.0,85.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,1231032.0,Juanmi Latasa,104.0,60.0,laliga2,2026-12-13
+5868590,10281.0,Real Valladolid,4-1-3-2,1553774.0,Adrián Arnuncio,106.0,85.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,882408.0,Dani Martín,11.0,90.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,1288206.0,Jorge Moreno,33.0,90.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,1426166.0,Neal Viereck,35.0,65.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,708877.0,Anthony Landázuri,37.0,90.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,1585840.0,César Álvarez,51.0,85.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,1072743.0,Roko Jureškin,59.0,90.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,1292813.0,Juanjo,73.0,65.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,647245.0,Mauro Pittón,75.0,65.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,639136.0,Nacho Gil,77.0,90.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,670416.0,Gerard Valentín,104.0,46.0,laliga2,2026-12-13
+5868590,9867.0,Tenerife,5-3-2,1204802.0,Christian Gomis,106.0,90.0,laliga2,2026-12-13
+5868584,8288.0,Eldense,4-4-2,1658531.0,Ramón Vilà,11.0,90.0,laliga2,2026-12-14
+5868584,8288.0,Eldense,4-4-2,1327414.0,Alejandro Ibarrondo,32.0,90.0,laliga2,2026-12-14
+5868584,8288.0,Eldense,4-4-2,1393472.0,Floris Smand,34.0,79.0,laliga2,2026-12-14
+5868584,8288.0,Eldense,4-4-2,1210310.0,Iker Recio,36.0,90.0,laliga2,2026-12-14
+5868584,8288.0,Eldense,4-4-2,1256502.0,David Ruiz,38.0,90.0,laliga2,2026-12-14
+5868584,8288.0,Eldense,4-4-2,1086527.0,Jordi Martín,72.0,70.0,laliga2,2026-12-14
+5868584,8288.0,Eldense,4-4-2,1323239.0,Marcos Bustillo,74.0,46.0,laliga2,2026-12-14
+5868584,8288.0,Eldense,4-4-2,1283073.0,Justin Smith,76.0,90.0,laliga2,2026-12-14
+5868584,8288.0,Eldense,4-4-2,1646375.0,Pau Cabanes,78.0,44.0,laliga2,2026-12-14
+5868584,8288.0,Eldense,4-4-2,967085.0,Roberto López,104.0,90.0,laliga2,2026-12-14
+5868584,8288.0,Eldense,4-4-2,1093784.0,Manu Nieto,106.0,70.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,532942.0,Pau López,11.0,90.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,1413145.0,Juan Sebastián,33.0,46.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,1255085.0,Gael Alonso,35.0,90.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,1396376.0,Bomba,37.0,90.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,1693550.0,Diego Díaz,62.0,46.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,1639357.0,Marc Domènech,64.0,84.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,1713218.0,Hugo Solozábal,66.0,90.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,889102.0,Thomas Carrique,68.0,90.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,1807857.0,Hugo López,84.0,72.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,1816777.0,Moró Sidibe,86.0,90.0,laliga2,2026-12-14
+5868584,494050.0,FC Andorra,3-4-2-1,1094493.0,Lautaro de León,105.0,72.0,laliga2,2026-12-14
+5887699,1786.0,Académico Viseu,4-2-3-1,1282311.0,Ewerton,11.0,90.0,primeira_liga,2026-12-11
+5887699,1786.0,Académico Viseu,4-2-3-1,1185177.0,Tomás Domingos,32.0,90.0,primeira_liga,2026-12-11
+5887699,1786.0,Académico Viseu,4-2-3-1,958529.0,Anthony Correia,34.0,90.0,primeira_liga,2026-12-11
+5887699,1786.0,Académico Viseu,4-2-3-1,1183735.0,Nikolaos Michelis,36.0,90.0,primeira_liga,2026-12-11
+5887699,1786.0,Académico Viseu,4-2-3-1,1712396.0,Gu Costa,38.0,64.0,primeira_liga,2026-12-11
+5887699,1786.0,Académico Viseu,4-2-3-1,1274539.0,Soufiane Messeguem,64.0,80.0,primeira_liga,2026-12-11
+5887699,1786.0,Académico Viseu,4-2-3-1,476945.0,Luís Silva,66.0,64.0,primeira_liga,2026-12-11
+5887699,1786.0,Académico Viseu,4-2-3-1,1641845.0,João Guilherme,83.0,90.0,primeira_liga,2026-12-11
+5887699,1786.0,Académico Viseu,4-2-3-1,726551.0,Cihan Kahraman,85.0,72.0,primeira_liga,2026-12-11
+5887699,1786.0,Académico Viseu,4-2-3-1,1401581.0,Álvaro Zamora,87.0,72.0,primeira_liga,2026-12-11
+5887699,1786.0,Académico Viseu,4-2-3-1,929680.0,André Clóvis,115.0,90.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,630168.0,Ignacio de Arruabarrena,11.0,90.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,816222.0,Tiago Esgaio,32.0,72.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,1160390.0,José Fontán,34.0,90.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,683761.0,Javi Sánchez,36.0,90.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,864304.0,Orest Lebedenko,38.0,90.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,1526602.0,Espen van Ee,64.0,90.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,1269404.0,Taichi Fukui,66.0,90.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,1139353.0,Alfonso Trezza,83.0,90.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,1328820.0,Hyun-Ju Lee,85.0,72.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,770328.0,Naïs Djouahra,87.0,53.0,primeira_liga,2026-12-11
+5887699,158085.0,Arouca,4-2-3-1,1027396.0,Barbero,115.0,69.0,primeira_liga,2026-12-11
+5887701,7842.0,Estoril,3-4-2-1,1201554.0,Martin Turk,11.0,90.0,primeira_liga,2026-12-12
+5887701,7842.0,Estoril,3-4-2-1,1110862.0,Stélios Andreou,33.0,90.0,primeira_liga,2026-12-12
+5887701,7842.0,Estoril,3-4-2-1,722778.0,Ferro,35.0,90.0,primeira_liga,2026-12-12
+5887701,7842.0,Estoril,3-4-2-1,1441892.0,Samuel Amissah,37.0,76.0,primeira_liga,2026-12-12
+5887701,7842.0,Estoril,3-4-2-1,1098366.0,Ricard Sánchez,62.0,90.0,primeira_liga,2026-12-12
+5887701,7842.0,Estoril,3-4-2-1,877568.0,Jordan Holsgrove,64.0,90.0,primeira_liga,2026-12-12
+5887701,7842.0,Estoril,3-4-2-1,1459916.0,Tiago Brito,66.0,63.0,primeira_liga,2026-12-12
+5887701,7842.0,Estoril,3-4-2-1,1289641.0,Axel Camblan,68.0,68.0,primeira_liga,2026-12-12
+5887701,7842.0,Estoril,3-4-2-1,814869.0,Rafik Guitane,84.0,76.0,primeira_liga,2026-12-12
+5887701,7842.0,Estoril,3-4-2-1,603808.0,João Carvalho,86.0,90.0,primeira_liga,2026-12-12
+5887701,7842.0,Estoril,3-4-2-1,933639.0,Yanis Begraoui,105.0,90.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,750049.0,Lucas França,11.0,90.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,1589647.0,Tiago Duarte,32.0,83.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,741434.0,Pedro Pacheco,34.0,90.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,1521229.0,Emanuel Moreira,36.0,90.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,917209.0,Guilherme Romão,38.0,90.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,1615930.0,Daniel Borges,64.0,46.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,824642.0,Pedro Ferreira,66.0,83.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,1044194.0,Vinícius,83.0,46.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,1759728.0,Djé Tavares,85.0,90.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,1525452.0,Brenner,87.0,90.0,primeira_liga,2026-12-12
+5887701,1567.0,Santa Clara,4-2-3-1,388514.0,Gonçalo Paciência,115.0,64.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,1285780.0,Goncalo Tabuaco,11.0,90.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,976003.0,Tomás Tavares,32.0,90.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,955806.0,Romain Correia,34.0,90.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,1289171.0,Gábor Szalai,36.0,90.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,522771.0,Paulo Henrique,38.0,90.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,520450.0,Maxime Dominguez,73.0,77.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,1285510.0,Rodrigo Andrade,75.0,46.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,937982.0,Vladan Danilović,77.0,90.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,1437469.0,Martín Tejón,103.0,76.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,1102246.0,Adrián Butzke,105.0,63.0,primeira_liga,2026-12-12
+5887703,10212.0,Marítimo,4-3-3,1422964.0,Samuel Bamba,107.0,90.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,1110725.0,Ennio van der Gouw,11.0,90.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,1435030.0,Francisco Petrasso,32.0,90.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,1403350.0,Andreas-Richardos Ntoi,34.0,90.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,1736561.0,Gustavo Mancha,36.0,90.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,1118906.0,Nelson Abbey,38.0,71.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,1210508.0,Diogo Nascimento,73.0,90.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,1204394.0,Tamás Nikitscher,75.0,71.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,2131164.0,Miguel Patricio,77.0,59.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,1513663.0,Sebastian Clemmensen,103.0,71.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,1195295.0,Tamble Monteiro,105.0,77.0,primeira_liga,2026-12-12
+5887703,7841.0,Rio Ave,4-3-3,1693611.0,Diogo Bezerra,107.0,90.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,1088156.0,Lucão,11.0,90.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,300918.0,Ricardo Esgaio,32.0,90.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,1425768.0,Antonio Espigares,34.0,90.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,201102.0,Jonathan Buatu,36.0,90.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,1573564.0,David Moreira,38.0,71.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,1374498.0,Diogo Prioste,64.0,83.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,1287747.0,Zé Carlos,66.0,71.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,586719.0,Murilo,83.0,84.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,1470001.0,Santi García,85.0,90.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,1574202.0,Gil Martins,87.0,90.0,primeira_liga,2026-12-12
+5887702,9764.0,Gil Vicente,4-2-3-1,1802474.0,Mohamed Kaba,115.0,60.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,1320169.0,Kaique Pereira,11.0,90.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,1325998.0,Iván Fresneda,32.0,90.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,1648470.0,Eduardo Felicíssimo,34.0,90.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,1165710.0,Gonçalo Inácio,36.0,90.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,1031656.0,Maxi Araújo,38.0,79.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,1310480.0,Sergi Altimira,64.0,90.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,1425101.0,Silas Andersen,66.0,90.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,1088753.0,Geny Catamo,83.0,72.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,1663855.0,João Simões,85.0,46.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,1691190.0,Flávio Gonçalves,87.0,72.0,primeira_liga,2026-12-12
+5887702,9768.0,Sporting CP,4-2-3-1,792303.0,Luis Suárez,115.0,84.0,primeira_liga,2026-12-12
+5887700,212821.0,Casa Pia AC,4-2-3-1,1237856.0,Patrick Sequeira,11.0,90.0,primeira_liga,2026-12-13
+5887700,212821.0,Casa Pia AC,4-2-3-1,209503.0,André Geraldes,32.0,82.0,primeira_liga,2026-12-13
+5887700,212821.0,Casa Pia AC,4-2-3-1,1683704.0,Khaly,34.0,90.0,primeira_liga,2026-12-13
+5887700,212821.0,Casa Pia AC,4-2-3-1,1188577.0,João Goulart,36.0,90.0,primeira_liga,2026-12-13
+5887700,212821.0,Casa Pia AC,4-2-3-1,1442442.0,Pedro Silva Rosas,38.0,70.0,primeira_liga,2026-12-13
+5887700,212821.0,Casa Pia AC,4-2-3-1,309353.0,Seba Pérez,64.0,90.0,primeira_liga,2026-12-13
+5887700,212821.0,Casa Pia AC,4-2-3-1,1526558.0,Selvi Clua,66.0,90.0,primeira_liga,2026-12-13
+5887700,212821.0,Casa Pia AC,4-2-3-1,1388078.0,Mohamed El Boukammiri,83.0,59.0,primeira_liga,2026-12-13
+5887700,212821.0,Casa Pia AC,4-2-3-1,1418747.0,João Rego,85.0,90.0,primeira_liga,2026-12-13
+5887700,212821.0,Casa Pia AC,4-2-3-1,697190.0,Jérémy Livolant,87.0,81.0,primeira_liga,2026-12-13
+5887700,212821.0,Casa Pia AC,4-2-3-1,1192386.0,Henrique Araújo,115.0,90.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,1602252.0,Renato Marin,11.0,90.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,1367941.0,Markus Gustav Jensen,32.0,70.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,1256692.0,Zé Vítor,34.0,90.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,1523092.0,Francisco Gonçalves,36.0,90.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,982245.0,William Kokolo,38.0,90.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,1242656.0,Chiheb Labidi,64.0,85.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,1380814.0,Matheus Dias,66.0,90.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,1791597.0,Deivison,83.0,90.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,1088053.0,Miguel Baeza,85.0,63.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,927102.0,Min-Kyu Song,87.0,70.0,primeira_liga,2026-12-13
+5887700,10214.0,Nacional,4-2-3-1,1623143.0,Njoya Kader,115.0,63.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,540415.0,André Ferreira,11.0,90.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,1325525.0,Dinis Pinto,32.0,90.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,1807642.0,Kevyn Monteiro,34.0,90.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,938392.0,Maracás,36.0,90.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,1791693.0,Álvaro Martínez,38.0,90.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,1395975.0,Rodri,64.0,76.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,1668273.0,Guilherme Liberato,66.0,90.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,1558824.0,Songa Chipyoka,83.0,46.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,1525414.0,Manuel Mendonça,85.0,66.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,1418639.0,Tiago Andrade,87.0,88.0,primeira_liga,2026-12-13
+5887704,8348.0,Moreirense,4-2-3-1,1313374.0,Leonardo Vonić,115.0,75.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,727379.0,Lazar Carević,11.0,90.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,1080508.0,Rodrigo Pinheiro,32.0,90.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,1324047.0,Víctor Rofino,34.0,90.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,1031759.0,Léo Realpe,36.0,90.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,1230671.0,Pedro Bondo,38.0,90.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,869364.0,Tommie van de Looi,64.0,90.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,1203521.0,Paulo Moreira,66.0,46.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,566467.0,Gil Dias,83.0,70.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,1356599.0,Pedro Santos,85.0,76.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,1208987.0,Óscar Aranda,87.0,70.0,primeira_liga,2026-12-13
+5887704,1634.0,Famalicão,4-2-3-1,1169353.0,Georgios Koutsias,115.0,76.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,1117055.0,Oliwier Zych,11.0,90.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,1463449.0,Tony Strata,32.0,90.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,861962.0,Toni Borevković,34.0,90.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,1681988.0,Ahmed Sidibé,36.0,90.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,1876835.0,Tomas Rodrigues,38.0,90.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,1327518.0,Lohann Doucet,64.0,90.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,1413628.0,Gonçalo Nogueira,66.0,90.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,1393510.0,Gustavo Silva,83.0,90.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,667952.0,Samu,85.0,76.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,1692879.0,Oumar Camara,87.0,67.0,primeira_liga,2026-12-13
+5887707,7844.0,Vitória de Guimarães,4-2-3-1,1190493.0,Alioune Ndoye,115.0,76.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,1133015.0,Matheus Mendes,11.0,90.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,1562034.0,Steven Baseya,33.0,90.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,358148.0,Sergi Gómez,35.0,90.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,1447414.0,Julián Martínez,37.0,46.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,1374499.0,Diogo Spencer,72.0,76.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,1459547.0,Ian Luccas,74.0,61.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,1707494.0,Davy Gui,76.0,90.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,1670614.0,Isaac James,78.0,90.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,1130711.0,Lucas Figueiredo,103.0,46.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,1305565.0,Dawda Camara,105.0,90.0,primeira_liga,2026-12-13
+5887707,9780.0,Alverca,3-4-3,1127007.0,Chiquinho,107.0,84.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,795630.0,Diogo Costa,11.0,90.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,1387439.0,Alberto Costa,32.0,90.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,490868.0,Jan Bednarek,34.0,90.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,1021834.0,Jakub Kiwior,36.0,90.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,1404949.0,Martim Fernandes,38.0,80.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,1436856.0,Victor Froholdt,73.0,90.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,1186684.0,Alan Varela,75.0,90.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,1116734.0,Gabriel Veiga,77.0,73.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,850356.0,Pepê,103.0,74.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,388523.0,André Silva,105.0,62.0,primeira_liga,2026-12-13
+5887705,9773.0,FC Porto,4-3-3,1647807.0,Oskar Pietuszewski,107.0,62.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,1210064.0,Léo Linck,11.0,90.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,1118195.0,Luan Patrick,32.0,90.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,1376137.0,Stefan Leković,34.0,90.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,1362306.0,Bernardo Schappo,36.0,90.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,1526773.0,Lucas Mincarelli Davin,38.0,77.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,574662.0,Joan Jordán,64.0,90.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,1072454.0,Kevin Höög Jansson,66.0,90.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,1653548.0,Alisson Jesus,83.0,87.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,1259680.0,Lovro Zvonarek,85.0,87.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,957122.0,Ianis Stoica,87.0,77.0,primeira_liga,2026-12-13
+5887705,1074320.0,Estrela da Amadora,4-2-3-1,1362632.0,Leandro Antonetti,115.0,90.0,primeira_liga,2026-12-13
+5887706,9772.0,Benfica,4-2-3-1,1022350.0,Anatoliy Trubin,11.0,90.0,primeira_liga,2026-12-14
+5887706,9772.0,Benfica,4-2-3-1,734287.0,Alexander Bah,32.0,90.0,primeira_liga,2026-12-14
+5887706,9772.0,Benfica,4-2-3-1,1318686.0,Alessandro Circati,34.0,90.0,primeira_liga,2026-12-14
+5887706,9772.0,Benfica,4-2-3-1,488412.0,Clément Lenglet,36.0,90.0,primeira_liga,2026-12-14
+5887706,9772.0,Benfica,4-2-3-1,1085674.0,Samuel Dahl,38.0,90.0,primeira_liga,2026-12-14
+5887706,9772.0,Benfica,4-2-3-1,310768.0,Fredrik Aursnes,64.0,77.0,primeira_liga,2026-12-14
+5887706,9772.0,Benfica,4-2-3-1,524434.0,João Palhinha,66.0,90.0,primeira_liga,2026-12-14
+5887706,9772.0,Benfica,4-2-3-1,1228558.0,Andreas Schjelderup,83.0,73.0,primeira_liga,2026-12-14
+5887706,9772.0,Benfica,4-2-3-1,1486264.0,Claudio Echeverri,85.0,73.0,primeira_liga,2026-12-14
+5887706,9772.0,Benfica,4-2-3-1,1363660.0,Gianluca Prestianni,87.0,90.0,primeira_liga,2026-12-14
+5887706,9772.0,Benfica,4-2-3-1,637749.0,Vangelis Pavlidis,115.0,90.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,1362439.0,Bernardo Fontes,11.0,90.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,927647.0,Víctor Gómez,32.0,90.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,1203886.0,Sergio Barcia,34.0,90.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,1242261.0,Adrian Barišić,36.0,30.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,1521234.0,Diogo Travassos,38.0,90.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,37549.0,João Moutinho,64.0,64.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,1292369.0,Jean-Baptiste Gorby,66.0,90.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,1173684.0,Gabriel Silva,83.0,64.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,432591.0,Ricardo Horta,85.0,90.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,1159237.0,Pau Víctor,87.0,83.0,primeira_liga,2026-12-14
+5887706,10264.0,Braga,4-2-3-1,1366937.0,Jovan Milošević,115.0,83.0,primeira_liga,2026-12-14
+5105073,8402.0,Bodø/Glimt,4-3-3,625360.0,Nikita Haikin,11.0,90.0,eliteserien,2026-12-13
+5105073,8402.0,Bodø/Glimt,4-3-3,1281021.0,Fredrik Sjøvold,32.0,90.0,eliteserien,2026-12-13
+5105073,8402.0,Bodø/Glimt,4-3-3,917774.0,Odin Lurås Bjørtuft,34.0,90.0,eliteserien,2026-12-13
+5105073,8402.0,Bodø/Glimt,4-3-3,540929.0,Jostein Gundersen,36.0,90.0,eliteserien,2026-12-13
+5105073,8402.0,Bodø/Glimt,4-3-3,630228.0,Fredrik André Bjørkan,38.0,90.0,eliteserien,2026-12-13
+5105073,8402.0,Bodø/Glimt,4-3-3,540975.0,Sondre Brunstad Fet,73.0,76.0,eliteserien,2026-12-13
+5105073,8402.0,Bodø/Glimt,4-3-3,530635.0,Patrick Berg,75.0,90.0,eliteserien,2026-12-13
+5105073,8402.0,Bodø/Glimt,4-3-3,310763.0,Ulrik Saltnes,77.0,76.0,eliteserien,2026-12-13
+5105073,8402.0,Bodø/Glimt,4-3-3,1086551.0,Ole Blomberg,103.0,90.0,eliteserien,2026-12-13
+5105073,8402.0,Bodø/Glimt,4-3-3,837066.0,Ola Brynhildsen,105.0,64.0,eliteserien,2026-12-13
+5105073,8402.0,Bodø/Glimt,4-3-3,741397.0,Jens Petter Hauge,107.0,90.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,1269001.0,Leander Øy,11.0,90.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,1575551.0,Luca Høyland,32.0,68.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,313821.0,Bjørn Inge Utvik,34.0,90.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,535466.0,Sigurd Rosted,36.0,90.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,1344560.0,Anders Hiim,38.0,90.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,532090.0,Sondre Sørli,72.0,90.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,1174725.0,Sander Christiansen,74.0,90.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,1042511.0,Aimar Sher,76.0,90.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,1377069.0,Victor Halvorsen,78.0,90.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,1099476.0,Daniel Seland Karlsbakk,104.0,90.0,eliteserien,2026-12-13
+5105073,8509.0,Sarpsborg 08,4-4-2,1332216.0,Andreas Nibe,106.0,76.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,1126420.0,Simen Vidtun Nilsen,11.0,90.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,942362.0,Leo Cornic,32.0,90.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,1083890.0,Neraysho Kasanwirjo,34.0,90.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,532947.0,Vetle Dragsnes,36.0,90.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,538644.0,Joachim Soltvedt,38.0,90.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,533370.0,Kristian Eriksen,73.0,60.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,1233201.0,Niklas Jensen Wassberg,75.0,90.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,1991108.0,Brage Haugen,77.0,46.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,683355.0,Sævar Atli Magnússon,103.0,60.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,313825.0,Bård Finne,105.0,60.0,eliteserien,2026-12-13
+5105074,8468.0,Brann,4-3-3,630366.0,Niklas Castro,107.0,90.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,1272324.0,Magnus Rugland Ree,11.0,90.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,1460660.0,Simen Haram,33.0,90.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,630288.0,Philip Sandvik Aukland,35.0,90.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,1083974.0,Ólafur Guðmundsson,37.0,90.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,1351897.0,Uba Charles,71.0,73.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,1192981.0,Mathias Christensen,73.0,73.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,937834.0,Elias Hagen,75.0,90.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,1460652.0,Endre Osenbroch,77.0,73.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,1050658.0,Jakob Nyland Ørsahl,79.0,90.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,1321578.0,Elias Heggland Myrlid,104.0,90.0,eliteserien,2026-12-13
+5105074,8404.0,Aalesund,3-5-2,1159521.0,Paul Ngongo Iversen,106.0,83.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,1555515.0,Martin Børsheim,11.0,90.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,157888.0,Simen Rafn,33.0,90.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,1136641.0,Fredrik Holmé,35.0,90.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,936341.0,Solomon Owusu,37.0,87.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,1377104.0,Fanuel Yrga-Alem,72.0,90.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,737084.0,Samuel Leach Holm,74.0,74.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,1430375.0,Max Nilsson,76.0,90.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,538279.0,Sondre Sørløkk,78.0,90.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,1746764.0,Gabriel Wesseh,103.0,90.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,1256204.0,Henrik Langaas Skogvold,105.0,62.0,eliteserien,2026-12-13
+5105075,8417.0,Fredrikstad,3-4-3,1777625.0,Liam West,107.0,62.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,1579489.0,Mads Myklebust,11.0,90.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,1898680.0,Viktor Bender,32.0,90.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,1281067.0,Sivert Hansen,34.0,90.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,836689.0,Birk Risa,36.0,46.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,1680659.0,Samukele Kabini,38.0,90.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,1283254.0,Niklas Ødegård,72.0,90.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,1432897.0,Daniel Daga,74.0,90.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,214123.0,Mats Møller Dæhli,76.0,90.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,1452620.0,Oskar Spiten-Nysæter,78.0,90.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,1347272.0,Trent Koné-Doherty,104.0,83.0,eliteserien,2026-12-13
+5105075,9917.0,Molde,4-4-2,1381031.0,Sondre Milian Granaas,106.0,90.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,625168.0,Pontus Dahlberg,11.0,90.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,889167.0,Lars Mogstad Ranger,32.0,90.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,162743.0,Ruben Gabrielsen,34.0,66.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,843275.0,Stian Kristiansen,36.0,90.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,938023.0,Yaw Paintsil,38.0,90.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,534764.0,Ylldren Ibrahimaj,73.0,90.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,1016606.0,Filip Ottosson,75.0,84.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,1280665.0,Gustav Kjølstad Nyheim,77.0,66.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,1294517.0,Camil Jebara,103.0,90.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,168832.0,Thomas Lehne Olsen,105.0,56.0,eliteserien,2026-12-13
+5105076,8476.0,Lillestrøm,4-3-3,2130790.0,Seun Akanji,107.0,56.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,188971.0,Jakob Haugaard,11.0,90.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,935100.0,Vetle Skjærvik,33.0,90.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,935515.0,Casper Øyvann,35.0,90.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,1281041.0,Isak Vådebu,37.0,90.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,1353091.0,Sander Håvik Innvær,71.0,90.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,1173371.0,Jesper Grundt,73.0,90.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,28115.0,Ruben Yttergård Jenssen,75.0,90.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,635465.0,Morten Bjørlo,77.0,80.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,1442050.0,Alexander Warneryd,79.0,87.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,837334.0,Lars Olden Larsen,104.0,87.0,eliteserien,2026-12-13
+5105076,8608.0,Tromsø,3-5-2,1295653.0,Heine Åsen Larsen,106.0,90.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,934839.0,Leopold Wahlstedt,11.0,90.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,957130.0,Jonas Søgaard Mortensen,32.0,90.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,848952.0,Mikkel Konradsen Ceïde,34.0,90.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,1184783.0,Tomás Nemcík,36.0,90.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,171647.0,Jonas Svensson,38.0,90.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,1437590.0,Mads Bomholt,73.0,90.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,1087476.0,Mathias Kjølø,75.0,90.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,375732.0,Iver Fossum,77.0,69.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,1343933.0,Noah Sahsah,103.0,69.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,1555050.0,Amin Chiakha,105.0,90.0,eliteserien,2026-12-13
+5105077,8422.0,Rosenborg,4-3-3,848951.0,Emil Konradsen Ceïde,107.0,90.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,629821.0,Emil Ødegaard,11.0,90.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,1280719.0,Daniel Schneider,33.0,90.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,739727.0,Tore André Sørås,35.0,90.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,1310473.0,Håkon Røsten,37.0,90.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,632875.0,Håkon Hoseth,72.0,90.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,457224.0,Robin Rasch,74.0,61.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,737091.0,Martin Tangen Vinjor,76.0,81.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,1047489.0,Jonas Lange Hjorth,78.0,46.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,1478300.0,Brage Tobiassen,103.0,61.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,29209.0,Magnus Retsius Grødem,105.0,90.0,eliteserien,2026-12-13
+5105077,2305.0,KFUM,3-4-3,876446.0,Bilal Njie,107.0,12.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,1049254.0,Elias Hadaya,11.0,90.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,1169328.0,Fredrik Carson Pedersen,32.0,46.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,1281389.0,Rasmus Holten,34.0,90.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,1263483.0,Håkon Krogelien,36.0,90.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,1256210.0,Vetle Walle Egeli,38.0,90.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,743080.0,Tobias Borchgrevink Børkeeiet,65.0,90.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,1073446.0,Evangelos Patoulidis,82.0,80.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,1436906.0,Edvard Sundbø Pettersen,84.0,80.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,965796.0,Sander Mørk,86.0,90.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,938028.0,Jakob Maslø Dunsby,88.0,88.0,eliteserien,2026-12-13
+5105078,8609.0,Sandefjord,4-1-4-1,843274.0,Oscar Forsmo Kapskarmo,115.0,58.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,767206.0,Oscar Hedvall,11.0,90.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,1047528.0,Aaron Kiil Olsen,32.0,90.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,842658.0,Sebastian Jarl,34.0,90.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,441622.0,Ivan Näsberg,36.0,90.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,1165849.0,Dennis Gjengaar,38.0,90.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,359367.0,Ghayas Zahid,72.0,46.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,843658.0,Carl Lange,74.0,90.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,1458877.0,Fidel Brice Ambina,76.0,90.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,1921309.0,Gabriel Larsen Rajkovic,78.0,63.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,768821.0,Lucas Ravn-Haren,104.0,73.0,eliteserien,2026-12-13
+5105078,8007.0,Vålerenga,4-4-2,1047922.0,Mathias Grundetjern,106.0,87.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,643563.0,Filip Manojlović,11.0,90.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,1641648.0,Sander Aske Granheim,33.0,90.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,842246.0,Jens Husebø,35.0,90.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,520171.0,John Olav Norheim,37.0,70.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,1279168.0,Ousmane Toure,71.0,79.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,203548.0,Eirik Schulze,73.0,70.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,630289.0,Erlend Segberg,75.0,90.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,1932962.0,Filip Lien,77.0,90.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,935584.0,Altin Ujkani,79.0,46.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,1609553.0,Jesper Cornelius,104.0,90.0,eliteserien,2026-12-13
+5105079,9919.0,Start,3-5-2,1451144.0,Marius Nordal,106.0,61.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,1280650.0,Adrian Sæther,11.0,90.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,773750.0,Jesper Isaksen,33.0,89.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,1035207.0,Max Normann Williamsen,35.0,90.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,730743.0,John Kitolano,37.0,90.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,1081684.0,Marius Elvius,72.0,90.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,1526794.0,Wilfred George Igor,74.0,90.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,1276944.0,Heine Gikling Bruseth,76.0,90.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,1345042.0,Gustav Christensen,78.0,90.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,440647.0,Sander Svendsen,103.0,46.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,1352482.0,Leander Alvheim,105.0,87.0,eliteserien,2026-12-13
+5105079,8605.0,Kristiansund,3-4-3,306987.0,Zymer Bytyqi,107.0,70.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,119598.0,Arild Østbø,11.0,90.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,1163230.0,Henrik Heggheim,32.0,90.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,1029026.0,Gianni Stensness,34.0,90.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,1110550.0,Henrik Falchener,36.0,90.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,313128.0,Kristoffer Haugen,38.0,83.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,440313.0,Henrik Rørvik Bjørdal,73.0,83.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,1636182.0,Tobias Moi,75.0,90.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,964535.0,Kristoffer Askildsen,77.0,77.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,955759.0,Peter Christiansen,103.0,90.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,741561.0,Erik Botheim,105.0,88.0,eliteserien,2026-12-13
+5105080,8478.0,Viking,4-3-3,279191.0,Zlatko Tripić,107.0,88.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,127723.0,Marcus Sandberg,11.0,90.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,1357994.0,Martin Gjone,33.0,90.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,1250882.0,Halvor Rødølen Opsahl,35.0,78.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,1195872.0,João Barros,37.0,90.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,662946.0,Snorre Nilsen,51.0,78.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,1268414.0,Aleksander Andresen,59.0,90.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,1299490.0,Loris Mettler,73.0,86.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,1136261.0,Patrick Metcalfe,75.0,90.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,1251332.0,Aksel Baran Potur,77.0,66.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,1525381.0,Duarte Moreira,104.0,66.0,eliteserien,2026-12-13
+5105080,8448.0,Hamarkameratene,5-3-2,741418.0,Henrik Udahl,106.0,90.0,eliteserien,2026-12-13
