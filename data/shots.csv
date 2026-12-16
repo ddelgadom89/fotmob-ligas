@@ -28849,3 +28849,1076 @@ match_id,player_id,player,team_id,situation,shot_type,event,xg,own_goal,league,d
 6145893,,,,,,,,False,veikkausliiga,2026-11-08
 6145894,,,,,,,,False,veikkausliiga,2026-11-08
 6145895,,,,,,,,False,veikkausliiga,2026-11-08
+5967203,836682.0,Antonio Di Nardo,6106.0,Penalty,RightFoot,Goal,0.7884,False,serie_b,2026-12-12
+5967203,836682.0,Antonio Di Nardo,6106.0,Penalty,RightFoot,Goal,0.7884,False,serie_b,2026-12-12
+5967203,1022843.0,Luca Moro,583944.0,RegularPlay,RightFoot,Goal,0.5425376892089844,False,serie_b,2026-12-12
+5967203,836682.0,Antonio Di Nardo,6106.0,RegularPlay,RightFoot,AttemptSaved,0.011411208659410477,False,serie_b,2026-12-12
+5967203,836682.0,Antonio Di Nardo,6106.0,FromCorner,RightFoot,AttemptSaved,0.02241211198270321,False,serie_b,2026-12-12
+5967203,836682.0,Antonio Di Nardo,6106.0,RegularPlay,RightFoot,AttemptSaved,0.06890273094177246,False,serie_b,2026-12-12
+5967203,836682.0,Antonio Di Nardo,6106.0,FromCorner,RightFoot,AttemptSaved,0.05702356994152069,False,serie_b,2026-12-12
+5967203,500759.0,Francesco Di Mariano,583944.0,RegularPlay,Header,Miss,0.020075339823961258,False,serie_b,2026-12-12
+5967203,500759.0,Francesco Di Mariano,583944.0,IndividualPlay,RightFoot,Miss,0.02597430720925331,False,serie_b,2026-12-12
+5967203,617057.0,Kevin Varas,583944.0,RegularPlay,RightFoot,Miss,0.021154962480068207,False,serie_b,2026-12-12
+5967203,743743.0,Leonardo Candellone,6106.0,SetPiece,Header,Miss,0.1834082156419754,False,serie_b,2026-12-12
+5967203,952496.0,Pietro Fusi,583944.0,RegularPlay,RightFoot,AttemptSaved,0.18347366154193878,False,serie_b,2026-12-12
+5967203,952496.0,Pietro Fusi,583944.0,FromCorner,Header,Miss,0.21267206966876984,False,serie_b,2026-12-12
+5967203,981048.0,Giuseppe Sibilli,6106.0,FromCorner,RightFoot,Miss,0.019253702834248543,False,serie_b,2026-12-12
+5967203,981048.0,Giuseppe Sibilli,6106.0,SetPiece,RightFoot,Miss,0.014716211706399918,False,serie_b,2026-12-12
+5967203,1112769.0,Manuel Ricciardi,6106.0,RegularPlay,LeftFoot,AttemptSaved,0.0190520491451025,False,serie_b,2026-12-12
+5967203,1112769.0,Manuel Ricciardi,6106.0,RegularPlay,RightFoot,AttemptSaved,0.09598896652460098,False,serie_b,2026-12-12
+5967203,1121796.0,Emanuele Zuelli,583944.0,RegularPlay,RightFoot,AttemptSaved,0.018365511670708656,False,serie_b,2026-12-12
+5967203,1165467.0,Christian Pierobon,6106.0,RegularPlay,LeftFoot,AttemptSaved,0.04267532005906105,False,serie_b,2026-12-12
+5967203,1189214.0,Tommaso Maggioni,6106.0,FromCorner,Header,AttemptSaved,0.04343223571777344,False,serie_b,2026-12-12
+5967203,1243495.0,Federico Artioli,6106.0,FromCorner,Header,AttemptSaved,0.02959546633064747,False,serie_b,2026-12-12
+5967203,1243495.0,Federico Artioli,6106.0,FromCorner,RightFoot,Miss,0.014840270392596722,False,serie_b,2026-12-12
+5967203,1306108.0,Alessandro Capelli,583944.0,RegularPlay,RightFoot,Miss,0.05009617283940315,False,serie_b,2026-12-12
+5967203,1326861.0,Justin Kumi,6106.0,FromCorner,RightFoot,AttemptSaved,0.24305731058120728,False,serie_b,2026-12-12
+5967203,1444613.0,Alessandro Seghetti,583944.0,RegularPlay,LeftFoot,AttemptSaved,0.011537346988916397,False,serie_b,2026-12-12
+5967203,1897605.0,Giulio Scuderi,6106.0,FromCorner,LeftFoot,Miss,0.021725574508309364,False,serie_b,2026-12-12
+5967204,517829.0,Ettore Gliozzi,9889.0,RegularPlay,RightFoot,Goal,0.04313112422823906,False,serie_b,2026-12-12
+5967204,665312.0,Francesco Paolo Salvemini,6266.0,Penalty,RightFoot,Goal,0.7884,False,serie_b,2026-12-12
+5967204,478081.0,Mattia Maita,6266.0,RegularPlay,RightFoot,Miss,0.013489129953086376,False,serie_b,2026-12-12
+5967204,517829.0,Ettore Gliozzi,9889.0,RegularPlay,RightFoot,AttemptSaved,0.05638980492949486,False,serie_b,2026-12-12
+5967204,517829.0,Ettore Gliozzi,9889.0,RegularPlay,RightFoot,AttemptSaved,0.034618932753801346,False,serie_b,2026-12-12
+5967204,517829.0,Ettore Gliozzi,9889.0,FastBreak,RightFoot,AttemptSaved,0.07196379452943802,False,serie_b,2026-12-12
+5967204,665313.0,Leonardo Sernicola,6266.0,FromCorner,RightFoot,AttemptSaved,0.068658247590065,False,serie_b,2026-12-12
+5967204,699398.0,Marco Tumminello,6266.0,RegularPlay,Header,AttemptSaved,0.0663711354136467,False,serie_b,2026-12-12
+5967204,740161.0,David Okereke,6266.0,RegularPlay,RightFoot,AttemptSaved,0.030043672770261765,False,serie_b,2026-12-12
+5967204,740161.0,David Okereke,6266.0,RegularPlay,RightFoot,AttemptSaved,0.05542870610952377,False,serie_b,2026-12-12
+5967204,960598.0,Pier Luigi Simonetti,6266.0,RegularPlay,Header,Miss,0.1306351125240326,False,serie_b,2026-12-12
+5967204,1226778.0,Francesco Ruocco,9889.0,RegularPlay,RightFoot,AttemptSaved,0.0839744582772255,False,serie_b,2026-12-12
+5967204,1226778.0,Francesco Ruocco,9889.0,RegularPlay,RightFoot,Miss,0.1475832164287567,False,serie_b,2026-12-12
+5967204,1283069.0,Antonis Siatounis,6266.0,RegularPlay,LeftFoot,AttemptSaved,0.012769702821969986,False,serie_b,2026-12-12
+5967204,1439776.0,Rachid Kouda,9889.0,RegularPlay,RightFoot,Miss,0.056868962943553925,False,serie_b,2026-12-12
+5967204,1485381.0,Lorenzo Ignacchiti,9889.0,SetPiece,LeftFoot,Miss,0.05226084589958191,False,serie_b,2026-12-12
+5967204,1485381.0,Lorenzo Ignacchiti,9889.0,FromCorner,LeftFoot,AttemptSaved,0.021983057260513306,False,serie_b,2026-12-12
+5967204,1573566.0,Matteo Spinaccè,9889.0,RegularPlay,LeftFoot,AttemptSaved,0.16000112891197205,False,serie_b,2026-12-12
+5967204,1573566.0,Matteo Spinaccè,9889.0,RegularPlay,LeftFoot,AttemptSaved,0.046766478568315506,False,serie_b,2026-12-12
+5967204,1613261.0,Alessio Castellini,9889.0,RegularPlay,LeftFoot,Miss,0.044259462505578995,False,serie_b,2026-12-12
+5967204,1639413.0,Jonathan Silva,9889.0,FromCorner,LeftFoot,AttemptSaved,0.010202768258750439,False,serie_b,2026-12-12
+5967206,1434429.0,Emanuele Rao,6479.0,FastBreak,RightFoot,Goal,0.17815299332141876,False,serie_b,2026-12-12
+5967206,746835.0,Samuele Damiani,8522.0,FromCorner,RightFoot,Goal,0.042821452021598816,False,serie_b,2026-12-12
+5967206,195416.0,Antonio Caracciolo,6479.0,FromCorner,RightFoot,AttemptSaved,0.024658456444740295,False,serie_b,2026-12-12
+5967206,299875.0,Matteo Brunori,8522.0,FromCorner,RightFoot,Miss,0.028873594477772713,False,serie_b,2026-12-12
+5967206,506776.0,Stefano Moreo,6479.0,RegularPlay,RightFoot,Miss,0.45000991225242615,False,serie_b,2026-12-12
+5967206,506776.0,Stefano Moreo,6479.0,RegularPlay,RightFoot,Miss,0.4247601330280304,False,serie_b,2026-12-12
+5967206,506776.0,Stefano Moreo,6479.0,RegularPlay,LeftFoot,Miss,0.01625722460448742,False,serie_b,2026-12-12
+5967206,506776.0,Stefano Moreo,6479.0,RegularPlay,Header,AttemptSaved,0.1994819939136505,False,serie_b,2026-12-12
+5967206,506776.0,Stefano Moreo,6479.0,FromCorner,Header,Miss,0.05133877694606781,False,serie_b,2026-12-12
+5967206,506776.0,Stefano Moreo,6479.0,ThrowInSetPiece,Header,Miss,0.030855266377329826,False,serie_b,2026-12-12
+5967206,794245.0,Don Bolsius,8522.0,FastBreak,LeftFoot,AttemptSaved,0.2076926827430725,False,serie_b,2026-12-12
+5967206,794245.0,Don Bolsius,8522.0,RegularPlay,RightFoot,AttemptSaved,0.11507628113031387,False,serie_b,2026-12-12
+5967206,847357.0,Mehdi Léris,6479.0,FromCorner,Header,Miss,0.039152033627033234,False,serie_b,2026-12-12
+5967206,847357.0,Mehdi Léris,6479.0,RegularPlay,RightFoot,AttemptSaved,0.08877085149288177,False,serie_b,2026-12-12
+5967206,953590.0,Simone Zanon,6479.0,RegularPlay,RightFoot,Miss,0.13143475353717804,False,serie_b,2026-12-12
+5967206,953590.0,Simone Zanon,6479.0,RegularPlay,RightFoot,AttemptSaved,0.04973965510725975,False,serie_b,2026-12-12
+5967206,953590.0,Simone Zanon,6479.0,FromCorner,LeftFoot,Miss,0.025909392163157463,False,serie_b,2026-12-12
+5967206,953590.0,Simone Zanon,6479.0,FromCorner,RightFoot,AttemptSaved,0.03423167020082474,False,serie_b,2026-12-12
+5967206,956291.0,Federico Gattoni,8522.0,SetPiece,Header,Miss,0.11216140538454056,False,serie_b,2026-12-12
+5967206,970922.0,Abdoul Guiébré,8522.0,RegularPlay,RightFoot,AttemptSaved,0.1995922178030014,False,serie_b,2026-12-12
+5967206,1201000.0,Tommaso Milanese,8522.0,RegularPlay,Header,Miss,0.12569555640220642,False,serie_b,2026-12-12
+5967206,1201000.0,Tommaso Milanese,8522.0,RegularPlay,RightFoot,AttemptSaved,0.1594569832086563,False,serie_b,2026-12-12
+5967206,1201000.0,Tommaso Milanese,8522.0,RegularPlay,RightFoot,AttemptSaved,0.13097849488258362,False,serie_b,2026-12-12
+5967206,1254184.0,Andrea Silipo,8522.0,RegularPlay,LeftFoot,AttemptSaved,0.017185010015964508,False,serie_b,2026-12-12
+5967206,1270264.0,Simone D'Uffizi,8522.0,RegularPlay,RightFoot,AttemptSaved,0.03576028347015381,False,serie_b,2026-12-12
+5967206,1289520.0,Gabriele Piccinini,6479.0,FastBreak,RightFoot,AttemptSaved,0.07750320434570312,False,serie_b,2026-12-12
+5967206,1289940.0,Giovanni Corradini,8522.0,SetPiece,LeftFoot,Miss,0.010797522030770779,False,serie_b,2026-12-12
+5967206,1305760.0,Andrea Oliveri,8522.0,RegularPlay,RightFoot,Miss,0.10776279121637344,False,serie_b,2026-12-12
+5967206,1387381.0,Omar Correia,6479.0,FromCorner,RightFoot,Miss,0.02751019597053528,False,serie_b,2026-12-12
+5967206,1387381.0,Omar Correia,6479.0,RegularPlay,RightFoot,AttemptSaved,0.03695341572165489,False,serie_b,2026-12-12
+5967206,1387381.0,Omar Correia,6479.0,FromCorner,RightFoot,AttemptSaved,0.0163392536342144,False,serie_b,2026-12-12
+5967206,1400859.0,İsak Vural,6479.0,IndividualPlay,RightFoot,Miss,0.017594100907444954,False,serie_b,2026-12-12
+5967206,1400859.0,İsak Vural,6479.0,FromCorner,Header,Miss,0.25224265456199646,False,serie_b,2026-12-12
+5967206,1434429.0,Emanuele Rao,6479.0,RegularPlay,RightFoot,AttemptSaved,0.026204615831375122,False,serie_b,2026-12-12
+5967206,1434429.0,Emanuele Rao,6479.0,RegularPlay,RightFoot,AttemptSaved,0.022700153291225433,False,serie_b,2026-12-12
+5967206,1434429.0,Emanuele Rao,6479.0,FastBreak,RightFoot,Miss,0.06333472579717636,False,serie_b,2026-12-12
+5967206,1483108.0,Giacomo De Pieri,8522.0,RegularPlay,LeftFoot,AttemptSaved,0.023068051785230637,False,serie_b,2026-12-12
+5967206,1666015.0,Andrea Primasso,6479.0,FromCorner,Header,Post,0.12630905210971832,False,serie_b,2026-12-12
+5967206,1666015.0,Andrea Primasso,6479.0,FromCorner,Header,Miss,0.17388105392456055,False,serie_b,2026-12-12
+5967206,1667686.0,Tommaso Marras,6479.0,FastBreak,LeftFoot,AttemptSaved,0.02387002483010292,False,serie_b,2026-12-12
+5967206,1667686.0,Tommaso Marras,6479.0,FastBreak,LeftFoot,AttemptSaved,0.4895669221878052,False,serie_b,2026-12-12
+5967206,1667686.0,Tommaso Marras,6479.0,RegularPlay,Header,Miss,0.2401190847158432,False,serie_b,2026-12-12
+5967200,822236.0,Dennis Tørset Johnsen,8540.0,RegularPlay,RightFoot,Goal,0.07090994715690613,False,serie_b,2026-12-12
+5967200,267374.0,Hernani,8540.0,RegularPlay,RightFoot,AttemptSaved,0.0292445570230484,False,serie_b,2026-12-12
+5967200,290604.0,Joel Pohjanpalo,8540.0,FromCorner,RightFoot,Post,0.047446880489587784,False,serie_b,2026-12-12
+5967200,290604.0,Joel Pohjanpalo,8540.0,FromCorner,Header,Miss,0.01126470323652029,False,serie_b,2026-12-12
+5967200,290604.0,Joel Pohjanpalo,8540.0,RegularPlay,RightFoot,AttemptSaved,0.20380085706710815,False,serie_b,2026-12-12
+5967200,290604.0,Joel Pohjanpalo,8540.0,RegularPlay,RightFoot,AttemptSaved,0.06589328497648239,False,serie_b,2026-12-12
+5967200,290604.0,Joel Pohjanpalo,8540.0,FastBreak,RightFoot,AttemptSaved,0.3109242916107178,False,serie_b,2026-12-12
+5967200,480014.0,Pietro Ceccaroni,8540.0,FromCorner,Header,AttemptSaved,0.15367496013641357,False,serie_b,2026-12-12
+5967200,571306.0,Antonio Palumbo,8540.0,RegularPlay,RightFoot,Miss,0.07918965071439743,False,serie_b,2026-12-12
+5967200,693160.0,Tommaso Augello,8540.0,FromCorner,LeftFoot,AttemptSaved,0.043820835649967194,False,serie_b,2026-12-12
+5967200,822236.0,Dennis Tørset Johnsen,8540.0,RegularPlay,RightFoot,AttemptSaved,0.04990370199084282,False,serie_b,2026-12-12
+5967200,822236.0,Dennis Tørset Johnsen,8540.0,RegularPlay,RightFoot,AttemptSaved,0.2868468165397644,False,serie_b,2026-12-12
+5967200,822236.0,Dennis Tørset Johnsen,8540.0,RegularPlay,RightFoot,Miss,0.042249903082847595,False,serie_b,2026-12-12
+5967200,887689.0,Claudio Gomes,8540.0,RegularPlay,RightFoot,AttemptSaved,0.2590015232563019,False,serie_b,2026-12-12
+5967200,940440.0,Filippo Ranocchia,8540.0,RegularPlay,RightFoot,AttemptSaved,0.01800769567489624,False,serie_b,2026-12-12
+5967200,940440.0,Filippo Ranocchia,8540.0,RegularPlay,RightFoot,Miss,0.04390633851289749,False,serie_b,2026-12-12
+5967200,1245669.0,Patryk Peda,8540.0,FromCorner,Header,Miss,0.05426203832030296,False,serie_b,2026-12-12
+5967200,1245669.0,Patryk Peda,8540.0,RegularPlay,RightFoot,AttemptSaved,0.03428802639245987,False,serie_b,2026-12-12
+5967200,1280137.0,Cristian Shpendi,584022.0,RegularPlay,RightFoot,Miss,0.0731692835688591,False,serie_b,2026-12-12
+5967200,1280137.0,Cristian Shpendi,584022.0,FastBreak,RightFoot,AttemptSaved,0.05016574263572693,False,serie_b,2026-12-12
+5967200,1280137.0,Cristian Shpendi,584022.0,RegularPlay,LeftFoot,AttemptSaved,0.14209844172000885,False,serie_b,2026-12-12
+5967200,1280142.0,Matteo Francesconi,584022.0,RegularPlay,RightFoot,Miss,0.012744858860969543,False,serie_b,2026-12-12
+5967200,1343910.0,Mihajlo Ilić,584022.0,FromCorner,Header,Miss,0.10406693816184998,False,serie_b,2026-12-12
+5967200,1396405.0,Luca D'Andrea,584022.0,RegularPlay,LeftFoot,AttemptSaved,0.021322285756468773,False,serie_b,2026-12-12
+5967200,1396405.0,Luca D'Andrea,584022.0,FastBreak,LeftFoot,AttemptSaved,0.05284152925014496,False,serie_b,2026-12-12
+5967200,1396405.0,Luca D'Andrea,584022.0,FastBreak,LeftFoot,Miss,0.13791777193546295,False,serie_b,2026-12-12
+5967200,1484827.0,Riccardo Pagano,584022.0,RegularPlay,RightFoot,AttemptSaved,0.031307484954595566,False,serie_b,2026-12-12
+5967200,1484827.0,Riccardo Pagano,584022.0,RegularPlay,RightFoot,AttemptSaved,0.03284109756350517,False,serie_b,2026-12-12
+5967200,1484827.0,Riccardo Pagano,584022.0,ThrowInSetPiece,LeftFoot,AttemptSaved,0.03648653253912926,False,serie_b,2026-12-12
+5967200,1553106.0,Antonio Fiori,584022.0,SetPiece,RightFoot,Miss,0.006371261086314917,False,serie_b,2026-12-12
+5967200,1639457.0,Maat Caprini,584022.0,RegularPlay,RightFoot,Miss,0.049537550657987595,False,serie_b,2026-12-12
+5967200,1642587.0,Alessandro Debenedetti,584022.0,RegularPlay,LeftFoot,AttemptSaved,0.46244511008262634,False,serie_b,2026-12-12
+5967200,1676530.0,Marco Dalla Vecchia,584022.0,RegularPlay,RightFoot,AttemptSaved,0.05164824426174164,False,serie_b,2026-12-12
+5967200,1801121.0,Jacopo Gelli,584022.0,FromCorner,Header,Miss,0.08422976732254028,False,serie_b,2026-12-12
+1000024316,844954.0,Luca Ravanelli,9882.0,FromCorner,Header,Goal,0.9738901853561401,False,serie_b,2026-12-12
+1000024316,650613.0,Oliver Abildgaard,9882.0,RegularPlay,Header,Goal,0.5674479603767395,False,serie_b,2026-12-12
+1000024316,1526283.0,Tommaso Corazza,9877.0,RegularPlay,RightFoot,Goal,0.606022298336029,False,serie_b,2026-12-12
+1000024316,650613.0,Oliver Abildgaard,9882.0,RegularPlay,LeftFoot,Miss,0.05197523161768913,False,serie_b,2026-12-12
+1000024316,650613.0,Oliver Abildgaard,9882.0,RegularPlay,Header,Miss,0.024271637201309204,False,serie_b,2026-12-12
+1000024316,650613.0,Oliver Abildgaard,9882.0,RegularPlay,LeftFoot,AttemptSaved,0.17971721291542053,False,serie_b,2026-12-12
+1000024316,650613.0,Oliver Abildgaard,9882.0,RegularPlay,LeftFoot,AttemptSaved,0.10818573832511902,False,serie_b,2026-12-12
+1000024316,650613.0,Oliver Abildgaard,9882.0,RegularPlay,Header,Miss,0.061316560953855515,False,serie_b,2026-12-12
+1000024316,650613.0,Oliver Abildgaard,9882.0,RegularPlay,LeftFoot,AttemptSaved,0.02670011855661869,False,serie_b,2026-12-12
+1000024316,650613.0,Oliver Abildgaard,9882.0,RegularPlay,Header,AttemptSaved,0.049190703779459,False,serie_b,2026-12-12
+1000024316,465404.0,Gennaro Tutino,9882.0,RegularPlay,RightFoot,AttemptSaved,0.06422120332717896,False,serie_b,2026-12-12
+1000024316,465404.0,Gennaro Tutino,9882.0,FreeKick,RightFoot,Post,0.15004107356071472,False,serie_b,2026-12-12
+1000024316,465404.0,Gennaro Tutino,9882.0,RegularPlay,RightFoot,AttemptSaved,0.18897654116153717,False,serie_b,2026-12-12
+1000024316,465404.0,Gennaro Tutino,9882.0,RegularPlay,RightFoot,AttemptSaved,0.08354460448026657,False,serie_b,2026-12-12
+1000024316,686102.0,Yann Karamoh,9882.0,RegularPlay,RightFoot,AttemptSaved,0.10390353947877884,False,serie_b,2026-12-12
+1000024316,686102.0,Yann Karamoh,9882.0,RegularPlay,RightFoot,AttemptSaved,0.054606638848781586,False,serie_b,2026-12-12
+1000024316,789064.0,Giuseppe Cuomo,9877.0,RegularPlay,LeftFoot,Miss,0.039776332676410675,False,serie_b,2026-12-12
+1000024316,1256178.0,Bjorn Meijer,9882.0,RegularPlay,RightFoot,Miss,0.13020901381969452,False,serie_b,2026-12-12
+1000024316,1310433.0,Silvio Merkaj,9877.0,RegularPlay,RightFoot,Miss,0.018297061324119568,False,serie_b,2026-12-12
+1000024316,1526283.0,Tommaso Corazza,9877.0,RegularPlay,RightFoot,AttemptSaved,0.017162226140499115,False,serie_b,2026-12-12
+1000024316,1526283.0,Tommaso Corazza,9877.0,FromCorner,RightFoot,Miss,0.020609430968761444,False,serie_b,2026-12-12
+1000024316,2173276.0,Lorenzo Mezzotero,9882.0,RegularPlay,LeftFoot,Miss,0.736515998840332,False,serie_b,2026-12-12
+5967201,543306.0,Federico Bonazzoli,7801.0,RegularPlay,LeftFoot,Goal,0.2697125971317291,False,serie_b,2026-12-13
+5967201,543306.0,Federico Bonazzoli,7801.0,Penalty,LeftFoot,Goal,0.7884,False,serie_b,2026-12-13
+5967201,1189424.0,Fabio Abiuso,6488.0,Penalty,RightFoot,Goal,0.7884,False,serie_b,2026-12-13
+5967201,1596404.0,Gabriele Parlanti,6488.0,RegularPlay,Header,Goal,0.04825664311647415,False,serie_b,2026-12-13
+5967201,543306.0,Federico Bonazzoli,7801.0,RegularPlay,LeftFoot,Miss,0.0293227881193161,False,serie_b,2026-12-13
+5967201,543306.0,Federico Bonazzoli,7801.0,RegularPlay,LeftFoot,Miss,0.029875239357352257,False,serie_b,2026-12-13
+5967201,466113.0,Jari Vandeputte,7801.0,RegularPlay,RightFoot,Miss,0.04199425131082535,False,serie_b,2026-12-13
+5967201,612526.0,Simone Pontisso,7801.0,RegularPlay,RightFoot,Miss,0.13684675097465515,False,serie_b,2026-12-13
+5967201,799230.0,Federico Baschirotto,7801.0,FromCorner,RightFoot,Miss,0.051609210669994354,False,serie_b,2026-12-13
+5967201,1073496.0,Matthias Braunöder,6488.0,FreeKick,RightFoot,Miss,0.033932123333215714,False,serie_b,2026-12-13
+5967201,1073496.0,Matthias Braunöder,6488.0,RegularPlay,LeftFoot,Miss,0.07868114113807678,False,serie_b,2026-12-13
+5967201,1189424.0,Fabio Abiuso,6488.0,ThrowInSetPiece,RightFoot,Miss,0.06849437206983566,False,serie_b,2026-12-13
+5967201,1189424.0,Fabio Abiuso,6488.0,RegularPlay,RightFoot,AttemptSaved,0.1106562614440918,False,serie_b,2026-12-13
+5967201,1189424.0,Fabio Abiuso,6488.0,RegularPlay,Header,Miss,0.04039781913161278,False,serie_b,2026-12-13
+5967201,1189424.0,Fabio Abiuso,6488.0,FastBreak,RightFoot,Miss,0.027449360117316246,False,serie_b,2026-12-13
+5967201,1280158.0,Tommaso Berti,7801.0,RegularPlay,RightFoot,AttemptSaved,0.14465966820716858,False,serie_b,2026-12-13
+5967201,1427017.0,Jonas Rouhi,6488.0,RegularPlay,Header,AttemptSaved,0.19222110509872437,False,serie_b,2026-12-13
+5967201,1469656.0,Luka Topalović,6488.0,RegularPlay,Header,AttemptSaved,0.03778871148824692,False,serie_b,2026-12-13
+5967201,1469656.0,Luka Topalović,6488.0,RegularPlay,RightFoot,AttemptSaved,0.024511825293302536,False,serie_b,2026-12-13
+5967201,1469656.0,Luka Topalović,6488.0,RegularPlay,RightFoot,AttemptSaved,0.07190575450658798,False,serie_b,2026-12-13
+5967201,1469656.0,Luka Topalović,6488.0,RegularPlay,Header,Miss,0.021630816161632538,False,serie_b,2026-12-13
+5967201,1596404.0,Gabriele Parlanti,6488.0,ThrowInSetPiece,LeftFoot,Miss,0.053846996277570724,False,serie_b,2026-12-13
+5967201,1690267.0,Tommaso Rubino,6488.0,RegularPlay,RightFoot,Miss,0.12912532687187195,False,serie_b,2026-12-13
+5967201,1783599.0,Giacomo Marconi,6488.0,RegularPlay,Header,Miss,0.02820780873298645,False,serie_b,2026-12-13
+5967201,1841063.0,Adrian Lickūnas,7801.0,RegularPlay,RightFoot,AttemptSaved,0.09979628771543503,False,serie_b,2026-12-13
+5967208,1412943.0,Lorenzo Anghelè,189475.0,RegularPlay,LeftFoot,Goal,0.21800601482391357,False,serie_b,2026-12-13
+5967208,667790.0,Suat Serdar,9876.0,RegularPlay,RightFoot,AttemptSaved,0.029217779636383057,False,serie_b,2026-12-13
+5967208,846006.0,Andrias Edmundsson,9876.0,FromCorner,Header,Miss,0.0572267547249794,False,serie_b,2026-12-13
+5967208,846647.0,Nunzio Lella,9876.0,FromCorner,RightFoot,AttemptSaved,0.18217094242572784,False,serie_b,2026-12-13
+5967208,909030.0,Abdou Harroui,9876.0,RegularPlay,RightFoot,Miss,0.046825118362903595,False,serie_b,2026-12-13
+5967208,909030.0,Abdou Harroui,9876.0,RegularPlay,RightFoot,AttemptSaved,0.019521091133356094,False,serie_b,2026-12-13
+5967208,923222.0,Samuele Mulattieri,9876.0,RegularPlay,RightFoot,Miss,0.019214285537600517,False,serie_b,2026-12-13
+5967208,923222.0,Samuele Mulattieri,9876.0,RegularPlay,RightFoot,Miss,0.03744903951883316,False,serie_b,2026-12-13
+5967208,923222.0,Samuele Mulattieri,9876.0,RegularPlay,RightFoot,Miss,0.07306621968746185,False,serie_b,2026-12-13
+5967208,949731.0,Gabriele Zappa,9876.0,FromCorner,RightFoot,AttemptSaved,0.013468915596604347,False,serie_b,2026-12-13
+5967208,1083430.0,Simone Davì,189475.0,RegularPlay,RightFoot,AttemptSaved,0.07386121898889542,False,serie_b,2026-12-13
+5967208,1083430.0,Simone Davì,189475.0,RegularPlay,LeftFoot,AttemptSaved,0.10782817006111145,False,serie_b,2026-12-13
+5967208,1083430.0,Simone Davì,189475.0,RegularPlay,LeftFoot,Post,0.2664523720741272,False,serie_b,2026-12-13
+5967208,1083430.0,Simone Davì,189475.0,RegularPlay,LeftFoot,AttemptSaved,0.09118081629276276,False,serie_b,2026-12-13
+5967208,1130732.0,Daniel Mosquera,9876.0,FromCorner,Header,AttemptSaved,0.05813528969883919,False,serie_b,2026-12-13
+5967208,1130732.0,Daniel Mosquera,9876.0,RegularPlay,RightFoot,AttemptSaved,0.08432463556528091,False,serie_b,2026-12-13
+5967208,1130732.0,Daniel Mosquera,9876.0,FromCorner,RightFoot,AttemptSaved,0.36924341320991516,False,serie_b,2026-12-13
+5967208,1130732.0,Daniel Mosquera,9876.0,FromCorner,Header,AttemptSaved,0.1968049705028534,False,serie_b,2026-12-13
+5967208,1183741.0,Simone Tronchin,189475.0,FastBreak,RightFoot,Miss,0.2602470815181732,False,serie_b,2026-12-13
+5967208,1189492.0,Aljoša Vasić,189475.0,RegularPlay,RightFoot,Miss,0.2810383439064026,False,serie_b,2026-12-13
+5967208,1189492.0,Aljoša Vasić,189475.0,RegularPlay,RightFoot,Miss,0.15187175571918488,False,serie_b,2026-12-13
+5967208,1189692.0,Edoardo Iannoni,9876.0,FromCorner,LeftFoot,AttemptSaved,0.17968270182609558,False,serie_b,2026-12-13
+5967208,1189692.0,Edoardo Iannoni,9876.0,FromCorner,RightFoot,Miss,0.03833924978971481,False,serie_b,2026-12-13
+5967208,1241308.0,Vasco Lopes,189475.0,RegularPlay,LeftFoot,AttemptSaved,0.039137646555900574,False,serie_b,2026-12-13
+5967208,1309634.0,Dailon Livramento,9876.0,RegularPlay,LeftFoot,AttemptSaved,0.040300045162439346,False,serie_b,2026-12-13
+5967208,1309634.0,Dailon Livramento,9876.0,RegularPlay,RightFoot,Miss,0.029708493500947952,False,serie_b,2026-12-13
+5967208,1401612.0,Davide Veroli,189475.0,FromCorner,LeftFoot,Miss,0.04978286474943161,False,serie_b,2026-12-13
+5967208,1507646.0,Kenny Mixtur,189475.0,RegularPlay,RightFoot,AttemptSaved,0.07371339201927185,False,serie_b,2026-12-13
+5967208,1518564.0,Giacomo Stabile,189475.0,RegularPlay,LeftFoot,AttemptSaved,0.03086300753057003,False,serie_b,2026-12-13
+5967208,1586275.0,Fabio Rispoli,189475.0,FastBreak,LeftFoot,AttemptSaved,0.18831564486026764,False,serie_b,2026-12-13
+5967208,1586275.0,Fabio Rispoli,189475.0,RegularPlay,RightFoot,Post,0.18510904908180237,False,serie_b,2026-12-13
+5967208,1675658.0,Dhirar Brik,189475.0,RegularPlay,RightFoot,AttemptSaved,0.020519064739346504,False,serie_b,2026-12-13
+5967208,1675658.0,Dhirar Brik,189475.0,RegularPlay,Header,Miss,0.07762030512094498,False,serie_b,2026-12-13
+5967202,1616142.0,Mattia Sala,9849.0,RegularPlay,RightFoot,Goal,0.03533833846449852,False,serie_b,2026-12-13
+5967202,1616142.0,Mattia Sala,9849.0,RegularPlay,RightFoot,Miss,0.026765283197164536,False,serie_b,2026-12-13
+5967202,1616142.0,Mattia Sala,9849.0,RegularPlay,RightFoot,AttemptSaved,0.02164057269692421,False,serie_b,2026-12-13
+5967202,415404.0,Leonardo Mancuso,9849.0,RegularPlay,RightFoot,AttemptSaved,0.041448015719652176,False,serie_b,2026-12-13
+5967202,415404.0,Leonardo Mancuso,9849.0,RegularPlay,RightFoot,AttemptSaved,0.1070568785071373,False,serie_b,2026-12-13
+5967202,415404.0,Leonardo Mancuso,9849.0,FastBreak,RightFoot,AttemptSaved,0.017725860700011253,False,serie_b,2026-12-13
+5967202,435983.0,Alberto Cerri,9849.0,FromCorner,Header,Miss,0.030656857416033745,False,serie_b,2026-12-13
+5967202,435983.0,Alberto Cerri,9849.0,FromCorner,Header,AttemptSaved,0.030485957860946655,False,serie_b,2026-12-13
+5967202,518522.0,Andrea Tiritiello,208932.0,SetPiece,Header,Miss,0.19648727774620056,False,serie_b,2026-12-13
+5967202,518522.0,Andrea Tiritiello,208932.0,FromCorner,Header,AttemptSaved,0.009293780662119389,False,serie_b,2026-12-13
+5967202,526237.0,Mauro Coppolaro,9849.0,FromCorner,RightFoot,Miss,0.032123301178216934,False,serie_b,2026-12-13
+5967202,571454.0,Julián Illanes,9849.0,SetPiece,Header,Post,0.04211581125855446,False,serie_b,2026-12-13
+5967202,571454.0,Julián Illanes,9849.0,FromCorner,Header,Miss,0.048480913043022156,False,serie_b,2026-12-13
+5967202,706967.0,Pietro Cianci,9849.0,RegularPlay,LeftFoot,AttemptSaved,0.07497229427099228,False,serie_b,2026-12-13
+5967202,815733.0,Francesco Mezzoni,208932.0,FromCorner,RightFoot,AttemptSaved,0.024119483307003975,False,serie_b,2026-12-13
+5967202,825823.0,Luigi Cuppone,208932.0,RegularPlay,RightFoot,Miss,0.10207848250865936,False,serie_b,2026-12-13
+5967202,931689.0,Mattia Viviani,9849.0,SetPiece,RightFoot,AttemptSaved,0.03348314389586449,False,serie_b,2026-12-13
+5967202,1059658.0,Bernat Guiu,208932.0,FreeKick,RightFoot,Miss,0.03424404188990593,False,serie_b,2026-12-13
+5967202,1059658.0,Bernat Guiu,208932.0,RegularPlay,Header,Miss,0.24370141327381134,False,serie_b,2026-12-13
+5967202,1190053.0,Camillo Tavernelli,9849.0,FreeKick,RightFoot,AttemptSaved,0.09497642517089844,False,serie_b,2026-12-13
+5967202,1190053.0,Camillo Tavernelli,9849.0,FreeKick,RightFoot,AttemptSaved,0.027546226978302002,False,serie_b,2026-12-13
+5967202,1197040.0,Niccolò Squizzato,208932.0,SetPiece,RightFoot,AttemptSaved,0.04815748706459999,False,serie_b,2026-12-13
+5967202,1410621.0,Matteo Gilli,9849.0,SetPiece,Header,Miss,0.027042528614401817,False,serie_b,2026-12-13
+5967202,1410621.0,Matteo Gilli,9849.0,SetPiece,Header,AttemptSaved,0.27060970664024353,False,serie_b,2026-12-13
+5967202,1603723.0,Giacomo Corona,208932.0,RegularPlay,Header,AttemptSaved,0.04215748980641365,False,serie_b,2026-12-13
+5967202,1603723.0,Giacomo Corona,208932.0,RegularPlay,RightFoot,AttemptSaved,0.06605157256126404,False,serie_b,2026-12-13
+5967202,1685569.0,Stefano Di Mario,208932.0,RegularPlay,LeftFoot,Miss,0.027656666934490204,False,serie_b,2026-12-13
+5967202,1685569.0,Stefano Di Mario,208932.0,FromCorner,LeftFoot,AttemptSaved,0.013362552039325237,False,serie_b,2026-12-13
+5967202,2139262.0,Tommaso Annoni,208932.0,FastBreak,RightFoot,AttemptSaved,0.09043910354375839,False,serie_b,2026-12-13
+5967199,1078113.0,Walid Cheddira,6722.0,Penalty,RightFoot,Goal,0.7884,False,serie_b,2026-12-13
+5967199,1078113.0,Walid Cheddira,6722.0,Penalty,RightFoot,Goal,0.7884,False,serie_b,2026-12-13
+5967199,1034330.0,Raffaele Russo,6722.0,RegularPlay,LeftFoot,Goal,0.10368944704532623,False,serie_b,2026-12-13
+5967199,1368381.0,Luca Di Maggio,6722.0,RegularPlay,LeftFoot,Goal,0.10416977852582932,False,serie_b,2026-12-13
+5967199,1015263.0,Luca Belardinelli,8534.0,FromCorner,Header,Goal,0.01113588735461235,False,serie_b,2026-12-13
+5967199,1315426.0,Filippo Distefano,8534.0,SetPiece,RightFoot,Goal,0.04419603943824768,False,serie_b,2026-12-13
+5967199,1837406.0,Lapo Deli,8534.0,RegularPlay,LeftFoot,Goal,0.11016927659511566,False,serie_b,2026-12-13
+5967199,1078113.0,Walid Cheddira,6722.0,RegularPlay,Header,Miss,0.06989853829145432,False,serie_b,2026-12-13
+5967199,1078113.0,Walid Cheddira,6722.0,RegularPlay,Header,AttemptSaved,0.02958790957927704,False,serie_b,2026-12-13
+5967199,1078113.0,Walid Cheddira,6722.0,RegularPlay,Header,Miss,0.03911122307181358,False,serie_b,2026-12-13
+5967199,1078113.0,Walid Cheddira,6722.0,RegularPlay,RightFoot,Miss,0.08327393978834152,False,serie_b,2026-12-13
+5967199,1078113.0,Walid Cheddira,6722.0,FastBreak,RightFoot,AttemptSaved,0.19959546625614166,False,serie_b,2026-12-13
+5967199,301023.0,Armando Izzo,6722.0,FromCorner,Header,AttemptSaved,0.16675390303134918,False,serie_b,2026-12-13
+5967199,954422.0,Michael Venturi,6722.0,FromCorner,LeftFoot,Miss,0.27003213763237,False,serie_b,2026-12-13
+5967199,1015263.0,Luca Belardinelli,8534.0,RegularPlay,RightFoot,AttemptSaved,0.018988795578479767,False,serie_b,2026-12-13
+5967199,1031128.0,Karim Zedadka,8534.0,RegularPlay,LeftFoot,AttemptSaved,0.4928431212902069,False,serie_b,2026-12-13
+5967199,1031128.0,Karim Zedadka,8534.0,RegularPlay,LeftFoot,AttemptSaved,0.4163065254688263,False,serie_b,2026-12-13
+5967199,1031128.0,Karim Zedadka,8534.0,RegularPlay,Header,AttemptSaved,0.0270366333425045,False,serie_b,2026-12-13
+5967199,1034330.0,Raffaele Russo,6722.0,RegularPlay,RightFoot,Miss,0.019141200929880142,False,serie_b,2026-12-13
+5967199,1034330.0,Raffaele Russo,6722.0,RegularPlay,RightFoot,AttemptSaved,0.05552837625145912,False,serie_b,2026-12-13
+5967199,1078707.0,Emanuele Adamo,6722.0,RegularPlay,LeftFoot,AttemptSaved,0.055412232875823975,False,serie_b,2026-12-13
+5967199,1146635.0,Martin Palumbo,6722.0,RegularPlay,Header,AttemptSaved,0.09363791346549988,False,serie_b,2026-12-13
+5967199,1146635.0,Martin Palumbo,6722.0,IndividualPlay,LeftFoot,AttemptSaved,0.07633940130472183,False,serie_b,2026-12-13
+5967199,1146635.0,Martin Palumbo,6722.0,RegularPlay,LeftFoot,Miss,0.08651189506053925,False,serie_b,2026-12-13
+5967199,1172045.0,Patrick Enrici,6722.0,RegularPlay,LeftFoot,Miss,0.022236963734030724,False,serie_b,2026-12-13
+5967199,1289054.0,Gerard Yepes,8534.0,ThrowInSetPiece,RightFoot,AttemptSaved,0.024013612419366837,False,serie_b,2026-12-13
+5967199,1307979.0,Filippo Missori,6722.0,RegularPlay,RightFoot,Miss,0.1126701608300209,False,serie_b,2026-12-13
+5967199,1307979.0,Filippo Missori,6722.0,RegularPlay,RightFoot,AttemptSaved,0.05272987112402916,False,serie_b,2026-12-13
+5967199,1307979.0,Filippo Missori,6722.0,RegularPlay,RightFoot,Miss,0.26488596200942993,False,serie_b,2026-12-13
+5967199,1315426.0,Filippo Distefano,8534.0,FromCorner,RightFoot,AttemptSaved,0.018702352419495583,False,serie_b,2026-12-13
+5967199,1315426.0,Filippo Distefano,8534.0,RegularPlay,RightFoot,Miss,0.022263754159212112,False,serie_b,2026-12-13
+5967199,1368060.0,Duccio Degli Innocenti,8534.0,RegularPlay,RightFoot,Miss,0.018266240134835243,False,serie_b,2026-12-13
+5967199,1391528.0,Michele Besaggio,6722.0,RegularPlay,RightFoot,AttemptSaved,0.035795003175735474,False,serie_b,2026-12-13
+5967199,1391528.0,Michele Besaggio,6722.0,ThrowInSetPiece,RightFoot,Miss,0.32844775915145874,False,serie_b,2026-12-13
+5967199,1391528.0,Michele Besaggio,6722.0,FromCorner,RightFoot,Miss,0.024639122188091278,False,serie_b,2026-12-13
+5967199,1391528.0,Michele Besaggio,6722.0,RegularPlay,RightFoot,AttemptSaved,0.1972113847732544,False,serie_b,2026-12-13
+5967199,1391528.0,Michele Besaggio,6722.0,RegularPlay,Header,Miss,0.025743070989847183,False,serie_b,2026-12-13
+5967199,1391528.0,Michele Besaggio,6722.0,RegularPlay,RightFoot,Miss,0.23534798622131348,False,serie_b,2026-12-13
+5967199,1402629.0,Stiven Shpendi,8534.0,RegularPlay,Header,Post,0.11582067608833313,False,serie_b,2026-12-13
+5967199,1440966.0,Edoardo Saporiti,8534.0,FreeKick,RightFoot,Miss,0.03672235831618309,False,serie_b,2026-12-13
+5967199,1440966.0,Edoardo Saporiti,8534.0,RegularPlay,RightFoot,AttemptSaved,0.02160649187862873,False,serie_b,2026-12-13
+5967199,1560409.0,Brando Moruzzi,6722.0,RegularPlay,LeftFoot,Miss,0.03479979187250137,False,serie_b,2026-12-13
+5967199,1669645.0,Bogdan Popov,8534.0,RegularPlay,Header,Miss,0.028680486604571342,False,serie_b,2026-12-13
+5967205,1316205.0,Giuseppe Ambrosino,9887.0,RegularPlay,RightFoot,Goal,0.4593546688556671,False,serie_b,2026-12-13
+5967205,299949.0,Pietro Iemmello,10168.0,RegularPlay,LeftFoot,Miss,0.21843740344047546,False,serie_b,2026-12-13
+5967205,299949.0,Pietro Iemmello,10168.0,FromCorner,RightFoot,AttemptSaved,0.10210462659597397,False,serie_b,2026-12-13
+5967205,438507.0,Federico Di Francesco,10168.0,RegularPlay,RightFoot,Miss,0.04490025341510773,False,serie_b,2026-12-13
+5967205,746831.0,Nicola Mosti,10168.0,RegularPlay,RightFoot,AttemptSaved,0.10465829819440842,False,serie_b,2026-12-13
+5967205,746831.0,Nicola Mosti,10168.0,RegularPlay,LeftFoot,AttemptSaved,0.026106595993041992,False,serie_b,2026-12-13
+5967205,813711.0,Matias Antonini,10168.0,SetPiece,Header,Miss,0.031037820503115654,False,serie_b,2026-12-13
+5967205,918067.0,Marco Imperiale,10168.0,FromCorner,RightFoot,AttemptSaved,0.045747965574264526,False,serie_b,2026-12-13
+5967205,960601.0,Nicolò Buso,10168.0,RegularPlay,RightFoot,AttemptSaved,0.031711459159851074,False,serie_b,2026-12-13
+5967205,1158934.0,Giacomo Olzer,9887.0,RegularPlay,LeftFoot,AttemptSaved,0.0762711614370346,False,serie_b,2026-12-13
+5967205,1158934.0,Giacomo Olzer,9887.0,RegularPlay,LeftFoot,Miss,0.31106066703796387,False,serie_b,2026-12-13
+5967205,1158934.0,Giacomo Olzer,9887.0,FreeKick,LeftFoot,Miss,0.055533528327941895,False,serie_b,2026-12-13
+5967205,1316205.0,Giuseppe Ambrosino,9887.0,RegularPlay,RightFoot,Miss,0.0751214399933815,False,serie_b,2026-12-13
+5967205,1316205.0,Giuseppe Ambrosino,9887.0,SetPiece,RightFoot,AttemptSaved,0.046069640666246414,False,serie_b,2026-12-13
+5967205,1316205.0,Giuseppe Ambrosino,9887.0,FreeKick,RightFoot,AttemptSaved,0.03511137515306473,False,serie_b,2026-12-13
+5967205,1316205.0,Giuseppe Ambrosino,9887.0,FreeKick,RightFoot,Miss,0.17699426412582397,False,serie_b,2026-12-13
+5967205,1316205.0,Giuseppe Ambrosino,9887.0,FastBreak,RightFoot,Miss,0.18837054073810577,False,serie_b,2026-12-13
+5967205,1320317.0,Kleis Bozhanaj,9887.0,RegularPlay,Header,Post,0.43972280621528625,False,serie_b,2026-12-13
+5967205,1338946.0,Daniele Montevago,9887.0,FastBreak,RightFoot,Miss,0.008654514327645302,False,serie_b,2026-12-13
+5967205,1338946.0,Daniele Montevago,9887.0,FastBreak,RightFoot,Miss,0.07426498085260391,False,serie_b,2026-12-13
+5967205,1366034.0,Simone Pafundi,10168.0,RegularPlay,LeftFoot,Miss,0.018779315054416656,False,serie_b,2026-12-13
+5967205,1366034.0,Simone Pafundi,10168.0,RegularPlay,RightFoot,AttemptSaved,0.0401308573782444,False,serie_b,2026-12-13
+5967205,1366034.0,Simone Pafundi,10168.0,FastBreak,LeftFoot,AttemptSaved,0.08444478362798691,False,serie_b,2026-12-13
+5967205,1432542.0,Antonio Imputato,9887.0,RegularPlay,LeftFoot,Miss,0.029188107699155807,False,serie_b,2026-12-13
+5967205,1451177.0,Daniel Tonoli,9887.0,RegularPlay,LeftFoot,AttemptSaved,0.10659998655319214,False,serie_b,2026-12-13
+5967205,1451177.0,Daniel Tonoli,9887.0,FromCorner,Header,AttemptSaved,0.04699168726801872,False,serie_b,2026-12-13
+5967205,1807590.0,Franky Tchaouna,10168.0,RegularPlay,RightFoot,AttemptSaved,0.05428333207964897,False,serie_b,2026-12-13
+5967205,1807590.0,Franky Tchaouna,10168.0,RegularPlay,RightFoot,Miss,0.06695329397916794,False,serie_b,2026-12-13
+5967205,1810277.0,Franck Tchaouna,10168.0,RegularPlay,RightFoot,AttemptSaved,0.1807052046060562,False,serie_b,2026-12-13
+5967205,1810277.0,Franck Tchaouna,10168.0,RegularPlay,RightFoot,AttemptSaved,0.058037664741277695,False,serie_b,2026-12-13
+5967205,1810277.0,Franck Tchaouna,10168.0,RegularPlay,LeftFoot,Miss,0.0924353376030922,False,serie_b,2026-12-13
+5967205,1897331.0,Francesco Reita,10168.0,IndividualPlay,LeftFoot,AttemptSaved,0.029602358117699623,False,serie_b,2026-12-13
+5868580,1282447.0,Gui Guedes,9865.0,RegularPlay,RightFoot,Goal,0.021049095317721367,False,laliga2,2026-12-11
+5868580,1217550.0,Daijiro Chirino,9865.0,RegularPlay,RightFoot,Goal,0.5016612410545349,False,laliga2,2026-12-11
+5868580,1003288.0,Jon Morcillo,9865.0,RegularPlay,LeftFoot,Goal,0.43747493624687195,False,laliga2,2026-12-11
+5868580,1322880.0,Sergio Ortuño,8393.0,FromCorner,RightFoot,Goal,0.020050613209605217,False,laliga2,2026-12-11
+5868580,574186.0,Agus Medina,8393.0,Penalty,RightFoot,Goal,0.7884,False,laliga2,2026-12-11
+5868580,1121204.0,Pepe Sánchez,8393.0,FromCorner,RightFoot,Goal,0.28811198472976685,False,laliga2,2026-12-11
+5868580,391165.0,Higinio Marín,8393.0,FastBreak,RightFoot,AttemptSaved,0.02023986726999283,False,laliga2,2026-12-11
+5868580,574631.0,Jesús Vallejo,8393.0,FromCorner,RightFoot,AttemptSaved,0.4487062990665436,False,laliga2,2026-12-11
+5868580,676517.0,José Corpas,8393.0,FastBreak,RightFoot,AttemptSaved,0.043725479394197464,False,laliga2,2026-12-11
+5868580,874482.0,Roberto González,8393.0,RegularPlay,LeftFoot,Miss,0.03943740949034691,False,laliga2,2026-12-11
+5868580,874482.0,Roberto González,8393.0,SetPiece,LeftFoot,AttemptSaved,0.007390526123344898,False,laliga2,2026-12-11
+5868580,889544.0,Carlos Neva,8393.0,IndividualPlay,LeftFoot,AttemptSaved,0.021460801362991333,False,laliga2,2026-12-11
+5868580,902901.0,Miguel de la Fuente,9865.0,RegularPlay,LeftFoot,AttemptSaved,0.4850532114505768,False,laliga2,2026-12-11
+5868580,1003288.0,Jon Morcillo,9865.0,RegularPlay,RightFoot,AttemptSaved,0.016694430261850357,False,laliga2,2026-12-11
+5868580,1003288.0,Jon Morcillo,9865.0,RegularPlay,LeftFoot,Miss,0.01000265683978796,False,laliga2,2026-12-11
+5868580,1121204.0,Pepe Sánchez,8393.0,FromCorner,Header,AttemptSaved,0.26841795444488525,False,laliga2,2026-12-11
+5868580,1187766.0,Sergio Arribas,9865.0,RegularPlay,LeftFoot,AttemptSaved,0.07443688064813614,False,laliga2,2026-12-11
+5868580,1187766.0,Sergio Arribas,9865.0,RegularPlay,LeftFoot,AttemptSaved,0.01869085244834423,False,laliga2,2026-12-11
+5868580,1187766.0,Sergio Arribas,9865.0,RegularPlay,LeftFoot,Miss,0.0404600128531456,False,laliga2,2026-12-11
+5868580,1579843.0,Quim Junyent,9865.0,RegularPlay,LeftFoot,Miss,0.12185931205749512,False,laliga2,2026-12-11
+5868580,1766338.0,Daniel Bernabéu,8393.0,ThrowInSetPiece,Header,AttemptSaved,0.08627104759216309,False,laliga2,2026-12-11
+5868586,1323207.0,Álex Sancris,7854.0,FreeKick,RightFoot,Goal,0.06270644068717957,False,laliga2,2026-12-12
+5868586,1323207.0,Álex Sancris,7854.0,RegularPlay,RightFoot,Goal,0.0935610681772232,False,laliga2,2026-12-12
+5868586,242418.0,Ignasi Miquel,7854.0,FromCorner,Header,Goal,0.16389749944210052,False,laliga2,2026-12-12
+5868586,580591.0,Anuar,357259.0,RegularPlay,RightFoot,Goal,0.38087260723114014,False,laliga2,2026-12-12
+5868586,638072.0,Kuki Zalazar,357259.0,SetPiece,LeftFoot,Goal,0.006401673424988985,False,laliga2,2026-12-12
+5868586,1120767.0,Álex Camacho,357259.0,RegularPlay,LeftFoot,Goal,0.05884233117103577,False,laliga2,2026-12-12
+5868586,1323207.0,Álex Sancris,7854.0,RegularPlay,LeftFoot,AttemptSaved,0.07377786934375763,False,laliga2,2026-12-12
+5868586,213501.0,Álvaro Morata,7854.0,FastBreak,RightFoot,AttemptSaved,0.33556199073791504,False,laliga2,2026-12-12
+5868586,213501.0,Álvaro Morata,7854.0,RegularPlay,RightFoot,Miss,0.32228389382362366,False,laliga2,2026-12-12
+5868586,213516.0,Dani Rodríguez,7854.0,FromCorner,Header,AttemptSaved,0.07217639684677124,False,laliga2,2026-12-12
+5868586,638072.0,Kuki Zalazar,357259.0,RegularPlay,LeftFoot,AttemptSaved,0.017986159771680832,False,laliga2,2026-12-12
+5868586,638072.0,Kuki Zalazar,357259.0,FreeKick,LeftFoot,AttemptSaved,0.03627130016684532,False,laliga2,2026-12-12
+5868586,671685.0,Álvaro Tejero,7854.0,FromCorner,RightFoot,Miss,0.056742917746305466,False,laliga2,2026-12-12
+5868586,671685.0,Álvaro Tejero,7854.0,RegularPlay,RightFoot,AttemptSaved,0.03711390122771263,False,laliga2,2026-12-12
+5868586,678175.0,Adrián Lapeña,357259.0,FreeKick,RightFoot,AttemptSaved,0.07488883286714554,False,laliga2,2026-12-12
+5868586,1093297.0,Álex Millán,7854.0,RegularPlay,LeftFoot,AttemptSaved,0.049702320247888565,False,laliga2,2026-12-12
+5868586,1093297.0,Álex Millán,7854.0,RegularPlay,RightFoot,AttemptSaved,0.030238958075642586,False,laliga2,2026-12-12
+5868586,1121005.0,Alejandro Meléndez,357259.0,FromCorner,RightFoot,Post,0.01642870157957077,False,laliga2,2026-12-12
+5868586,1244924.0,Ismaël Gharbi,7854.0,RegularPlay,RightFoot,AttemptSaved,0.021166294813156128,False,laliga2,2026-12-12
+5868586,1416751.0,Marino Illescas,357259.0,RegularPlay,RightFoot,AttemptSaved,0.033559851348400116,False,laliga2,2026-12-12
+5868586,1541976.0,Omar Sadik,357259.0,FromCorner,Header,Miss,0.10479341447353363,False,laliga2,2026-12-12
+5868586,1541976.0,Omar Sadik,357259.0,RegularPlay,Header,Miss,0.1934145838022232,False,laliga2,2026-12-12
+5868586,1797985.0,Andrés Campos,7854.0,RegularPlay,Header,Miss,0.020700184628367424,False,laliga2,2026-12-12
+5868581,1477856.0,Ibon Sánchez,8385.0,RegularPlay,Header,Goal,0.08589303493499756,False,laliga2,2026-12-12
+5868581,1654534.0,Antoñito Cordero,8385.0,Penalty,RightFoot,Goal,0.7884,False,laliga2,2026-12-12
+5868581,892375.0,Alain Ribeiro,4033.0,RegularPlay,LeftFoot,Goal,0.036470770835876465,False,laliga2,2026-12-12
+5868581,1339434.0,Miquel Codina,4033.0,ThrowInSetPiece,LeftFoot,Goal,0.07931696623563766,False,laliga2,2026-12-12
+5868581,670034.0,Yanis Rahmani,4033.0,RegularPlay,LeftFoot,Miss,0.028750406578183174,False,laliga2,2026-12-12
+5868581,670034.0,Yanis Rahmani,4033.0,RegularPlay,RightFoot,AttemptSaved,0.07991847395896912,False,laliga2,2026-12-12
+5868581,892375.0,Alain Ribeiro,4033.0,SetPiece,Header,Miss,0.12001802772283554,False,laliga2,2026-12-12
+5868581,936551.0,Ángel Baena,4033.0,RegularPlay,RightFoot,AttemptSaved,0.039081111550331116,False,laliga2,2026-12-12
+5868581,988197.0,Urko Izeta,8385.0,ThrowInSetPiece,LeftFoot,Miss,0.1600530594587326,False,laliga2,2026-12-12
+5868581,1124453.0,Aïmen Moueffek,8385.0,FastBreak,RightFoot,Miss,0.06332085281610489,False,laliga2,2026-12-12
+5868581,1124453.0,Aïmen Moueffek,8385.0,FromCorner,Header,Miss,0.19338098168373108,False,laliga2,2026-12-12
+5868581,1127218.0,Ton Ripoll,4033.0,RegularPlay,RightFoot,AttemptSaved,0.10661906749010086,False,laliga2,2026-12-12
+5868581,1186262.0,Joel Priego,4033.0,RegularPlay,LeftFoot,Miss,0.015567350201308727,False,laliga2,2026-12-12
+5868581,1186262.0,Joel Priego,4033.0,RegularPlay,RightFoot,AttemptSaved,0.03701072186231613,False,laliga2,2026-12-12
+5868581,1186262.0,Joel Priego,4033.0,FromCorner,LeftFoot,AttemptSaved,0.03235017508268356,False,laliga2,2026-12-12
+5868581,1186262.0,Joel Priego,4033.0,FromCorner,LeftFoot,Miss,0.04049167409539223,False,laliga2,2026-12-12
+5868581,1186262.0,Joel Priego,4033.0,FastBreak,LeftFoot,AttemptSaved,0.03327683359384537,False,laliga2,2026-12-12
+5868581,1333891.0,Genar Fornés,4033.0,RegularPlay,LeftFoot,AttemptSaved,0.07286547124385834,False,laliga2,2026-12-12
+5868581,1439549.0,Yussif Owusu,4033.0,FromCorner,LeftFoot,Miss,0.07049272209405899,False,laliga2,2026-12-12
+5868581,1470065.0,Vladyslav Kopotun,8385.0,RegularPlay,Header,AttemptSaved,0.4396408796310425,False,laliga2,2026-12-12
+5868581,1477856.0,Ibon Sánchez,8385.0,RegularPlay,RightFoot,Miss,0.07396644353866577,False,laliga2,2026-12-12
+5868581,1477856.0,Ibon Sánchez,8385.0,RegularPlay,Header,AttemptSaved,0.08137817680835724,False,laliga2,2026-12-12
+5868581,1622301.0,Borja Vázquez,8385.0,RegularPlay,RightFoot,Miss,0.03617089241743088,False,laliga2,2026-12-12
+5868581,1622301.0,Borja Vázquez,8385.0,RegularPlay,RightFoot,Miss,0.028013063594698906,False,laliga2,2026-12-12
+5868581,1661194.0,Dilan Zárate,8385.0,RegularPlay,RightFoot,AttemptSaved,0.07201345264911652,False,laliga2,2026-12-12
+5868581,1678830.0,Álvaro Pascual,8385.0,RegularPlay,RightFoot,AttemptSaved,0.08956516534090042,False,laliga2,2026-12-12
+5868581,1678830.0,Álvaro Pascual,8385.0,SetPiece,Header,Miss,0.04726813733577728,False,laliga2,2026-12-12
+5868581,1889248.0,Quadri Liameed,4033.0,IndividualPlay,RightFoot,AttemptSaved,0.028442151844501495,False,laliga2,2026-12-12
+5868589,516854.0,Carlos Fernández,8670.0,FromCorner,Header,Goal,0.02333124540746212,False,laliga2,2026-12-12
+5868589,1169595.0,Ilyas Chaira,8670.0,RegularPlay,RightFoot,Goal,0.9685616493225098,False,laliga2,2026-12-12
+5868589,1436231.0,Arkaitz Mariezkurrena,161744.0,FreeKick,LeftFoot,Goal,0.1747274547815323,False,laliga2,2026-12-12
+5868589,1340594.0,Mikel Goti,8670.0,FromCorner,LeftFoot,AttemptSaved,0.0749514102935791,False,laliga2,2026-12-12
+5868589,1340594.0,Mikel Goti,8670.0,RegularPlay,LeftFoot,AttemptSaved,0.055180568248033524,False,laliga2,2026-12-12
+5868589,785508.0,Jacobo González,8670.0,RegularPlay,RightFoot,Miss,0.048752278089523315,False,laliga2,2026-12-12
+5868589,785508.0,Jacobo González,8670.0,RegularPlay,RightFoot,Miss,0.07995912432670593,False,laliga2,2026-12-12
+5868589,1026223.0,Alexandru Ișfan,8670.0,SetPiece,Header,Miss,0.07414267957210541,False,laliga2,2026-12-12
+5868589,1026223.0,Alexandru Ișfan,8670.0,FastBreak,LeftFoot,AttemptSaved,0.3288201689720154,False,laliga2,2026-12-12
+5868589,1093698.0,Aritz Aldasoro,8670.0,RegularPlay,LeftFoot,Miss,0.03272373974323273,False,laliga2,2026-12-12
+5868589,1162677.0,Dani Villahermosa,8670.0,FromCorner,RightFoot,AttemptSaved,0.028215287253260612,False,laliga2,2026-12-12
+5868589,1162677.0,Dani Villahermosa,8670.0,FromCorner,RightFoot,AttemptSaved,0.03400465473532677,False,laliga2,2026-12-12
+5868589,1169595.0,Ilyas Chaira,8670.0,RegularPlay,RightFoot,AttemptSaved,0.0166644137352705,False,laliga2,2026-12-12
+5868589,1169595.0,Ilyas Chaira,8670.0,FromCorner,Header,AttemptSaved,0.09138111770153046,False,laliga2,2026-12-12
+5868589,1169595.0,Ilyas Chaira,8670.0,FromCorner,RightFoot,AttemptSaved,0.09701330214738846,False,laliga2,2026-12-12
+5868589,1323983.0,Jon Balda,161744.0,FromCorner,Header,AttemptSaved,0.0471377857029438,False,laliga2,2026-12-12
+5868589,1413780.0,David Jiménez,8670.0,RegularPlay,LeftFoot,Miss,0.31023165583610535,False,laliga2,2026-12-12
+5868589,1473997.0,Iñaki Rupérez,161744.0,RegularPlay,LeftFoot,Miss,0.016173793002963066,False,laliga2,2026-12-12
+5868589,1473997.0,Iñaki Rupérez,161744.0,RegularPlay,RightFoot,AttemptSaved,0.021523525938391685,False,laliga2,2026-12-12
+5868589,1579469.0,Gorka Gorosabel,161744.0,FromCorner,Header,Miss,0.018668493255972862,False,laliga2,2026-12-12
+5868589,1580740.0,Diego Menéndez,8670.0,RegularPlay,RightFoot,Miss,0.05924000218510628,False,laliga2,2026-12-12
+5868589,1580740.0,Diego Menéndez,8670.0,SetPiece,RightFoot,AttemptSaved,0.013663696125149727,False,laliga2,2026-12-12
+5868589,1596085.0,Sydney Osazuwa,161744.0,RegularPlay,LeftFoot,Miss,0.07146454602479935,False,laliga2,2026-12-12
+5868589,1697371.0,Lander Astiazarán,161744.0,ThrowInSetPiece,RightFoot,AttemptSaved,0.125325545668602,False,laliga2,2026-12-12
+5868589,1697371.0,Lander Astiazarán,161744.0,IndividualPlay,RightFoot,AttemptSaved,0.061728041619062424,False,laliga2,2026-12-12
+5868589,1706627.0,Javier Soroeta,161744.0,FastBreak,RightFoot,AttemptSaved,0.35207948088645935,False,laliga2,2026-12-12
+5868589,1721611.0,Álex Marchal,161744.0,RegularPlay,LeftFoot,AttemptSaved,0.06571102887392044,False,laliga2,2026-12-12
+5868589,1721611.0,Álex Marchal,161744.0,FastBreak,RightFoot,Miss,0.1827709972858429,False,laliga2,2026-12-12
+5868589,2140585.0,Enzo Perez,8670.0,FastBreak,RightFoot,AttemptSaved,0.41369932889938354,False,laliga2,2026-12-12
+5868587,287255.0,Jefté Betancor,8306.0,FromCorner,Header,Goal,0.5099250078201294,False,laliga2,2026-12-12
+5868587,1700562.0,Ángel Arcos,161743.0,RegularPlay,RightFoot,Goal,0.40472760796546936,False,laliga2,2026-12-12
+5868587,1700562.0,Ángel Arcos,161743.0,FastBreak,RightFoot,AttemptSaved,0.05870077386498451,False,laliga2,2026-12-12
+5868587,1700562.0,Ángel Arcos,161743.0,RegularPlay,RightFoot,AttemptSaved,0.02694188430905342,False,laliga2,2026-12-12
+5868587,1700562.0,Ángel Arcos,161743.0,RegularPlay,RightFoot,AttemptSaved,0.014157003723084927,False,laliga2,2026-12-12
+5868587,1700562.0,Ángel Arcos,161743.0,FastBreak,RightFoot,AttemptSaved,0.05722694844007492,False,laliga2,2026-12-12
+5868587,1700562.0,Ángel Arcos,161743.0,RegularPlay,RightFoot,Miss,0.023776469752192497,False,laliga2,2026-12-12
+5868587,281085.0,Jesé,8306.0,RegularPlay,RightFoot,Miss,0.022561218589544296,False,laliga2,2026-12-12
+5868587,287255.0,Jefté Betancor,8306.0,RegularPlay,RightFoot,Miss,0.0453648567199707,False,laliga2,2026-12-12
+5868587,287255.0,Jefté Betancor,8306.0,RegularPlay,RightFoot,AttemptSaved,0.03541174903512001,False,laliga2,2026-12-12
+5868587,916546.0,Manu Fuster,8306.0,FastBreak,RightFoot,AttemptSaved,0.0531233511865139,False,laliga2,2026-12-12
+5868587,936206.0,Kirian Rodríguez,8306.0,RegularPlay,RightFoot,Miss,0.0177292637526989,False,laliga2,2026-12-12
+5868587,1009832.0,Iván Jaime,8306.0,RegularPlay,RightFoot,Post,0.5470870137214661,False,laliga2,2026-12-12
+5868587,1009832.0,Iván Jaime,8306.0,RegularPlay,LeftFoot,AttemptSaved,0.029567159712314606,False,laliga2,2026-12-12
+5868587,1009832.0,Iván Jaime,8306.0,FromCorner,Header,AttemptSaved,0.07545162737369537,False,laliga2,2026-12-12
+5868587,1009832.0,Iván Jaime,8306.0,RegularPlay,RightFoot,AttemptSaved,0.0405997596681118,False,laliga2,2026-12-12
+5868587,1291883.0,Ale García,8306.0,RegularPlay,RightFoot,AttemptSaved,0.012067864648997784,False,laliga2,2026-12-12
+5868587,1291883.0,Ale García,8306.0,RegularPlay,RightFoot,Miss,0.031711459159851074,False,laliga2,2026-12-12
+5868587,1329533.0,Jan Oliveras,161743.0,RegularPlay,LeftFoot,Miss,0.04194324463605881,False,laliga2,2026-12-12
+5868587,1426067.0,Pablo Meixús,161743.0,SetPiece,Header,Miss,0.015741270035505295,False,laliga2,2026-12-12
+5868587,1526611.0,Juanma Herzog,8306.0,FromCorner,Header,AttemptSaved,0.04587063565850258,False,laliga2,2026-12-12
+5868587,1552439.0,Álvaro Marín,161743.0,RegularPlay,RightFoot,AttemptSaved,0.0401308573782444,False,laliga2,2026-12-12
+5868587,1552439.0,Álvaro Marín,161743.0,RegularPlay,LeftFoot,Miss,0.029104620218276978,False,laliga2,2026-12-12
+5868587,1554761.0,Alexis Olmedo,161743.0,FromCorner,Header,Miss,0.6298139691352844,False,laliga2,2026-12-12
+5868587,1580562.0,Andrés Rodríguez,8306.0,IndividualPlay,RightFoot,AttemptSaved,0.016247838735580444,False,laliga2,2026-12-12
+5868587,1580562.0,Andrés Rodríguez,8306.0,RegularPlay,LeftFoot,Miss,0.24846895039081573,False,laliga2,2026-12-12
+5868587,1580562.0,Andrés Rodríguez,8306.0,FromCorner,Header,AttemptSaved,0.03955915570259094,False,laliga2,2026-12-12
+5868587,1609347.0,Kike Ribes,161743.0,RegularPlay,RightFoot,Miss,0.02628805860877037,False,laliga2,2026-12-12
+5868587,1714481.0,Elías Romero,8306.0,FromCorner,Header,Miss,0.10085730999708176,False,laliga2,2026-12-12
+5868587,1797312.0,Vladimir Silva,161743.0,RegularPlay,LeftFoot,AttemptSaved,0.02756614238023758,False,laliga2,2026-12-12
+5868587,2136736.0,Aldrine Kibet,161743.0,FastBreak,LeftFoot,AttemptSaved,0.05155779421329498,False,laliga2,2026-12-12
+5868587,2136736.0,Aldrine Kibet,161743.0,RegularPlay,RightFoot,AttemptSaved,0.1708688735961914,False,laliga2,2026-12-12
+5868587,2299893.0,Jorge Pérez-Lafuente,161743.0,RegularPlay,RightFoot,AttemptSaved,0.04462163895368576,False,laliga2,2026-12-12
+5868587,2299893.0,Jorge Pérez-Lafuente,161743.0,FastBreak,RightFoot,AttemptSaved,0.03301786631345749,False,laliga2,2026-12-12
+5868583,213814.0,Anaitz Arbilla,8372.0,RegularPlay,RightFoot,AttemptSaved,0.01449484471231699,False,laliga2,2026-12-13
+5868583,213814.0,Anaitz Arbilla,8372.0,RegularPlay,RightFoot,AttemptSaved,0.0175279900431633,False,laliga2,2026-12-13
+5868583,573780.0,Jorge Sáenz,9869.0,RegularPlay,RightFoot,Miss,0.014990388415753841,False,laliga2,2026-12-13
+5868583,636565.0,Jon Bautista,8372.0,RegularPlay,RightFoot,AttemptSaved,0.3439640700817108,False,laliga2,2026-12-13
+5868583,636565.0,Jon Bautista,8372.0,RegularPlay,RightFoot,Miss,0.014873525127768517,False,laliga2,2026-12-13
+5868583,643537.0,Juan Otero,9869.0,SetPiece,RightFoot,AttemptSaved,0.008104735985398293,False,laliga2,2026-12-13
+5868583,643537.0,Juan Otero,9869.0,RegularPlay,RightFoot,AttemptSaved,0.09577488154172897,False,laliga2,2026-12-13
+5868583,643537.0,Juan Otero,9869.0,FromCorner,RightFoot,Miss,0.12948691844940186,False,laliga2,2026-12-13
+5868583,643537.0,Juan Otero,9869.0,FromCorner,Header,Miss,0.07102537155151367,False,laliga2,2026-12-13
+5868583,643537.0,Juan Otero,9869.0,FreeKick,RightFoot,AttemptSaved,0.13784414529800415,False,laliga2,2026-12-13
+5868583,643537.0,Juan Otero,9869.0,FromCorner,Header,AttemptSaved,0.08324573189020157,False,laliga2,2026-12-13
+5868583,643537.0,Juan Otero,9869.0,FromCorner,RightFoot,AttemptSaved,0.029317660257220268,False,laliga2,2026-12-13
+5868583,1110836.0,Iván Gil,8372.0,RegularPlay,RightFoot,AttemptSaved,0.017745139077305794,False,laliga2,2026-12-13
+5868583,1110836.0,Iván Gil,8372.0,RegularPlay,LeftFoot,Post,0.04933878406882286,False,laliga2,2026-12-13
+5868583,1110836.0,Iván Gil,8372.0,RegularPlay,RightFoot,AttemptSaved,0.015573330223560333,False,laliga2,2026-12-13
+5868583,1116736.0,Gaspar Campos,9869.0,RegularPlay,LeftFoot,AttemptSaved,0.0890345349907875,False,laliga2,2026-12-13
+5868583,1116736.0,Gaspar Campos,9869.0,RegularPlay,LeftFoot,AttemptSaved,0.03932776302099228,False,laliga2,2026-12-13
+5868583,1120109.0,Guille Rosas,9869.0,SetPiece,RightFoot,Miss,0.0048425826244056225,False,laliga2,2026-12-13
+5868583,1120109.0,Guille Rosas,9869.0,RegularPlay,RightFoot,AttemptSaved,0.048247311264276505,False,laliga2,2026-12-13
+5868583,1198494.0,Jon Guruzeta,8372.0,RegularPlay,RightFoot,Post,0.05752364546060562,False,laliga2,2026-12-13
+5868583,1205433.0,Javi Martón,8372.0,RegularPlay,LeftFoot,AttemptSaved,0.1308003067970276,False,laliga2,2026-12-13
+5868583,1205433.0,Javi Martón,8372.0,RegularPlay,RightFoot,Miss,0.19032049179077148,False,laliga2,2026-12-13
+5868583,1205433.0,Javi Martón,8372.0,RegularPlay,LeftFoot,AttemptSaved,0.3433211147785187,False,laliga2,2026-12-13
+5868583,1287788.0,Jon Magunazelaia,8372.0,IndividualPlay,LeftFoot,AttemptSaved,0.08475184440612793,False,laliga2,2026-12-13
+5868583,1287788.0,Jon Magunazelaia,8372.0,RegularPlay,LeftFoot,AttemptSaved,0.05966911092400551,False,laliga2,2026-12-13
+5868583,1327733.0,Aleix Garrido,8372.0,FromCorner,RightFoot,AttemptSaved,0.02651488222181797,False,laliga2,2026-12-13
+5868583,1331037.0,Adu Ares,8372.0,RegularPlay,RightFoot,AttemptSaved,0.03932776302099228,False,laliga2,2026-12-13
+5868583,1331037.0,Adu Ares,8372.0,RegularPlay,RightFoot,Miss,0.03773796185851097,False,laliga2,2026-12-13
+5868583,1386351.0,Andrés Ferrari,9869.0,RegularPlay,RightFoot,Miss,0.04582246020436287,False,laliga2,2026-12-13
+5868583,1386351.0,Andrés Ferrari,9869.0,FromCorner,Header,Miss,0.043220825493335724,False,laliga2,2026-12-13
+5868583,1432713.0,Markel Arana,8372.0,RegularPlay,LeftFoot,AttemptSaved,0.012512663379311562,False,laliga2,2026-12-13
+5868583,1432713.0,Markel Arana,8372.0,FromCorner,Header,AttemptSaved,0.03811033442616463,False,laliga2,2026-12-13
+5868585,215584.0,David López,7732.0,FromCorner,RightFoot,AttemptSaved,0.026000801473855972,False,laliga2,2026-12-13
+5868585,477588.0,Álex Moreno,7732.0,RegularPlay,LeftFoot,AttemptSaved,0.05894080922007561,False,laliga2,2026-12-13
+5868585,522234.0,Gerard Gumbau,7878.0,RegularPlay,LeftFoot,Miss,0.03552299737930298,False,laliga2,2026-12-13
+5868585,522234.0,Gerard Gumbau,7878.0,FromCorner,LeftFoot,AttemptSaved,0.005871472414582968,False,laliga2,2026-12-13
+5868585,522234.0,Gerard Gumbau,7878.0,FastBreak,LeftFoot,AttemptSaved,0.034991759806871414,False,laliga2,2026-12-13
+5868585,639133.0,José Arnáiz,7878.0,SetPiece,RightFoot,AttemptSaved,0.015333401039242744,False,laliga2,2026-12-13
+5868585,639144.0,Rubén Alcaraz,7878.0,Penalty,RightFoot,Miss,0.7884,False,laliga2,2026-12-13
+5868585,639144.0,Rubén Alcaraz,7878.0,FastBreak,RightFoot,Miss,0.010848663747310638,False,laliga2,2026-12-13
+5868585,913184.0,Abdoul Kader Bamba,7878.0,RegularPlay,RightFoot,Miss,0.13370148837566376,False,laliga2,2026-12-13
+5868585,913184.0,Abdoul Kader Bamba,7878.0,RegularPlay,RightFoot,Post,0.1284683346748352,False,laliga2,2026-12-13
+5868585,929835.0,Alejandro Marqués,7878.0,RegularPlay,RightFoot,AttemptSaved,0.3560582399368286,False,laliga2,2026-12-13
+5868585,1112511.0,Alejandro Francés,7732.0,RegularPlay,RightFoot,AttemptSaved,0.011631119064986706,False,laliga2,2026-12-13
+5868585,1226848.0,Manu Lama,7878.0,SetPiece,OtherBodyParts,Miss,0.1445886492729187,False,laliga2,2026-12-13
+5868585,1226848.0,Manu Lama,7878.0,FromCorner,RightFoot,Miss,0.11753051728010178,False,laliga2,2026-12-13
+5868585,1231648.0,Vladyslav Vanat,7732.0,RegularPlay,RightFoot,AttemptSaved,0.2603059709072113,False,laliga2,2026-12-13
+5868585,1231648.0,Vladyslav Vanat,7732.0,RegularPlay,LeftFoot,Miss,0.7399002313613892,False,laliga2,2026-12-13
+5868585,1308894.0,Pedro Alemañ,7878.0,RegularPlay,LeftFoot,AttemptSaved,0.04924821853637695,False,laliga2,2026-12-13
+5868585,1336006.0,Jorge Pascual,7878.0,RegularPlay,Header,Miss,0.05471623316407204,False,laliga2,2026-12-13
+5868585,1336006.0,Jorge Pascual,7878.0,RegularPlay,Header,AttemptSaved,0.16449640691280365,False,laliga2,2026-12-13
+5868585,1336006.0,Jorge Pascual,7878.0,FromCorner,LeftFoot,Miss,0.3605261743068695,False,laliga2,2026-12-13
+5868585,1367926.0,Javier Boñar,7732.0,RegularPlay,RightFoot,AttemptSaved,0.04230131953954697,False,laliga2,2026-12-13
+5868585,1683631.0,Izan González,7732.0,RegularPlay,RightFoot,Miss,0.047627318650484085,False,laliga2,2026-12-13
+5868585,1800640.0,Mario Jiménez,7878.0,RegularPlay,RightFoot,AttemptSaved,0.08956555277109146,False,laliga2,2026-12-13
+5868582,1321439.0,Percan,7869.0,RegularPlay,RightFoot,Goal,0.5832464098930359,False,laliga2,2026-12-13
+5868582,746787.0,Juanjo Nieto,10279.0,FastBreak,RightFoot,Goal,0.022726740688085556,False,laliga2,2026-12-13
+5868582,625410.0,Israel Suero,10279.0,Penalty,LeftFoot,Goal,0.7884,False,laliga2,2026-12-13
+5868582,732103.0,Adam Jakobsen,10279.0,RegularPlay,RightFoot,Goal,0.13209226727485657,False,laliga2,2026-12-13
+5868582,1428550.0,Ousmane Nana Camara,10279.0,RegularPlay,LeftFoot,Goal,0.11310683190822601,False,laliga2,2026-12-13
+5868582,625410.0,Israel Suero,10279.0,IndividualPlay,LeftFoot,AttemptSaved,0.027770770713686943,False,laliga2,2026-12-13
+5868582,625410.0,Israel Suero,10279.0,FastBreak,RightFoot,Miss,0.6111573576927185,False,laliga2,2026-12-13
+5868582,477603.0,Alberto Jiménez,10279.0,FromCorner,Header,Miss,0.023745954036712646,False,laliga2,2026-12-13
+5868582,732103.0,Adam Jakobsen,10279.0,SetPiece,Header,AttemptSaved,0.18288782238960266,False,laliga2,2026-12-13
+5868582,746787.0,Juanjo Nieto,10279.0,SetPiece,RightFoot,Miss,0.013350693508982658,False,laliga2,2026-12-13
+5868582,867669.0,Barri,10279.0,RegularPlay,RightFoot,AttemptSaved,0.06856224685907364,False,laliga2,2026-12-13
+5868582,1158927.0,Diego Bri,7869.0,RegularPlay,LeftFoot,AttemptSaved,0.02248508296906948,False,laliga2,2026-12-13
+5868582,1186690.0,Agustín Sienra,10279.0,FromCorner,Header,Miss,0.03535209596157074,False,laliga2,2026-12-13
+5868582,1186690.0,Agustín Sienra,10279.0,FromCorner,LeftFoot,Miss,0.07858212292194366,False,laliga2,2026-12-13
+5868582,1221257.0,Cristian Carracedo,7869.0,FastBreak,RightFoot,AttemptSaved,0.030443578958511353,False,laliga2,2026-12-13
+5868582,1221257.0,Cristian Carracedo,7869.0,RegularPlay,RightFoot,AttemptSaved,0.050714991986751556,False,laliga2,2026-12-13
+5868582,1227376.0,Youssouf Diarra,7869.0,FromCorner,Header,Miss,0.1288706660270691,False,laliga2,2026-12-13
+5868582,1231073.0,Enol Rodríguez,7869.0,FastBreak,LeftFoot,Miss,0.4234495162963867,False,laliga2,2026-12-13
+5868582,1294782.0,Álvaro Martín,10279.0,RegularPlay,LeftFoot,AttemptSaved,0.05830539017915726,False,laliga2,2026-12-13
+5868582,1321439.0,Percan,7869.0,RegularPlay,RightFoot,AttemptSaved,0.052461009472608566,False,laliga2,2026-12-13
+5868582,1321439.0,Percan,7869.0,RegularPlay,LeftFoot,AttemptSaved,0.0649147555232048,False,laliga2,2026-12-13
+5868582,1321439.0,Percan,7869.0,RegularPlay,RightFoot,AttemptSaved,0.1926572024822235,False,laliga2,2026-12-13
+5868582,1321439.0,Percan,7869.0,RegularPlay,RightFoot,Miss,0.0651368498802185,False,laliga2,2026-12-13
+5868582,1321439.0,Percan,7869.0,FastBreak,RightFoot,AttemptSaved,0.4512963593006134,False,laliga2,2026-12-13
+5868582,1324045.0,Juan Gutiérrez,7869.0,SetPiece,Header,AttemptSaved,0.010199932381510735,False,laliga2,2026-12-13
+5868582,1324045.0,Juan Gutiérrez,7869.0,SetPiece,LeftFoot,Miss,0.022271176800131798,False,laliga2,2026-12-13
+5868582,1324045.0,Juan Gutiérrez,7869.0,FromCorner,RightFoot,AttemptSaved,0.05975579097867012,False,laliga2,2026-12-13
+5868582,1428550.0,Ousmane Nana Camara,10279.0,RegularPlay,LeftFoot,AttemptSaved,0.06300335377454758,False,laliga2,2026-12-13
+5868582,1537231.0,Pablo Santiago,10279.0,RegularPlay,Header,AttemptSaved,0.078937828540802,False,laliga2,2026-12-13
+5868582,1626723.0,Victor Sanchez,7869.0,FromCorner,Header,AttemptSaved,0.008197085000574589,False,laliga2,2026-12-13
+5868582,1642593.0,Adnane Ghailan,7869.0,FastBreak,RightFoot,Miss,0.12480735778808594,False,laliga2,2026-12-13
+5868582,1805134.0,Matías Orozco,10279.0,RegularPlay,LeftFoot,AttemptSaved,0.07486516982316971,False,laliga2,2026-12-13
+5868588,1217644.0,John Donald,8661.0,FromCorner,Header,Goal,0.10317593812942505,False,laliga2,2026-12-13
+5868588,1217644.0,John Donald,8661.0,FromCorner,Header,AttemptSaved,0.02390221506357193,False,laliga2,2026-12-13
+5868588,282472.0,Sergi Darder,8661.0,RegularPlay,RightFoot,Miss,0.024338357150554657,False,laliga2,2026-12-13
+5868588,314605.0,Alberto Moreno,8661.0,FromCorner,LeftFoot,Miss,0.013282246887683868,False,laliga2,2026-12-13
+5868588,522083.0,Pablo Galdames,7876.0,RegularPlay,RightFoot,AttemptSaved,0.07802961021661758,False,laliga2,2026-12-13
+5868588,557396.0,Adam Buksa,8661.0,FromCorner,Header,AttemptSaved,0.03827313333749771,False,laliga2,2026-12-13
+5868588,557396.0,Adam Buksa,8661.0,RegularPlay,Header,Miss,0.13843855261802673,False,laliga2,2026-12-13
+5868588,640725.0,Curro Sánchez,7876.0,FreeKick,LeftFoot,AttemptSaved,0.13899964094161987,False,laliga2,2026-12-13
+5868588,640725.0,Curro Sánchez,7876.0,SetPiece,LeftFoot,AttemptSaved,0.06426972150802612,False,laliga2,2026-12-13
+5868588,915168.0,Sergio González,7876.0,RegularPlay,RightFoot,Miss,0.07044600695371628,False,laliga2,2026-12-13
+5868588,972407.0,Adrián Fuentes,8661.0,FromCorner,RightFoot,AttemptSaved,0.05910404026508331,False,laliga2,2026-12-13
+5868588,1007717.0,Unai Vencedor,7876.0,FromCorner,Header,AttemptSaved,0.07596100121736526,False,laliga2,2026-12-13
+5868588,1007717.0,Unai Vencedor,7876.0,FromCorner,Header,AttemptSaved,0.020543372258543968,False,laliga2,2026-12-13
+5868588,1033116.0,Ignasi Vilarrasa,7876.0,SetPiece,LeftFoot,AttemptSaved,0.029539665207266808,False,laliga2,2026-12-13
+5868588,1033116.0,Ignasi Vilarrasa,7876.0,RegularPlay,LeftFoot,AttemptSaved,0.037883102893829346,False,laliga2,2026-12-13
+5868588,1055327.0,Antonio Sánchez,8661.0,FreeKick,RightFoot,AttemptSaved,0.1362248659133911,False,laliga2,2026-12-13
+5868588,1055327.0,Antonio Sánchez,8661.0,SetPiece,RightFoot,Miss,0.04521138221025467,False,laliga2,2026-12-13
+5868588,1233404.0,Pablo Torre,8661.0,RegularPlay,Header,AttemptSaved,0.0975443571805954,False,laliga2,2026-12-13
+5868588,1242132.0,Jon Karrikaburu,7876.0,RegularPlay,RightFoot,AttemptSaved,0.05011119320988655,False,laliga2,2026-12-13
+5868588,1242132.0,Jon Karrikaburu,7876.0,RegularPlay,RightFoot,Miss,0.08002316206693649,False,laliga2,2026-12-13
+5868588,1242132.0,Jon Karrikaburu,7876.0,RegularPlay,Header,Miss,0.08069796115159988,False,laliga2,2026-12-13
+5868588,1280198.0,Álex Sala,8661.0,RegularPlay,RightFoot,AttemptSaved,0.02771890163421631,False,laliga2,2026-12-13
+5868588,1280198.0,Álex Sala,8661.0,FastBreak,RightFoot,AttemptSaved,0.10680171102285385,False,laliga2,2026-12-13
+5868588,1280198.0,Álex Sala,8661.0,FreeKick,RightFoot,Miss,0.03847741708159447,False,laliga2,2026-12-13
+5868588,1304120.0,Álex Forés,7876.0,RegularPlay,RightFoot,Miss,0.2090945690870285,False,laliga2,2026-12-13
+5868588,1304120.0,Álex Forés,7876.0,RegularPlay,LeftFoot,Miss,0.09613314270973206,False,laliga2,2026-12-13
+5868588,1315828.0,Javi Llabrés,7876.0,FromCorner,RightFoot,Miss,0.03394205868244171,False,laliga2,2026-12-13
+5868588,1552991.0,David López,8661.0,SetPiece,Header,AttemptSaved,0.026928775012493134,False,laliga2,2026-12-13
+5868588,1755863.0,Álex Lizancos,7876.0,RegularPlay,RightFoot,AttemptSaved,0.14113572239875793,False,laliga2,2026-12-13
+5868588,1755863.0,Álex Lizancos,7876.0,RegularPlay,RightFoot,Miss,0.13251551985740662,False,laliga2,2026-12-13
+5868590,1553774.0,Adrián Arnuncio,10281.0,RegularPlay,RightFoot,Goal,0.1289176195859909,False,laliga2,2026-12-13
+5868590,1553774.0,Adrián Arnuncio,10281.0,RegularPlay,RightFoot,Goal,0.021823201328516006,False,laliga2,2026-12-13
+5868590,1204802.0,Christian Gomis,9867.0,Penalty,RightFoot,Goal,0.7884,False,laliga2,2026-12-13
+5868590,1553774.0,Adrián Arnuncio,10281.0,RegularPlay,Header,Miss,0.10056284070014954,False,laliga2,2026-12-13
+5868590,1553774.0,Adrián Arnuncio,10281.0,RegularPlay,LeftFoot,AttemptSaved,0.053735364228487015,False,laliga2,2026-12-13
+5868590,639136.0,Nacho Gil,9867.0,RegularPlay,RightFoot,AttemptSaved,0.04794876649975777,False,laliga2,2026-12-13
+5868590,670416.0,Gerard Valentín,9867.0,RegularPlay,LeftFoot,AttemptSaved,0.010667135007679462,False,laliga2,2026-12-13
+5868590,955206.0,Julien Ponceau,10281.0,RegularPlay,RightFoot,Miss,0.022382354363799095,False,laliga2,2026-12-13
+5868590,1072743.0,Roko Jureškin,9867.0,RegularPlay,LeftFoot,Miss,0.01569192111492157,False,laliga2,2026-12-13
+5868590,1231032.0,Juanmi Latasa,10281.0,RegularPlay,LeftFoot,Miss,0.10388242453336716,False,laliga2,2026-12-13
+5868590,1231032.0,Juanmi Latasa,10281.0,FastBreak,RightFoot,AttemptSaved,0.21828879415988922,False,laliga2,2026-12-13
+5868590,1285858.0,Martin Pečar,9867.0,SetPiece,Header,Miss,0.046411413699388504,False,laliga2,2026-12-13
+5868590,1288206.0,Jorge Moreno,9867.0,FromCorner,Header,AttemptSaved,0.009808256290853024,False,laliga2,2026-12-13
+5868590,1392303.0,Thiago Ojeda,10281.0,FromCorner,RightFoot,AttemptSaved,0.0472843274474144,False,laliga2,2026-12-13
+5868590,1392303.0,Thiago Ojeda,10281.0,SetPiece,RightFoot,Miss,0.02403775230050087,False,laliga2,2026-12-13
+5868590,1403393.0,Anes Krdžalić,9867.0,SetPiece,RightFoot,Miss,0.029035307466983795,False,laliga2,2026-12-13
+5868590,1647543.0,Dani Fernández,9867.0,RegularPlay,LeftFoot,AttemptSaved,0.010753246024250984,False,laliga2,2026-12-13
+5868590,1670167.0,Víctor Fernández,10281.0,RegularPlay,RightFoot,Miss,0.05593263357877731,False,laliga2,2026-12-13
+5868590,1670167.0,Víctor Fernández,10281.0,IndividualPlay,LeftFoot,Miss,0.03312408924102783,False,laliga2,2026-12-13
+5868590,1670167.0,Víctor Fernández,10281.0,RegularPlay,LeftFoot,AttemptSaved,0.03476397320628166,False,laliga2,2026-12-13
+5868584,1323239.0,Marcos Bustillo,8288.0,FromCorner,RightFoot,Goal,0.06816139072179794,False,laliga2,2026-12-14
+5868584,1807857.0,Hugo López,494050.0,RegularPlay,RightFoot,Goal,0.024399390444159508,False,laliga2,2026-12-14
+5868584,1816777.0,Moró Sidibe,494050.0,RegularPlay,RightFoot,Goal,0.0529811754822731,False,laliga2,2026-12-14
+5868584,202610.0,Fidel,8288.0,RegularPlay,LeftFoot,AttemptSaved,0.17469961941242218,False,laliga2,2026-12-14
+5868584,967085.0,Roberto López,8288.0,FromCorner,LeftFoot,AttemptSaved,0.032435815781354904,False,laliga2,2026-12-14
+5868584,967085.0,Roberto López,8288.0,FromCorner,RightFoot,AttemptSaved,0.025935249403119087,False,laliga2,2026-12-14
+5868584,967085.0,Roberto López,8288.0,SetPiece,LeftFoot,Miss,0.025889838114380836,False,laliga2,2026-12-14
+5868584,967085.0,Roberto López,8288.0,FromCorner,LeftFoot,AttemptSaved,0.028649458661675453,False,laliga2,2026-12-14
+5868584,967085.0,Roberto López,8288.0,SetPiece,LeftFoot,Miss,0.11444585025310516,False,laliga2,2026-12-14
+5868584,1086527.0,Jordi Martín,8288.0,RegularPlay,LeftFoot,Miss,0.16441376507282257,False,laliga2,2026-12-14
+5868584,1086527.0,Jordi Martín,8288.0,RegularPlay,Header,AttemptSaved,0.07617952674627304,False,laliga2,2026-12-14
+5868584,1093784.0,Manu Nieto,8288.0,RegularPlay,LeftFoot,AttemptSaved,0.07699200510978699,False,laliga2,2026-12-14
+5868584,1093784.0,Manu Nieto,8288.0,RegularPlay,RightFoot,AttemptSaved,0.05780929699540138,False,laliga2,2026-12-14
+5868584,1094493.0,Lautaro de León,494050.0,RegularPlay,RightFoot,AttemptSaved,0.0812530443072319,False,laliga2,2026-12-14
+5868584,1094493.0,Lautaro de León,494050.0,FastBreak,LeftFoot,Miss,0.028361603617668152,False,laliga2,2026-12-14
+5868584,1210310.0,Iker Recio,8288.0,RegularPlay,Header,AttemptSaved,0.24783405661582947,False,laliga2,2026-12-14
+5868584,1210310.0,Iker Recio,8288.0,RegularPlay,Header,Miss,0.12316131591796875,False,laliga2,2026-12-14
+5868584,1256502.0,David Ruiz,8288.0,RegularPlay,LeftFoot,AttemptSaved,0.09343721717596054,False,laliga2,2026-12-14
+5868584,1256502.0,David Ruiz,8288.0,FromCorner,LeftFoot,AttemptSaved,0.019721893593668938,False,laliga2,2026-12-14
+5868584,1283073.0,Justin Smith,8288.0,SetPiece,RightFoot,AttemptSaved,0.14934931695461273,False,laliga2,2026-12-14
+5868584,1283073.0,Justin Smith,8288.0,RegularPlay,RightFoot,AttemptSaved,0.031268585473299026,False,laliga2,2026-12-14
+5868584,1323239.0,Marcos Bustillo,8288.0,ThrowInSetPiece,RightFoot,Miss,0.02076525241136551,False,laliga2,2026-12-14
+5868584,1327414.0,Alejandro Ibarrondo,8288.0,SetPiece,RightFoot,Miss,0.06673283129930496,False,laliga2,2026-12-14
+5868584,1393472.0,Floris Smand,8288.0,FromCorner,RightFoot,AttemptSaved,0.138186976313591,False,laliga2,2026-12-14
+5868584,1432918.0,Jorge Rastrojo,8288.0,RegularPlay,RightFoot,Miss,0.25269895792007446,False,laliga2,2026-12-14
+5868584,1575777.0,Aingeru Olabarrieta,8288.0,FromCorner,LeftFoot,Post,0.03083609975874424,False,laliga2,2026-12-14
+5868584,1639357.0,Marc Domènech,494050.0,RegularPlay,LeftFoot,Miss,0.05981453135609627,False,laliga2,2026-12-14
+5868584,1639357.0,Marc Domènech,494050.0,RegularPlay,LeftFoot,AttemptSaved,0.04627388343214989,False,laliga2,2026-12-14
+5868584,1646375.0,Pau Cabanes,8288.0,RegularPlay,RightFoot,Miss,0.07991847395896912,False,laliga2,2026-12-14
+5868584,1669636.0,Carlos Guirao,8288.0,FromCorner,Header,Miss,0.08544416725635529,False,laliga2,2026-12-14
+5868584,1669636.0,Carlos Guirao,8288.0,RegularPlay,RightFoot,AttemptSaved,0.026209168136119843,False,laliga2,2026-12-14
+5868584,1669636.0,Carlos Guirao,8288.0,RegularPlay,RightFoot,AttemptSaved,0.04314164072275162,False,laliga2,2026-12-14
+5887699,1641845.0,João Guilherme,1786.0,FromCorner,RightFoot,Goal,0.45033740997314453,False,primeira_liga,2026-12-11
+5887699,1027396.0,Barbero,158085.0,Penalty,RightFoot,Goal,0.7884,False,primeira_liga,2026-12-11
+5887699,1641845.0,João Guilherme,1786.0,FromCorner,Header,Miss,0.04270551726222038,False,primeira_liga,2026-12-11
+5887699,1641845.0,João Guilherme,1786.0,RegularPlay,Header,Miss,0.07200706005096436,False,primeira_liga,2026-12-11
+5887699,476945.0,Luís Silva,1786.0,FromCorner,Header,Miss,0.08647531270980835,False,primeira_liga,2026-12-11
+5887699,726551.0,Cihan Kahraman,1786.0,RegularPlay,RightFoot,AttemptSaved,0.008310231380164623,False,primeira_liga,2026-12-11
+5887699,929680.0,André Clóvis,1786.0,SetPiece,RightFoot,Miss,0.9129478931427002,False,primeira_liga,2026-12-11
+5887699,929680.0,André Clóvis,1786.0,FromCorner,Header,AttemptSaved,0.05476219952106476,False,primeira_liga,2026-12-11
+5887699,929680.0,André Clóvis,1786.0,FromCorner,Header,AttemptSaved,0.17416778206825256,False,primeira_liga,2026-12-11
+5887699,929680.0,André Clóvis,1786.0,RegularPlay,Header,Miss,0.02721630595624447,False,primeira_liga,2026-12-11
+5887699,929680.0,André Clóvis,1786.0,RegularPlay,Header,Miss,0.04222569614648819,False,primeira_liga,2026-12-11
+5887699,1027396.0,Barbero,158085.0,RegularPlay,RightFoot,AttemptSaved,0.21151675283908844,False,primeira_liga,2026-12-11
+5887699,1030839.0,Robinho,1786.0,RegularPlay,LeftFoot,Miss,0.014535094611346722,False,primeira_liga,2026-12-11
+5887699,1139353.0,Alfonso Trezza,158085.0,RegularPlay,RightFoot,Miss,0.11710774898529053,False,primeira_liga,2026-12-11
+5887699,1139353.0,Alfonso Trezza,158085.0,RegularPlay,RightFoot,Miss,0.15922793745994568,False,primeira_liga,2026-12-11
+5887699,1139353.0,Alfonso Trezza,158085.0,RegularPlay,RightFoot,AttemptSaved,0.10783881694078445,False,primeira_liga,2026-12-11
+5887699,1183735.0,Nikolaos Michelis,1786.0,FromCorner,Header,Miss,0.10099504142999649,False,primeira_liga,2026-12-11
+5887699,1185177.0,Tomás Domingos,1786.0,SetPiece,RightFoot,AttemptSaved,0.013907432556152344,False,primeira_liga,2026-12-11
+5887699,1209573.0,Paulinho,1786.0,RegularPlay,RightFoot,AttemptSaved,0.03860527649521828,False,primeira_liga,2026-12-11
+5887699,1209573.0,Paulinho,1786.0,RegularPlay,RightFoot,Miss,0.02493455447256565,False,primeira_liga,2026-12-11
+5887699,1274539.0,Soufiane Messeguem,1786.0,RegularPlay,LeftFoot,Miss,0.017412299290299416,False,primeira_liga,2026-12-11
+5887699,1274539.0,Soufiane Messeguem,1786.0,RegularPlay,LeftFoot,AttemptSaved,0.029875414445996284,False,primeira_liga,2026-12-11
+5887699,1401581.0,Álvaro Zamora,1786.0,RegularPlay,LeftFoot,Miss,0.10881561785936356,False,primeira_liga,2026-12-11
+5887699,1477850.0,Alejandro Mestanza,1786.0,RegularPlay,RightFoot,AttemptSaved,0.02732330746948719,False,primeira_liga,2026-12-11
+5887701,1459916.0,Tiago Brito,7842.0,FromCorner,Header,Goal,0.22278283536434174,False,primeira_liga,2026-12-12
+5887701,877568.0,Jordan Holsgrove,7842.0,SetPiece,LeftFoot,Goal,0.027812011539936066,False,primeira_liga,2026-12-12
+5887701,877568.0,Jordan Holsgrove,7842.0,RegularPlay,RightFoot,AttemptSaved,0.0243521761149168,False,primeira_liga,2026-12-12
+5887701,877568.0,Jordan Holsgrove,7842.0,FreeKick,LeftFoot,AttemptSaved,0.06907307356595993,False,primeira_liga,2026-12-12
+5887701,388514.0,Gonçalo Paciência,1567.0,SetPiece,Header,Miss,0.0621139258146286,False,primeira_liga,2026-12-12
+5887701,388514.0,Gonçalo Paciência,1567.0,RegularPlay,RightFoot,Miss,0.015561293810606003,False,primeira_liga,2026-12-12
+5887701,603808.0,João Carvalho,7842.0,RegularPlay,RightFoot,Miss,0.05871479585766792,False,primeira_liga,2026-12-12
+5887701,603808.0,João Carvalho,7842.0,RegularPlay,LeftFoot,Miss,0.16630345582962036,False,primeira_liga,2026-12-12
+5887701,741434.0,Pedro Pacheco,1567.0,SetPiece,Header,AttemptSaved,0.009763781912624836,False,primeira_liga,2026-12-12
+5887701,741434.0,Pedro Pacheco,1567.0,FromCorner,Header,Miss,0.057478006929159164,False,primeira_liga,2026-12-12
+5887701,741434.0,Pedro Pacheco,1567.0,FromCorner,Header,AttemptSaved,0.009750891476869583,False,primeira_liga,2026-12-12
+5887701,741434.0,Pedro Pacheco,1567.0,RegularPlay,RightFoot,AttemptSaved,0.01763971894979477,False,primeira_liga,2026-12-12
+5887701,917209.0,Guilherme Romão,1567.0,RegularPlay,Header,Miss,0.03685613349080086,False,primeira_liga,2026-12-12
+5887701,917209.0,Guilherme Romão,1567.0,FromCorner,RightFoot,AttemptSaved,0.22477321326732635,False,primeira_liga,2026-12-12
+5887701,917209.0,Guilherme Romão,1567.0,RegularPlay,Header,Miss,0.25749391317367554,False,primeira_liga,2026-12-12
+5887701,933639.0,Yanis Begraoui,7842.0,RegularPlay,RightFoot,Miss,0.179441899061203,False,primeira_liga,2026-12-12
+5887701,933639.0,Yanis Begraoui,7842.0,FastBreak,RightFoot,AttemptSaved,0.1699758917093277,False,primeira_liga,2026-12-12
+5887701,933639.0,Yanis Begraoui,7842.0,RegularPlay,LeftFoot,AttemptSaved,0.07199835032224655,False,primeira_liga,2026-12-12
+5887701,933639.0,Yanis Begraoui,7842.0,SetPiece,RightFoot,AttemptSaved,0.13296782970428467,False,primeira_liga,2026-12-12
+5887701,1044194.0,Vinícius,1567.0,RegularPlay,RightFoot,AttemptSaved,0.039235278964042664,False,primeira_liga,2026-12-12
+5887701,1072255.0,Welinton,1567.0,FromCorner,Header,AttemptSaved,0.03447581082582474,False,primeira_liga,2026-12-12
+5887701,1441892.0,Samuel Amissah,7842.0,SetPiece,Header,AttemptSaved,0.10138364881277084,False,primeira_liga,2026-12-12
+5887701,1507906.0,Vasconcelos,1567.0,RegularPlay,LeftFoot,AttemptSaved,0.01976495422422886,False,primeira_liga,2026-12-12
+5887701,1525452.0,Brenner,1567.0,RegularPlay,RightFoot,Miss,0.03799615427851677,False,primeira_liga,2026-12-12
+5887701,1525452.0,Brenner,1567.0,RegularPlay,RightFoot,Miss,0.03659588471055031,False,primeira_liga,2026-12-12
+5887701,1525452.0,Brenner,1567.0,RegularPlay,RightFoot,AttemptSaved,0.028627237305045128,False,primeira_liga,2026-12-12
+5887701,1525452.0,Brenner,1567.0,RegularPlay,RightFoot,Miss,0.1219993531703949,False,primeira_liga,2026-12-12
+5887701,1525452.0,Brenner,1567.0,RegularPlay,RightFoot,Miss,0.03073345310986042,False,primeira_liga,2026-12-12
+5887701,1759728.0,Djé Tavares,1567.0,SetPiece,Header,Miss,0.038706183433532715,False,primeira_liga,2026-12-12
+5887701,1759728.0,Djé Tavares,1567.0,RegularPlay,RightFoot,AttemptSaved,0.046825118362903595,False,primeira_liga,2026-12-12
+5887701,1759728.0,Djé Tavares,1567.0,FromCorner,Header,Miss,0.011322729289531708,False,primeira_liga,2026-12-12
+5887701,1801079.0,Léo Jacó,1567.0,RegularPlay,LeftFoot,AttemptSaved,0.11901263147592545,False,primeira_liga,2026-12-12
+5887701,1927888.0,Sorriso,1567.0,RegularPlay,RightFoot,AttemptSaved,0.03329058736562729,False,primeira_liga,2026-12-12
+5887701,1927888.0,Sorriso,1567.0,RegularPlay,RightFoot,AttemptSaved,0.021530546247959137,False,primeira_liga,2026-12-12
+5887703,1422964.0,Samuel Bamba,10212.0,RegularPlay,RightFoot,Goal,0.09371025115251541,False,primeira_liga,2026-12-12
+5887703,1195295.0,Tamble Monteiro,7841.0,RegularPlay,LeftFoot,Goal,0.22177360951900482,False,primeira_liga,2026-12-12
+5887703,1611573.0,Jalen Blesa,7841.0,RegularPlay,LeftFoot,Goal,0.8930376172065735,False,primeira_liga,2026-12-12
+5887703,937982.0,Vladan Danilović,10212.0,SetPiece,Header,Miss,0.03967535123229027,False,primeira_liga,2026-12-12
+5887703,955806.0,Romain Correia,10212.0,FromCorner,Header,Miss,0.08950761705636978,False,primeira_liga,2026-12-12
+5887703,955806.0,Romain Correia,10212.0,SetPiece,RightFoot,Miss,0.013039801269769669,False,primeira_liga,2026-12-12
+5887703,1021336.0,Brandon Aguilera,7841.0,RegularPlay,LeftFoot,Miss,0.017733333632349968,False,primeira_liga,2026-12-12
+5887703,1021336.0,Brandon Aguilera,7841.0,RegularPlay,LeftFoot,AttemptSaved,0.08202338218688965,False,primeira_liga,2026-12-12
+5887703,1067806.0,Dario Špikić,7841.0,RegularPlay,LeftFoot,Miss,0.06938263028860092,False,primeira_liga,2026-12-12
+5887703,1102246.0,Adrián Butzke,10212.0,RegularPlay,RightFoot,AttemptSaved,0.10404364764690399,False,primeira_liga,2026-12-12
+5887703,1102246.0,Adrián Butzke,10212.0,FromCorner,Header,Miss,0.10976380854845047,False,primeira_liga,2026-12-12
+5887703,1195295.0,Tamble Monteiro,7841.0,SetPiece,Header,AttemptSaved,0.082898810505867,False,primeira_liga,2026-12-12
+5887703,1289171.0,Gábor Szalai,10212.0,FromCorner,Header,AttemptSaved,0.16251152753829956,False,primeira_liga,2026-12-12
+5887703,1422964.0,Samuel Bamba,10212.0,FromCorner,LeftFoot,Miss,0.019932277500629425,False,primeira_liga,2026-12-12
+5887703,1422964.0,Samuel Bamba,10212.0,RegularPlay,RightFoot,AttemptSaved,0.04353394731879234,False,primeira_liga,2026-12-12
+5887703,1422964.0,Samuel Bamba,10212.0,RegularPlay,RightFoot,Miss,0.029285771772265434,False,primeira_liga,2026-12-12
+5887703,1437469.0,Martín Tejón,10212.0,ThrowInSetPiece,LeftFoot,AttemptSaved,0.3223021626472473,False,primeira_liga,2026-12-12
+5887703,1437469.0,Martín Tejón,10212.0,RegularPlay,RightFoot,AttemptSaved,0.035011015832424164,False,primeira_liga,2026-12-12
+5887703,1437469.0,Martín Tejón,10212.0,FromCorner,RightFoot,AttemptSaved,0.017536722123622894,False,primeira_liga,2026-12-12
+5887703,1437469.0,Martín Tejón,10212.0,FastBreak,RightFoot,AttemptSaved,0.028380297124385834,False,primeira_liga,2026-12-12
+5887703,1437469.0,Martín Tejón,10212.0,RegularPlay,RightFoot,Miss,0.05119728669524193,False,primeira_liga,2026-12-12
+5887703,1437469.0,Martín Tejón,10212.0,RegularPlay,RightFoot,AttemptSaved,0.14835980534553528,False,primeira_liga,2026-12-12
+5887703,1693611.0,Diogo Bezerra,7841.0,RegularPlay,RightFoot,Miss,0.02694188430905342,False,primeira_liga,2026-12-12
+5887702,1070776.0,Rodrigo Zalazar,9768.0,FreeKick,RightFoot,Goal,0.043754030019044876,False,primeira_liga,2026-12-12
+5887702,1070776.0,Rodrigo Zalazar,9768.0,RegularPlay,RightFoot,Goal,0.5461686849594116,False,primeira_liga,2026-12-12
+5887702,1070776.0,Rodrigo Zalazar,9768.0,RegularPlay,LeftFoot,Goal,0.19960159063339233,False,primeira_liga,2026-12-12
+5887702,1165710.0,Gonçalo Inácio,9768.0,SetPiece,LeftFoot,Goal,0.6563416123390198,False,primeira_liga,2026-12-12
+5887702,586719.0,Murilo,9764.0,FastBreak,LeftFoot,Miss,0.008799755945801735,False,primeira_liga,2026-12-12
+5887702,586719.0,Murilo,9764.0,Penalty,LeftFoot,AttemptSaved,0.7884,False,primeira_liga,2026-12-12
+5887702,586719.0,Murilo,9764.0,SetPiece,LeftFoot,Miss,0.49815893173217773,False,primeira_liga,2026-12-12
+5887702,792303.0,Luis Suárez,9768.0,RegularPlay,Header,AttemptSaved,0.03843355178833008,False,primeira_liga,2026-12-12
+5887702,792303.0,Luis Suárez,9768.0,SetPiece,RightFoot,Miss,0.02099592052400112,False,primeira_liga,2026-12-12
+5887702,899701.0,Fotis Ioannidis,9768.0,RegularPlay,LeftFoot,AttemptSaved,0.06606514751911163,False,primeira_liga,2026-12-12
+5887702,899701.0,Fotis Ioannidis,9768.0,RegularPlay,RightFoot,AttemptSaved,0.15785393118858337,False,primeira_liga,2026-12-12
+5887702,899701.0,Fotis Ioannidis,9768.0,RegularPlay,RightFoot,AttemptSaved,0.5007904767990112,False,primeira_liga,2026-12-12
+5887702,1088753.0,Geny Catamo,9768.0,RegularPlay,LeftFoot,AttemptSaved,0.022404136136174202,False,primeira_liga,2026-12-12
+5887702,1088753.0,Geny Catamo,9768.0,RegularPlay,LeftFoot,AttemptSaved,0.03250577300786972,False,primeira_liga,2026-12-12
+5887702,1119687.0,Georgios Vagiannidis,9768.0,RegularPlay,RightFoot,AttemptSaved,0.02133271098136902,False,primeira_liga,2026-12-12
+5887702,1160747.0,Joelson Fernandes,9764.0,RegularPlay,LeftFoot,Miss,0.018902622163295746,False,primeira_liga,2026-12-12
+5887702,1339345.0,Issa Doumbia,9768.0,RegularPlay,RightFoot,AttemptSaved,0.03162301704287529,False,primeira_liga,2026-12-12
+5887702,1470001.0,Santi García,9764.0,FromCorner,Header,AttemptSaved,0.09697406738996506,False,primeira_liga,2026-12-12
+5887702,1470001.0,Santi García,9764.0,RegularPlay,LeftFoot,Miss,0.0690174326300621,False,primeira_liga,2026-12-12
+5887702,1648470.0,Eduardo Felicíssimo,9768.0,RegularPlay,RightFoot,AttemptSaved,0.019191889092326164,False,primeira_liga,2026-12-12
+5887702,1663855.0,João Simões,9768.0,RegularPlay,LeftFoot,AttemptSaved,0.23960764706134796,False,primeira_liga,2026-12-12
+5887702,1676895.0,Mohamed Bamba,9764.0,RegularPlay,LeftFoot,Post,0.02277466654777527,False,primeira_liga,2026-12-12
+5887702,1676895.0,Mohamed Bamba,9764.0,IndividualPlay,LeftFoot,Miss,0.01695886440575123,False,primeira_liga,2026-12-12
+5887700,1367941.0,Markus Gustav Jensen,10214.0,RegularPlay,RightFoot,Goal,0.030642004683613777,False,primeira_liga,2026-12-13
+5887700,309353.0,Seba Pérez,212821.0,SetPiece,RightFoot,Miss,0.021846024319529533,False,primeira_liga,2026-12-13
+5887700,927102.0,Min-Kyu Song,10214.0,FromCorner,RightFoot,AttemptSaved,0.040760334581136703,False,primeira_liga,2026-12-13
+5887700,1088053.0,Miguel Baeza,10214.0,FastBreak,LeftFoot,Miss,0.14251920580863953,False,primeira_liga,2026-12-13
+5887700,1088053.0,Miguel Baeza,10214.0,FreeKick,LeftFoot,AttemptSaved,0.027592062950134277,False,primeira_liga,2026-12-13
+5887700,1088053.0,Miguel Baeza,10214.0,SetPiece,LeftFoot,AttemptSaved,0.01225251704454422,False,primeira_liga,2026-12-13
+5887700,1088053.0,Miguel Baeza,10214.0,RegularPlay,Header,AttemptSaved,0.18312117457389832,False,primeira_liga,2026-12-13
+5887700,1188577.0,João Goulart,212821.0,FromCorner,Header,AttemptSaved,0.0590619258582592,False,primeira_liga,2026-12-13
+5887700,1192386.0,Henrique Araújo,212821.0,RegularPlay,LeftFoot,Miss,0.8074332475662231,False,primeira_liga,2026-12-13
+5887700,1192386.0,Henrique Araújo,212821.0,RegularPlay,Header,Miss,0.08764662593603134,False,primeira_liga,2026-12-13
+5887700,1192386.0,Henrique Araújo,212821.0,RegularPlay,Header,Miss,0.08574929088354111,False,primeira_liga,2026-12-13
+5887700,1442442.0,Pedro Silva Rosas,212821.0,RegularPlay,LeftFoot,AttemptSaved,0.03538044914603233,False,primeira_liga,2026-12-13
+5887700,1442442.0,Pedro Silva Rosas,212821.0,RegularPlay,RightFoot,AttemptSaved,0.3663053810596466,False,primeira_liga,2026-12-13
+5887700,1526558.0,Selvi Clua,212821.0,RegularPlay,LeftFoot,AttemptSaved,0.03127727285027504,False,primeira_liga,2026-12-13
+5887700,1526558.0,Selvi Clua,212821.0,SetPiece,Header,Miss,0.10783275216817856,False,primeira_liga,2026-12-13
+5887700,1665354.0,Benjamin Pauwels,212821.0,FastBreak,RightFoot,AttemptSaved,0.03818540275096893,False,primeira_liga,2026-12-13
+5887700,1665354.0,Benjamin Pauwels,212821.0,RegularPlay,RightFoot,AttemptSaved,0.03376230224967003,False,primeira_liga,2026-12-13
+5887704,1558824.0,Songa Chipyoka,8348.0,FastBreak,LeftFoot,Goal,0.45915451645851135,False,primeira_liga,2026-12-13
+5887704,1313374.0,Leonardo Vonić,8348.0,FromCorner,RightFoot,Goal,0.15491844713687897,False,primeira_liga,2026-12-13
+5887704,1169353.0,Georgios Koutsias,1634.0,RegularPlay,Header,Goal,0.5057748556137085,False,primeira_liga,2026-12-13
+5887704,1324047.0,Víctor Rofino,1634.0,FromCorner,Header,Goal,0.0657033696770668,False,primeira_liga,2026-12-13
+5887704,1169353.0,Georgios Koutsias,1634.0,RegularPlay,LeftFoot,AttemptSaved,0.08101635426282883,False,primeira_liga,2026-12-13
+5887704,1208987.0,Óscar Aranda,1634.0,RegularPlay,RightFoot,AttemptSaved,0.01253725029528141,False,primeira_liga,2026-12-13
+5887704,1208987.0,Óscar Aranda,1634.0,RegularPlay,RightFoot,AttemptSaved,0.08067215979099274,False,primeira_liga,2026-12-13
+5887704,1313374.0,Leonardo Vonić,8348.0,RegularPlay,LeftFoot,AttemptSaved,0.011780068278312683,False,primeira_liga,2026-12-13
+5887704,1324047.0,Víctor Rofino,1634.0,FromCorner,Header,Miss,0.06412076950073242,False,primeira_liga,2026-12-13
+5887704,1324047.0,Víctor Rofino,1634.0,ThrowInSetPiece,Header,Miss,0.011224671266973019,False,primeira_liga,2026-12-13
+5887704,1367043.0,João Veloso,8348.0,RegularPlay,RightFoot,AttemptSaved,0.01796467788517475,False,primeira_liga,2026-12-13
+5887704,1418639.0,Tiago Andrade,8348.0,RegularPlay,RightFoot,AttemptSaved,0.025152837857604027,False,primeira_liga,2026-12-13
+5887704,1783963.0,Umar Abubakar,1634.0,RegularPlay,RightFoot,Miss,0.09076076745986938,False,primeira_liga,2026-12-13
+5887704,1783963.0,Umar Abubakar,1634.0,RegularPlay,Header,Miss,0.5089312791824341,False,primeira_liga,2026-12-13
+5887704,1791693.0,Álvaro Martínez,8348.0,FreeKick,LeftFoot,AttemptSaved,0.054709650576114655,False,primeira_liga,2026-12-13
+5887707,1413628.0,Gonçalo Nogueira,7844.0,RegularPlay,RightFoot,Goal,0.021268324926495552,False,primeira_liga,2026-12-13
+5887707,667952.0,Samu,7844.0,RegularPlay,LeftFoot,Goal,0.17022064328193665,False,primeira_liga,2026-12-13
+5887707,1305565.0,Dawda Camara,9780.0,RegularPlay,LeftFoot,Goal,0.6436289548873901,False,primeira_liga,2026-12-13
+5887707,667952.0,Samu,7844.0,RegularPlay,LeftFoot,AttemptSaved,0.025198061019182205,False,primeira_liga,2026-12-13
+5887707,819916.0,André Vidigal,9780.0,FromCorner,RightFoot,AttemptSaved,0.011600456200540066,False,primeira_liga,2026-12-13
+5887707,1127007.0,Chiquinho,9780.0,FreeKick,RightFoot,Miss,0.03394223749637604,False,primeira_liga,2026-12-13
+5887707,1127007.0,Chiquinho,9780.0,RegularPlay,RightFoot,AttemptSaved,0.10207758843898773,False,primeira_liga,2026-12-13
+5887707,1190493.0,Alioune Ndoye,7844.0,FromCorner,Header,AttemptSaved,0.07646768540143967,False,primeira_liga,2026-12-13
+5887707,1190493.0,Alioune Ndoye,7844.0,FromCorner,Header,Miss,0.046662990003824234,False,primeira_liga,2026-12-13
+5887707,1305565.0,Dawda Camara,9780.0,RegularPlay,RightFoot,AttemptSaved,0.03193104639649391,False,primeira_liga,2026-12-13
+5887707,1305565.0,Dawda Camara,9780.0,FromCorner,Header,Miss,0.17438578605651855,False,primeira_liga,2026-12-13
+5887707,1305565.0,Dawda Camara,9780.0,RegularPlay,RightFoot,AttemptSaved,0.106517493724823,False,primeira_liga,2026-12-13
+5887707,1316124.0,Matheus França,9780.0,RegularPlay,LeftFoot,AttemptSaved,0.03593388944864273,False,primeira_liga,2026-12-13
+5887707,1316124.0,Matheus França,9780.0,RegularPlay,Header,Miss,0.08581181615591049,False,primeira_liga,2026-12-13
+5887707,1393510.0,Gustavo Silva,7844.0,RegularPlay,Header,AttemptSaved,0.16802066564559937,False,primeira_liga,2026-12-13
+5887707,1447414.0,Julián Martínez,9780.0,SetPiece,Header,Miss,0.015115998685359955,False,primeira_liga,2026-12-13
+5887707,1562034.0,Steven Baseya,9780.0,SetPiece,Header,Miss,0.11916594952344894,False,primeira_liga,2026-12-13
+5887707,1670614.0,Isaac James,9780.0,FromCorner,LeftFoot,AttemptSaved,0.009119568392634392,False,primeira_liga,2026-12-13
+5887707,1681988.0,Ahmed Sidibé,7844.0,FromCorner,OtherBodyParts,Miss,0.12464700639247894,False,primeira_liga,2026-12-13
+5887707,1876835.0,Tomas Rodrigues,7844.0,SetPiece,LeftFoot,AttemptSaved,0.011455494910478592,False,primeira_liga,2026-12-13
+5887707,1876835.0,Tomas Rodrigues,7844.0,SetPiece,LeftFoot,Miss,0.06474119424819946,False,primeira_liga,2026-12-13
+5887705,1436856.0,Victor Froholdt,9773.0,RegularPlay,Header,Goal,0.3794174790382385,False,primeira_liga,2026-12-13
+5887705,1436856.0,Victor Froholdt,9773.0,RegularPlay,RightFoot,Goal,0.7045813798904419,False,primeira_liga,2026-12-13
+5887705,1414859.0,Samuel Aghehowa,9773.0,RegularPlay,LeftFoot,Goal,0.09957465529441833,False,primeira_liga,2026-12-13
+5887705,1072454.0,Kevin Höög Jansson,1074320.0,SetPiece,LeftFoot,Goal,0.1191430538892746,False,primeira_liga,2026-12-13
+5887705,957122.0,Ianis Stoica,1074320.0,RegularPlay,RightFoot,Goal,0.1107327938079834,False,primeira_liga,2026-12-13
+5887705,1436856.0,Victor Froholdt,9773.0,RegularPlay,LeftFoot,AttemptSaved,0.15791727602481842,False,primeira_liga,2026-12-13
+5887705,1436856.0,Victor Froholdt,9773.0,FromCorner,LeftFoot,AttemptSaved,0.032578885555267334,False,primeira_liga,2026-12-13
+5887705,388523.0,André Silva,9773.0,RegularPlay,LeftFoot,Miss,0.02859153226017952,False,primeira_liga,2026-12-13
+5887705,388523.0,André Silva,9773.0,FromCorner,Header,AttemptSaved,0.02102728746831417,False,primeira_liga,2026-12-13
+5887705,388523.0,André Silva,9773.0,RegularPlay,LeftFoot,Miss,0.03568868339061737,False,primeira_liga,2026-12-13
+5887705,388523.0,André Silva,9773.0,RegularPlay,RightFoot,AttemptSaved,0.12872286140918732,False,primeira_liga,2026-12-13
+5887705,1021834.0,Jakub Kiwior,9773.0,FromCorner,Header,Miss,0.019648302346467972,False,primeira_liga,2026-12-13
+5887705,1116734.0,Gabriel Veiga,9773.0,FreeKick,RightFoot,AttemptSaved,0.040510859340429306,False,primeira_liga,2026-12-13
+5887705,1116734.0,Gabriel Veiga,9773.0,RegularPlay,RightFoot,AttemptSaved,0.036211609840393066,False,primeira_liga,2026-12-13
+5887705,1116734.0,Gabriel Veiga,9773.0,RegularPlay,RightFoot,Miss,0.1328229159116745,False,primeira_liga,2026-12-13
+5887705,1118195.0,Luan Patrick,1074320.0,SetPiece,RightFoot,Miss,0.2559201121330261,False,primeira_liga,2026-12-13
+5887705,1186684.0,Alan Varela,9773.0,RegularPlay,LeftFoot,AttemptSaved,0.06108032912015915,False,primeira_liga,2026-12-13
+5887705,1186684.0,Alan Varela,9773.0,RegularPlay,RightFoot,Miss,0.026780009269714355,False,primeira_liga,2026-12-13
+5887705,1186684.0,Alan Varela,9773.0,RegularPlay,RightFoot,AttemptSaved,0.019601499661803246,False,primeira_liga,2026-12-13
+5887705,1356804.0,Tom Moustier,1074320.0,RegularPlay,RightFoot,AttemptSaved,0.041719451546669006,False,primeira_liga,2026-12-13
+5887705,1362632.0,Leandro Antonetti,1074320.0,SetPiece,Header,Miss,0.07670373469591141,False,primeira_liga,2026-12-13
+5887705,1362632.0,Leandro Antonetti,1074320.0,SetPiece,RightFoot,Miss,0.02733759582042694,False,primeira_liga,2026-12-13
+5887705,1404949.0,Martim Fernandes,9773.0,RegularPlay,RightFoot,Miss,0.1335993856191635,False,primeira_liga,2026-12-13
+5887705,1404949.0,Martim Fernandes,9773.0,RegularPlay,RightFoot,AttemptSaved,0.015411869622766972,False,primeira_liga,2026-12-13
+5887705,1414859.0,Samuel Aghehowa,9773.0,RegularPlay,RightFoot,AttemptSaved,0.092939093708992,False,primeira_liga,2026-12-13
+5887705,1647807.0,Oskar Pietuszewski,9773.0,RegularPlay,RightFoot,AttemptSaved,0.1284698098897934,False,primeira_liga,2026-12-13
+5887705,1653548.0,Alisson Jesus,1074320.0,SetPiece,LeftFoot,Miss,0.18502166867256165,False,primeira_liga,2026-12-13
+5887705,1796175.0,Henrique Poniewas,1074320.0,RegularPlay,RightFoot,Miss,0.2504231333732605,False,primeira_liga,2026-12-13
+5887705,1796175.0,Henrique Poniewas,1074320.0,RegularPlay,Header,Miss,0.03231939673423767,False,primeira_liga,2026-12-13
+5887706,1228558.0,Andreas Schjelderup,9772.0,RegularPlay,RightFoot,Goal,0.07460211217403412,False,primeira_liga,2026-12-14
+5887706,1486264.0,Claudio Echeverri,9772.0,RegularPlay,RightFoot,Goal,0.4731694757938385,False,primeira_liga,2026-12-14
+5887706,524434.0,João Palhinha,9772.0,RegularPlay,RightFoot,Goal,0.9010078310966492,False,primeira_liga,2026-12-14
+5887706,1159237.0,Pau Víctor,10264.0,RegularPlay,RightFoot,Goal,0.09491273015737534,False,primeira_liga,2026-12-14
+5887706,432591.0,Ricardo Horta,10264.0,RegularPlay,RightFoot,Goal,0.026660066097974777,False,primeira_liga,2026-12-14
+5887706,524434.0,João Palhinha,9772.0,RegularPlay,Header,AttemptSaved,0.05689429119229317,False,primeira_liga,2026-12-14
+5887706,524434.0,João Palhinha,9772.0,RegularPlay,Header,AttemptSaved,0.076877161860466,False,primeira_liga,2026-12-14
+5887706,477023.0,Rafa Silva,9772.0,RegularPlay,RightFoot,Miss,0.47094446420669556,False,primeira_liga,2026-12-14
+5887706,477023.0,Rafa Silva,9772.0,RegularPlay,RightFoot,AttemptSaved,0.09233210235834122,False,primeira_liga,2026-12-14
+5887706,488412.0,Clément Lenglet,9772.0,FromCorner,Header,Miss,0.030422981828451157,False,primeira_liga,2026-12-14
+5887706,488412.0,Clément Lenglet,9772.0,FromCorner,Header,AttemptSaved,0.07357262074947357,False,primeira_liga,2026-12-14
+5887706,488412.0,Clément Lenglet,9772.0,FromCorner,LeftFoot,Miss,0.07787995040416718,False,primeira_liga,2026-12-14
+5887706,637749.0,Vangelis Pavlidis,9772.0,RegularPlay,RightFoot,AttemptSaved,0.05368742719292641,False,primeira_liga,2026-12-14
+5887706,637749.0,Vangelis Pavlidis,9772.0,RegularPlay,LeftFoot,AttemptSaved,0.10932577401399612,False,primeira_liga,2026-12-14
+5887706,637749.0,Vangelis Pavlidis,9772.0,FastBreak,LeftFoot,Miss,0.08038435876369476,False,primeira_liga,2026-12-14
+5887706,637749.0,Vangelis Pavlidis,9772.0,FromCorner,Header,Miss,0.05597474426031113,False,primeira_liga,2026-12-14
+5887706,688876.0,Dodi Lukébakio,9772.0,RegularPlay,LeftFoot,AttemptSaved,0.01894892193377018,False,primeira_liga,2026-12-14
+5887706,1085674.0,Samuel Dahl,9772.0,FromCorner,LeftFoot,Miss,0.01131050568073988,False,primeira_liga,2026-12-14
+5887706,1159237.0,Pau Víctor,10264.0,RegularPlay,RightFoot,AttemptSaved,0.03948294371366501,False,primeira_liga,2026-12-14
+5887706,1159237.0,Pau Víctor,10264.0,RegularPlay,LeftFoot,AttemptSaved,0.027723295614123344,False,primeira_liga,2026-12-14
+5887706,1159237.0,Pau Víctor,10264.0,RegularPlay,RightFoot,AttemptSaved,0.024795636534690857,False,primeira_liga,2026-12-14
+5887706,1203886.0,Sergio Barcia,10264.0,FromCorner,Header,AttemptSaved,0.0271313339471817,False,primeira_liga,2026-12-14
+5887706,1228558.0,Andreas Schjelderup,9772.0,RegularPlay,LeftFoot,AttemptSaved,0.0862896740436554,False,primeira_liga,2026-12-14
+5887706,1228558.0,Andreas Schjelderup,9772.0,RegularPlay,LeftFoot,AttemptSaved,0.14350678026676178,False,primeira_liga,2026-12-14
+5887706,1292369.0,Jean-Baptiste Gorby,10264.0,IndividualPlay,LeftFoot,AttemptSaved,0.01765214279294014,False,primeira_liga,2026-12-14
+5887706,1318686.0,Alessandro Circati,9772.0,FromCorner,Header,AttemptSaved,0.07169660180807114,False,primeira_liga,2026-12-14
+5887706,1318686.0,Alessandro Circati,9772.0,FromCorner,Header,AttemptSaved,0.02060670219361782,False,primeira_liga,2026-12-14
+5887706,1363660.0,Gianluca Prestianni,9772.0,FastBreak,RightFoot,Miss,0.037609003484249115,False,primeira_liga,2026-12-14
+5887706,1363660.0,Gianluca Prestianni,9772.0,RegularPlay,RightFoot,Miss,0.015514036640524864,False,primeira_liga,2026-12-14
+5887706,1363660.0,Gianluca Prestianni,9772.0,FastBreak,RightFoot,AttemptSaved,0.5847159028053284,False,primeira_liga,2026-12-14
+5887706,1363660.0,Gianluca Prestianni,9772.0,RegularPlay,RightFoot,Miss,0.1679985523223877,False,primeira_liga,2026-12-14
+5887706,1363660.0,Gianluca Prestianni,9772.0,RegularPlay,RightFoot,Miss,0.030080340802669525,False,primeira_liga,2026-12-14
+5887706,1363660.0,Gianluca Prestianni,9772.0,RegularPlay,RightFoot,AttemptSaved,0.025519343093037605,False,primeira_liga,2026-12-14
+5887706,1366937.0,Jovan Milošević,10264.0,FastBreak,RightFoot,AttemptSaved,0.06566914170980453,False,primeira_liga,2026-12-14
+5887706,1366937.0,Jovan Milošević,10264.0,SetPiece,RightFoot,Miss,0.05779784545302391,False,primeira_liga,2026-12-14
+5887706,1486264.0,Claudio Echeverri,9772.0,RegularPlay,LeftFoot,Miss,0.47452422976493835,False,primeira_liga,2026-12-14
+5887706,1521234.0,Diogo Travassos,10264.0,RegularPlay,RightFoot,AttemptSaved,0.03967112675309181,False,primeira_liga,2026-12-14
+5887706,1521234.0,Diogo Travassos,10264.0,FromCorner,RightFoot,Miss,0.005530211143195629,False,primeira_liga,2026-12-14
+5887706,1797160.0,Flinto Costa,10264.0,FastBreak,LeftFoot,AttemptSaved,0.04721617326140404,False,primeira_liga,2026-12-14
+5105073,1086551.0,Ole Blomberg,8402.0,Penalty,RightFoot,Goal,0.7884,False,eliteserien,2026-12-13
+5105073,1086551.0,Ole Blomberg,8402.0,RegularPlay,LeftFoot,Miss,0.5650532245635986,False,eliteserien,2026-12-13
+5105073,310763.0,Ulrik Saltnes,8402.0,RegularPlay,LeftFoot,AttemptSaved,0.07944133877754211,False,eliteserien,2026-12-13
+5105073,310763.0,Ulrik Saltnes,8402.0,RegularPlay,RightFoot,Miss,0.2083185911178589,False,eliteserien,2026-12-13
+5105073,310763.0,Ulrik Saltnes,8402.0,RegularPlay,Header,Miss,0.0831771269440651,False,eliteserien,2026-12-13
+5105073,310763.0,Ulrik Saltnes,8402.0,FromCorner,RightFoot,AttemptSaved,0.04971817880868912,False,eliteserien,2026-12-13
+5105073,310765.0,Marius Lode,8509.0,RegularPlay,RightFoot,Miss,0.035010792315006256,False,eliteserien,2026-12-13
+5105073,313821.0,Bjørn Inge Utvik,8509.0,FromCorner,RightFoot,AttemptSaved,0.03584562614560127,False,eliteserien,2026-12-13
+5105073,530635.0,Patrick Berg,8402.0,RegularPlay,RightFoot,AttemptSaved,0.03727021440863609,False,eliteserien,2026-12-13
+5105073,530635.0,Patrick Berg,8402.0,RegularPlay,RightFoot,Miss,0.04256131872534752,False,eliteserien,2026-12-13
+5105073,532090.0,Sondre Sørli,8509.0,RegularPlay,RightFoot,Miss,0.04181673377752304,False,eliteserien,2026-12-13
+5105073,535466.0,Sigurd Rosted,8509.0,RegularPlay,Header,Miss,0.04007299244403839,False,eliteserien,2026-12-13
+5105073,540975.0,Sondre Brunstad Fet,8402.0,RegularPlay,LeftFoot,AttemptSaved,0.21002183854579926,False,eliteserien,2026-12-13
+5105073,540975.0,Sondre Brunstad Fet,8402.0,FromCorner,Header,Miss,0.09409789741039276,False,eliteserien,2026-12-13
+5105073,615292.0,Andreas Helmersen,8402.0,RegularPlay,LeftFoot,Miss,0.20996657013893127,False,eliteserien,2026-12-13
+5105073,741397.0,Jens Petter Hauge,8402.0,RegularPlay,RightFoot,Miss,0.05841947719454765,False,eliteserien,2026-12-13
+5105073,741397.0,Jens Petter Hauge,8402.0,RegularPlay,RightFoot,AttemptSaved,0.0746418759226799,False,eliteserien,2026-12-13
+5105073,741397.0,Jens Petter Hauge,8402.0,RegularPlay,RightFoot,Miss,0.191582590341568,False,eliteserien,2026-12-13
+5105073,837066.0,Ola Brynhildsen,8402.0,RegularPlay,LeftFoot,Miss,0.3835454285144806,False,eliteserien,2026-12-13
+5105073,837066.0,Ola Brynhildsen,8402.0,FromCorner,Header,AttemptSaved,0.08781511336565018,False,eliteserien,2026-12-13
+5105073,917774.0,Odin Lurås Bjørtuft,8402.0,FromCorner,Header,Miss,0.035561129450798035,False,eliteserien,2026-12-13
+5105073,1099476.0,Daniel Seland Karlsbakk,8509.0,RegularPlay,RightFoot,AttemptSaved,0.017691602930426598,False,eliteserien,2026-12-13
+5105073,1099476.0,Daniel Seland Karlsbakk,8509.0,SetPiece,RightFoot,AttemptSaved,0.022250741720199585,False,eliteserien,2026-12-13
+5105073,1377069.0,Victor Halvorsen,8509.0,FromCorner,LeftFoot,AttemptSaved,0.03151705116033554,False,eliteserien,2026-12-13
+5105073,1795443.0,Bop Gueye,8509.0,RegularPlay,LeftFoot,AttemptSaved,0.06865920126438141,False,eliteserien,2026-12-13
+5105074,630288.0,Philip Sandvik Aukland,8404.0,FromCorner,Header,Goal,0.1513611227273941,False,eliteserien,2026-12-13
+5105074,1050658.0,Jakob Nyland Ørsahl,8404.0,RegularPlay,LeftFoot,Goal,0.09371025115251541,False,eliteserien,2026-12-13
+5105074,313825.0,Bård Finne,8468.0,RegularPlay,RightFoot,AttemptSaved,0.07700981199741364,False,eliteserien,2026-12-13
+5105074,313825.0,Bård Finne,8468.0,FromCorner,RightFoot,AttemptSaved,0.05704280361533165,False,eliteserien,2026-12-13
+5105074,313825.0,Bård Finne,8468.0,RegularPlay,RightFoot,Miss,0.08649411052465439,False,eliteserien,2026-12-13
+5105074,313825.0,Bård Finne,8468.0,RegularPlay,RightFoot,AttemptSaved,0.0883764773607254,False,eliteserien,2026-12-13
+5105074,313825.0,Bård Finne,8468.0,RegularPlay,RightFoot,AttemptSaved,0.1030173972249031,False,eliteserien,2026-12-13
+5105074,313825.0,Bård Finne,8468.0,FromCorner,Header,Miss,0.12259196490049362,False,eliteserien,2026-12-13
+5105074,533370.0,Kristian Eriksen,8468.0,RegularPlay,LeftFoot,Miss,0.2250763177871704,False,eliteserien,2026-12-13
+5105074,538644.0,Joachim Soltvedt,8468.0,RegularPlay,LeftFoot,Miss,0.06643102318048477,False,eliteserien,2026-12-13
+5105074,630366.0,Niklas Castro,8468.0,RegularPlay,RightFoot,AttemptSaved,0.011631119064986706,False,eliteserien,2026-12-13
+5105074,630366.0,Niklas Castro,8468.0,Penalty,RightFoot,AttemptSaved,0.7884,False,eliteserien,2026-12-13
+5105074,630366.0,Niklas Castro,8468.0,RegularPlay,RightFoot,AttemptSaved,0.02717268466949463,False,eliteserien,2026-12-13
+5105074,683355.0,Sævar Atli Magnússon,8468.0,FromCorner,Header,Miss,0.030480889603495598,False,eliteserien,2026-12-13
+5105074,683355.0,Sævar Atli Magnússon,8468.0,RegularPlay,LeftFoot,AttemptSaved,0.18473945558071136,False,eliteserien,2026-12-13
+5105074,1050658.0,Jakob Nyland Ørsahl,8404.0,RegularPlay,RightFoot,Miss,0.03583211451768875,False,eliteserien,2026-12-13
+5105074,1050658.0,Jakob Nyland Ørsahl,8404.0,FreeKick,LeftFoot,AttemptSaved,0.04605733975768089,False,eliteserien,2026-12-13
+5105074,1083890.0,Neraysho Kasanwirjo,8468.0,RegularPlay,LeftFoot,Miss,0.01988181099295616,False,eliteserien,2026-12-13
+5105074,1088860.0,Eggert Guðmundsson,8468.0,RegularPlay,RightFoot,Miss,0.019092982634902,False,eliteserien,2026-12-13
+5105074,1159521.0,Paul Ngongo Iversen,8404.0,RegularPlay,RightFoot,AttemptSaved,0.04749637842178345,False,eliteserien,2026-12-13
+5105074,1159521.0,Paul Ngongo Iversen,8404.0,RegularPlay,RightFoot,Miss,0.38602906465530396,False,eliteserien,2026-12-13
+5105074,1159521.0,Paul Ngongo Iversen,8404.0,RegularPlay,RightFoot,AttemptSaved,0.07995912432670593,False,eliteserien,2026-12-13
+5105074,1186576.0,Noah Holm,8468.0,FromCorner,OtherBodyParts,Miss,0.04640071094036102,False,eliteserien,2026-12-13
+5105074,1186576.0,Noah Holm,8468.0,RegularPlay,Header,AttemptSaved,0.08729735016822815,False,eliteserien,2026-12-13
+5105074,1192981.0,Mathias Christensen,8404.0,FromCorner,LeftFoot,Miss,0.028763744980096817,False,eliteserien,2026-12-13
+5105074,1321578.0,Elias Heggland Myrlid,8404.0,RegularPlay,RightFoot,Miss,0.01174131315201521,False,eliteserien,2026-12-13
+5105074,1321578.0,Elias Heggland Myrlid,8404.0,FastBreak,RightFoot,AttemptSaved,0.019924864172935486,False,eliteserien,2026-12-13
+5105074,1460652.0,Endre Osenbroch,8404.0,RegularPlay,RightFoot,AttemptSaved,0.08806271106004715,False,eliteserien,2026-12-13
+5105074,1460660.0,Simen Haram,8404.0,FromCorner,RightFoot,Miss,0.056553006172180176,False,eliteserien,2026-12-13
+5105074,1991108.0,Brage Haugen,8468.0,RegularPlay,LeftFoot,Miss,0.13403505086898804,False,eliteserien,2026-12-13
+5105075,1746764.0,Gabriel Wesseh,8417.0,FastBreak,LeftFoot,Goal,0.21947035193443298,False,eliteserien,2026-12-13
+5105075,1250883.0,Benjamin Thoresen Faraas,8417.0,RegularPlay,RightFoot,Goal,0.6161746382713318,False,eliteserien,2026-12-13
+5105075,1347272.0,Trent Koné-Doherty,9917.0,RegularPlay,RightFoot,Goal,0.6330634951591492,False,eliteserien,2026-12-13
+5105075,1452620.0,Oskar Spiten-Nysæter,9917.0,RegularPlay,RightFoot,Goal,0.18380890786647797,False,eliteserien,2026-12-13
+5105075,1452620.0,Oskar Spiten-Nysæter,9917.0,RegularPlay,RightFoot,AttemptSaved,0.07181771099567413,False,eliteserien,2026-12-13
+5105075,1452620.0,Oskar Spiten-Nysæter,9917.0,RegularPlay,LeftFoot,AttemptSaved,0.31261128187179565,False,eliteserien,2026-12-13
+5105075,1452620.0,Oskar Spiten-Nysæter,9917.0,RegularPlay,RightFoot,Miss,0.03563296049833298,False,eliteserien,2026-12-13
+5105075,1452620.0,Oskar Spiten-Nysæter,9917.0,RegularPlay,RightFoot,AttemptSaved,0.14395388960838318,False,eliteserien,2026-12-13
+5105075,538279.0,Sondre Sørløkk,8417.0,RegularPlay,RightFoot,Miss,0.053537897765636444,False,eliteserien,2026-12-13
+5105075,538279.0,Sondre Sørløkk,8417.0,RegularPlay,RightFoot,Miss,0.09522735327482224,False,eliteserien,2026-12-13
+5105075,538279.0,Sondre Sørløkk,8417.0,RegularPlay,Header,Miss,0.17812611162662506,False,eliteserien,2026-12-13
+5105075,936341.0,Solomon Owusu,8417.0,RegularPlay,RightFoot,AttemptSaved,0.01174131315201521,False,eliteserien,2026-12-13
+5105075,936341.0,Solomon Owusu,8417.0,FromCorner,RightFoot,AttemptSaved,0.026988111436367035,False,eliteserien,2026-12-13
+5105075,1250883.0,Benjamin Thoresen Faraas,8417.0,RegularPlay,LeftFoot,AttemptSaved,0.027790050953626633,False,eliteserien,2026-12-13
+5105075,1281067.0,Sivert Hansen,9917.0,FromCorner,Header,Miss,0.027944425120949745,False,eliteserien,2026-12-13
+5105075,1347272.0,Trent Koné-Doherty,9917.0,RegularPlay,Header,AttemptSaved,0.2094452828168869,False,eliteserien,2026-12-13
+5105075,1347272.0,Trent Koné-Doherty,9917.0,FastBreak,RightFoot,Miss,0.16215987503528595,False,eliteserien,2026-12-13
+5105075,1381031.0,Sondre Milian Granaas,9917.0,FastBreak,RightFoot,AttemptSaved,0.47574344277381897,False,eliteserien,2026-12-13
+5105075,1381031.0,Sondre Milian Granaas,9917.0,RegularPlay,LeftFoot,Miss,0.2102615088224411,False,eliteserien,2026-12-13
+5105075,1381031.0,Sondre Milian Granaas,9917.0,FromCorner,RightFoot,AttemptSaved,0.0439155176281929,False,eliteserien,2026-12-13
+5105075,1430375.0,Max Nilsson,8417.0,SetPiece,Header,Miss,0.0171586312353611,False,eliteserien,2026-12-13
+5105075,1509545.0,Jalal Abdullai,9917.0,FromCorner,Header,Miss,0.17919331789016724,False,eliteserien,2026-12-13
+5105075,1509545.0,Jalal Abdullai,9917.0,RegularPlay,LeftFoot,Miss,0.05700024217367172,False,eliteserien,2026-12-13
+5105075,1509545.0,Jalal Abdullai,9917.0,RegularPlay,LeftFoot,AttemptSaved,0.17259521782398224,False,eliteserien,2026-12-13
+5105075,1509545.0,Jalal Abdullai,9917.0,RegularPlay,Header,AttemptSaved,0.08056293427944183,False,eliteserien,2026-12-13
+5105075,1631259.0,Jakub Jezierski,8417.0,RegularPlay,RightFoot,Miss,0.07901012152433395,False,eliteserien,2026-12-13
+5105075,1680659.0,Samukele Kabini,9917.0,RegularPlay,LeftFoot,AttemptSaved,0.16048531234264374,False,eliteserien,2026-12-13
+5105075,1746764.0,Gabriel Wesseh,8417.0,FreeKick,LeftFoot,AttemptSaved,0.046600982546806335,False,eliteserien,2026-12-13
+5105075,1746764.0,Gabriel Wesseh,8417.0,RegularPlay,Header,Miss,0.05180997774004936,False,eliteserien,2026-12-13
+5105075,1777625.0,Liam West,8417.0,RegularPlay,LeftFoot,AttemptSaved,0.09909369796514511,False,eliteserien,2026-12-13
+5105076,1295653.0,Heine Åsen Larsen,8608.0,RegularPlay,RightFoot,Goal,0.12088902294635773,False,eliteserien,2026-12-13
+5105076,635465.0,Morten Bjørlo,8608.0,RegularPlay,RightFoot,Goal,0.2419741302728653,False,eliteserien,2026-12-13
+5105076,837334.0,Lars Olden Larsen,8608.0,RegularPlay,LeftFoot,Goal,0.2738592326641083,False,eliteserien,2026-12-13
+5105076,635465.0,Morten Bjørlo,8608.0,RegularPlay,LeftFoot,Miss,0.04345417022705078,False,eliteserien,2026-12-13
+5105076,635465.0,Morten Bjørlo,8608.0,ThrowInSetPiece,RightFoot,AttemptSaved,0.10920421034097672,False,eliteserien,2026-12-13
+5105076,28115.0,Ruben Yttergård Jenssen,8608.0,RegularPlay,RightFoot,AttemptSaved,0.08575766533613205,False,eliteserien,2026-12-13
+5105076,120432.0,Fredrik Gulbrandsen,8476.0,FromCorner,RightFoot,AttemptSaved,0.029496951028704643,False,eliteserien,2026-12-13
+5105076,534764.0,Ylldren Ibrahimaj,8476.0,RegularPlay,LeftFoot,AttemptSaved,0.11468014866113663,False,eliteserien,2026-12-13
+5105076,534764.0,Ylldren Ibrahimaj,8476.0,RegularPlay,LeftFoot,AttemptSaved,0.10035412758588791,False,eliteserien,2026-12-13
+5105076,534764.0,Ylldren Ibrahimaj,8476.0,RegularPlay,LeftFoot,Miss,0.035499684512615204,False,eliteserien,2026-12-13
+5105076,837334.0,Lars Olden Larsen,8608.0,RegularPlay,Header,AttemptSaved,0.33246585726737976,False,eliteserien,2026-12-13
+5105076,837334.0,Lars Olden Larsen,8608.0,RegularPlay,RightFoot,AttemptSaved,0.2704053521156311,False,eliteserien,2026-12-13
+5105076,841973.0,Vegard Østraat Erlien,8608.0,RegularPlay,LeftFoot,AttemptSaved,0.060268182307481766,False,eliteserien,2026-12-13
+5105076,889167.0,Lars Mogstad Ranger,8476.0,RegularPlay,RightFoot,AttemptSaved,0.05830388516187668,False,eliteserien,2026-12-13
+5105076,1173371.0,Jesper Grundt,8608.0,FromCorner,RightFoot,Miss,0.056326188147068024,False,eliteserien,2026-12-13
+5105076,1173371.0,Jesper Grundt,8608.0,RegularPlay,RightFoot,AttemptSaved,0.13484826683998108,False,eliteserien,2026-12-13
+5105076,1196237.0,Gustav Nordh,8476.0,RegularPlay,RightFoot,Miss,0.045811817049980164,False,eliteserien,2026-12-13
+5105076,1263493.0,Henrik Melland,8476.0,RegularPlay,LeftFoot,AttemptSaved,0.06743643432855606,False,eliteserien,2026-12-13
+5105076,1295653.0,Heine Åsen Larsen,8608.0,FromCorner,Header,Miss,0.07677897810935974,False,eliteserien,2026-12-13
+5105076,1295653.0,Heine Åsen Larsen,8608.0,RegularPlay,LeftFoot,AttemptSaved,0.1259676069021225,False,eliteserien,2026-12-13
+5105076,1353091.0,Sander Håvik Innvær,8608.0,RegularPlay,RightFoot,AttemptSaved,0.1902008205652237,False,eliteserien,2026-12-13
+5105076,1353091.0,Sander Håvik Innvær,8608.0,RegularPlay,LeftFoot,Miss,0.0383506640791893,False,eliteserien,2026-12-13
+5105076,1772316.0,Aleksander Lilletun Elvebu,8608.0,RegularPlay,RightFoot,Miss,0.13875959813594818,False,eliteserien,2026-12-13
+5105076,2130790.0,Seun Akanji,8476.0,SetPiece,RightFoot,AttemptSaved,0.01218369510024786,False,eliteserien,2026-12-13
+5105077,1555050.0,Amin Chiakha,8422.0,RegularPlay,LeftFoot,Goal,0.9567461013793945,False,eliteserien,2026-12-13
+5105077,1555050.0,Amin Chiakha,8422.0,FastBreak,RightFoot,Goal,0.36352938413619995,False,eliteserien,2026-12-13
+5105077,848951.0,Emil Konradsen Ceïde,8422.0,FastBreak,LeftFoot,Goal,0.2833395302295685,False,eliteserien,2026-12-13
+5105077,1024164.0,Sander Sjökvist,2305.0,RegularPlay,RightFoot,Goal,,True,eliteserien,2026-12-13
+5105077,739812.0,Simen Bolkan Nordli,8422.0,FromCorner,LeftFoot,Goal,0.05626413971185684,False,eliteserien,2026-12-13
+5105077,29209.0,Magnus Retsius Grødem,2305.0,RegularPlay,RightFoot,Goal,0.029273400083184242,False,eliteserien,2026-12-13
+5105077,1555050.0,Amin Chiakha,8422.0,RegularPlay,RightFoot,Miss,0.018334083259105682,False,eliteserien,2026-12-13
+5105077,1555050.0,Amin Chiakha,8422.0,FastBreak,RightFoot,AttemptSaved,0.0904543399810791,False,eliteserien,2026-12-13
+5105077,1555050.0,Amin Chiakha,8422.0,RegularPlay,LeftFoot,AttemptSaved,0.07788991928100586,False,eliteserien,2026-12-13
+5105077,1555050.0,Amin Chiakha,8422.0,RegularPlay,LeftFoot,Miss,0.18768410384655,False,eliteserien,2026-12-13
+5105077,1555050.0,Amin Chiakha,8422.0,RegularPlay,RightFoot,AttemptSaved,0.18473945558071136,False,eliteserien,2026-12-13
+5105077,1555050.0,Amin Chiakha,8422.0,RegularPlay,RightFoot,Miss,0.04618798568844795,False,eliteserien,2026-12-13
+5105077,1555050.0,Amin Chiakha,8422.0,FromCorner,OtherBodyParts,Miss,0.3358266353607178,False,eliteserien,2026-12-13
+5105077,29209.0,Magnus Retsius Grødem,2305.0,RegularPlay,RightFoot,Miss,0.1789439171552658,False,eliteserien,2026-12-13
+5105077,29209.0,Magnus Retsius Grødem,2305.0,RegularPlay,LeftFoot,AttemptSaved,0.09038524329662323,False,eliteserien,2026-12-13
+5105077,737091.0,Martin Tangen Vinjor,2305.0,RegularPlay,RightFoot,Miss,0.054468799382448196,False,eliteserien,2026-12-13
+5105077,848951.0,Emil Konradsen Ceïde,8422.0,RegularPlay,LeftFoot,Post,0.3562709093093872,False,eliteserien,2026-12-13
+5105077,848951.0,Emil Konradsen Ceïde,8422.0,RegularPlay,RightFoot,AttemptSaved,0.06580743193626404,False,eliteserien,2026-12-13
+5105077,848952.0,Mikkel Konradsen Ceïde,8422.0,FromCorner,Header,AttemptSaved,0.07879327237606049,False,eliteserien,2026-12-13
+5105077,1024164.0,Sander Sjökvist,2305.0,RegularPlay,RightFoot,Miss,0.02612961456179619,False,eliteserien,2026-12-13
+5105077,1087476.0,Mathias Kjølø,8422.0,FromCorner,LeftFoot,Miss,0.014594348147511482,False,eliteserien,2026-12-13
+5105077,1087476.0,Mathias Kjølø,8422.0,FromCorner,RightFoot,Miss,0.03859243914484978,False,eliteserien,2026-12-13
+5105077,1343933.0,Noah Sahsah,8422.0,FastBreak,RightFoot,AttemptSaved,0.2266118824481964,False,eliteserien,2026-12-13
+5105077,1343933.0,Noah Sahsah,8422.0,FastBreak,RightFoot,AttemptSaved,0.07285494357347488,False,eliteserien,2026-12-13
+5105077,1437590.0,Mads Bomholt,8422.0,RegularPlay,LeftFoot,AttemptSaved,0.1944965124130249,False,eliteserien,2026-12-13
+5105077,1437590.0,Mads Bomholt,8422.0,FromCorner,RightFoot,Miss,0.10992185026407242,False,eliteserien,2026-12-13
+5105077,1437590.0,Mads Bomholt,8422.0,RegularPlay,RightFoot,Miss,0.08194532990455627,False,eliteserien,2026-12-13
+5105077,1437590.0,Mads Bomholt,8422.0,FromCorner,LeftFoot,AttemptSaved,0.10350421816110611,False,eliteserien,2026-12-13
+5105078,1263483.0,Håkon Krogelien,8609.0,FromCorner,RightFoot,Goal,0.8088918328285217,False,eliteserien,2026-12-13
+5105078,938028.0,Jakob Maslø Dunsby,8609.0,RegularPlay,RightFoot,Goal,0.36790037155151367,False,eliteserien,2026-12-13
+5105078,843274.0,Oscar Forsmo Kapskarmo,8609.0,Penalty,RightFoot,Goal,0.7884,False,eliteserien,2026-12-13
+5105078,938028.0,Jakob Maslø Dunsby,8609.0,RegularPlay,RightFoot,AttemptSaved,0.04636095091700554,False,eliteserien,2026-12-13
+5105078,938028.0,Jakob Maslø Dunsby,8609.0,RegularPlay,RightFoot,Miss,0.028094260022044182,False,eliteserien,2026-12-13
+5105078,938028.0,Jakob Maslø Dunsby,8609.0,FastBreak,RightFoot,Miss,0.04940081015229225,False,eliteserien,2026-12-13
+5105078,171548.0,Håvard Nielsen,8007.0,RegularPlay,LeftFoot,AttemptSaved,0.07604151964187622,False,eliteserien,2026-12-13
+5105078,171548.0,Håvard Nielsen,8007.0,RegularPlay,Header,AttemptSaved,0.03192383795976639,False,eliteserien,2026-12-13
+5105078,171548.0,Håvard Nielsen,8007.0,FastBreak,RightFoot,AttemptSaved,0.1722971647977829,False,eliteserien,2026-12-13
+5105078,196972.0,Elbasan Rashani,8007.0,RegularPlay,RightFoot,Miss,0.10420744866132736,False,eliteserien,2026-12-13
+5105078,843274.0,Oscar Forsmo Kapskarmo,8609.0,RegularPlay,RightFoot,AttemptSaved,0.10550906509160995,False,eliteserien,2026-12-13
+5105078,843274.0,Oscar Forsmo Kapskarmo,8609.0,RegularPlay,RightFoot,Miss,0.029515432193875313,False,eliteserien,2026-12-13
+5105078,843274.0,Oscar Forsmo Kapskarmo,8609.0,SetPiece,Header,Miss,0.10450780391693115,False,eliteserien,2026-12-13
+5105078,843658.0,Carl Lange,8007.0,RegularPlay,LeftFoot,AttemptSaved,0.1856314241886139,False,eliteserien,2026-12-13
+5105078,843658.0,Carl Lange,8007.0,RegularPlay,RightFoot,AttemptSaved,0.02498444728553295,False,eliteserien,2026-12-13
+5105078,843658.0,Carl Lange,8007.0,RegularPlay,RightFoot,AttemptSaved,0.026660066097974777,False,eliteserien,2026-12-13
+5105078,965796.0,Sander Mørk,8609.0,RegularPlay,RightFoot,AttemptSaved,0.18191877007484436,False,eliteserien,2026-12-13
+5105078,965796.0,Sander Mørk,8609.0,RegularPlay,RightFoot,Miss,0.08333119750022888,False,eliteserien,2026-12-13
+5105078,1047528.0,Aaron Kiil Olsen,8007.0,FromCorner,Header,Miss,0.06633337587118149,False,eliteserien,2026-12-13
+5105078,1047922.0,Mathias Grundetjern,8007.0,FromCorner,Header,Miss,0.028076032176613808,False,eliteserien,2026-12-13
+5105078,1047922.0,Mathias Grundetjern,8007.0,RegularPlay,RightFoot,AttemptSaved,0.025452159345149994,False,eliteserien,2026-12-13
+5105078,1073446.0,Evangelos Patoulidis,8609.0,RegularPlay,LeftFoot,Miss,0.02816084399819374,False,eliteserien,2026-12-13
+5105078,1073446.0,Evangelos Patoulidis,8609.0,RegularPlay,RightFoot,Miss,0.12198638916015625,False,eliteserien,2026-12-13
+5105078,1165849.0,Dennis Gjengaar,8007.0,RegularPlay,RightFoot,Miss,0.022007079795002937,False,eliteserien,2026-12-13
+5105078,1165849.0,Dennis Gjengaar,8007.0,RegularPlay,RightFoot,AttemptSaved,0.012878130190074444,False,eliteserien,2026-12-13
+5105078,1199736.0,Nikolaj Möller,8609.0,SetPiece,Header,Miss,0.023001179099082947,False,eliteserien,2026-12-13
+5105078,1199736.0,Nikolaj Möller,8609.0,RegularPlay,Header,Miss,0.08300203830003738,False,eliteserien,2026-12-13
+5105078,1458877.0,Fidel Brice Ambina,8007.0,FromCorner,RightFoot,AttemptSaved,0.01675019972026348,False,eliteserien,2026-12-13
+5105079,1932962.0,Filip Lien,9919.0,RegularPlay,RightFoot,Goal,0.07003391534090042,False,eliteserien,2026-12-13
+5105079,1345042.0,Gustav Christensen,8605.0,RegularPlay,RightFoot,Goal,0.12040609866380692,False,eliteserien,2026-12-13
+5105079,1081684.0,Marius Elvius,8605.0,FastBreak,RightFoot,Goal,0.25501376390457153,False,eliteserien,2026-12-13
+5105079,1283353.0,David Tufekčić,8605.0,FastBreak,LeftFoot,Goal,0.23245090246200562,False,eliteserien,2026-12-13
+5105079,1345042.0,Gustav Christensen,8605.0,SetPiece,RightFoot,Miss,0.07971471548080444,False,eliteserien,2026-12-13
+5105079,1345042.0,Gustav Christensen,8605.0,FromCorner,LeftFoot,Miss,0.04326004907488823,False,eliteserien,2026-12-13
+5105079,203548.0,Eirik Schulze,9919.0,RegularPlay,RightFoot,Miss,0.025101518258452415,False,eliteserien,2026-12-13
+5105079,203548.0,Eirik Schulze,9919.0,RegularPlay,RightFoot,AttemptSaved,0.14378385245800018,False,eliteserien,2026-12-13
+5105079,440315.0,Håkon Lorentzen,9919.0,RegularPlay,Header,AttemptSaved,0.026251710951328278,False,eliteserien,2026-12-13
+5105079,440647.0,Sander Svendsen,8605.0,FastBreak,RightFoot,Miss,0.541764497756958,False,eliteserien,2026-12-13
+5105079,440647.0,Sander Svendsen,8605.0,RegularPlay,RightFoot,Miss,0.026703588664531708,False,eliteserien,2026-12-13
+5105079,441616.0,Fredrik Mani Pålerud,9919.0,RegularPlay,LeftFoot,AttemptSaved,0.019783124327659607,False,eliteserien,2026-12-13
+5105079,630289.0,Erlend Segberg,9919.0,RegularPlay,RightFoot,Miss,0.011076546274125576,False,eliteserien,2026-12-13
+5105079,630289.0,Erlend Segberg,9919.0,FromCorner,RightFoot,Miss,0.042031820863485336,False,eliteserien,2026-12-13
+5105079,935584.0,Altin Ujkani,9919.0,RegularPlay,LeftFoot,Miss,0.10279237478971481,False,eliteserien,2026-12-13
+5105079,1035207.0,Max Normann Williamsen,8605.0,FromCorner,Header,Miss,0.05716478079557419,False,eliteserien,2026-12-13
+5105079,1035207.0,Max Normann Williamsen,8605.0,FromCorner,RightFoot,Miss,0.20139268040657043,False,eliteserien,2026-12-13
+5105079,1276944.0,Heine Gikling Bruseth,8605.0,RegularPlay,LeftFoot,AttemptSaved,0.0655980259180069,False,eliteserien,2026-12-13
+5105079,1276944.0,Heine Gikling Bruseth,8605.0,RegularPlay,LeftFoot,AttemptSaved,0.04160891845822334,False,eliteserien,2026-12-13
+5105079,1279168.0,Ousmane Toure,9919.0,RegularPlay,RightFoot,Miss,0.10346602648496628,False,eliteserien,2026-12-13
+5105079,1283353.0,David Tufekčić,8605.0,RegularPlay,LeftFoot,Miss,0.02847716398537159,False,eliteserien,2026-12-13
+5105079,1352482.0,Leander Alvheim,8605.0,FastBreak,LeftFoot,AttemptSaved,0.10509726405143738,False,eliteserien,2026-12-13
+5105079,1367932.0,Nikola Jojić,9919.0,IndividualPlay,LeftFoot,Miss,0.07169798761606216,False,eliteserien,2026-12-13
+5105079,1451144.0,Marius Nordal,9919.0,RegularPlay,RightFoot,Miss,0.023576242849230766,False,eliteserien,2026-12-13
+5105079,1609553.0,Jesper Cornelius,9919.0,RegularPlay,Header,AttemptSaved,0.022595038637518883,False,eliteserien,2026-12-13
+5105079,1609553.0,Jesper Cornelius,9919.0,FastBreak,RightFoot,Miss,0.11168559640645981,False,eliteserien,2026-12-13
+5105079,1609553.0,Jesper Cornelius,9919.0,FromCorner,RightFoot,AttemptSaved,0.0517040491104126,False,eliteserien,2026-12-13
+5105079,1641648.0,Sander Aske Granheim,9919.0,FromCorner,RightFoot,AttemptSaved,0.054828643798828125,False,eliteserien,2026-12-13
+5105080,964535.0,Kristoffer Askildsen,8478.0,FromCorner,RightFoot,Goal,0.0407697968184948,False,eliteserien,2026-12-13
+5105080,955759.0,Peter Christiansen,8478.0,RegularPlay,LeftFoot,Goal,0.12617547810077667,False,eliteserien,2026-12-13
+5105080,1636182.0,Tobias Moi,8478.0,FromCorner,RightFoot,Goal,0.0627172440290451,False,eliteserien,2026-12-13
+5105080,1163230.0,Henrik Heggheim,8478.0,RegularPlay,Header,AttemptSaved,0.024755172431468964,False,eliteserien,2026-12-13
+5105080,1163230.0,Henrik Heggheim,8478.0,RegularPlay,Header,AttemptSaved,0.12425605952739716,False,eliteserien,2026-12-13
+5105080,279191.0,Zlatko Tripić,8478.0,RegularPlay,LeftFoot,Miss,0.030185071751475334,False,eliteserien,2026-12-13
+5105080,279191.0,Zlatko Tripić,8478.0,RegularPlay,RightFoot,AttemptSaved,0.031214730814099312,False,eliteserien,2026-12-13
+5105080,440313.0,Henrik Rørvik Bjørdal,8478.0,RegularPlay,RightFoot,AttemptSaved,0.08615179359912872,False,eliteserien,2026-12-13
+5105080,440313.0,Henrik Rørvik Bjørdal,8478.0,FromCorner,RightFoot,AttemptSaved,0.0695166140794754,False,eliteserien,2026-12-13
+5105080,741418.0,Henrik Udahl,8448.0,FromCorner,Header,AttemptSaved,0.08130237460136414,False,eliteserien,2026-12-13
+5105080,741418.0,Henrik Udahl,8448.0,SetPiece,RightFoot,Miss,0.03276258334517479,False,eliteserien,2026-12-13
+5105080,741418.0,Henrik Udahl,8448.0,FromCorner,Header,AttemptSaved,0.11899066716432571,False,eliteserien,2026-12-13
+5105080,741418.0,Henrik Udahl,8448.0,RegularPlay,LeftFoot,Miss,0.05565628036856651,False,eliteserien,2026-12-13
+5105080,741561.0,Erik Botheim,8478.0,RegularPlay,Header,Miss,0.14093656837940216,False,eliteserien,2026-12-13
+5105080,741561.0,Erik Botheim,8478.0,ThrowInSetPiece,Header,AttemptSaved,0.09368456155061722,False,eliteserien,2026-12-13
+5105080,741561.0,Erik Botheim,8478.0,RegularPlay,Header,AttemptSaved,0.25134140253067017,False,eliteserien,2026-12-13
+5105080,741561.0,Erik Botheim,8478.0,RegularPlay,RightFoot,Miss,0.03985833376646042,False,eliteserien,2026-12-13
+5105080,741561.0,Erik Botheim,8478.0,RegularPlay,Header,Miss,0.0916043370962143,False,eliteserien,2026-12-13
+5105080,741561.0,Erik Botheim,8478.0,RegularPlay,RightFoot,AttemptSaved,0.09423781931400299,False,eliteserien,2026-12-13
+5105080,955759.0,Peter Christiansen,8478.0,RegularPlay,LeftFoot,Miss,0.14825056493282318,False,eliteserien,2026-12-13
+5105080,955759.0,Peter Christiansen,8478.0,RegularPlay,Header,Miss,0.19187501072883606,False,eliteserien,2026-12-13
+5105080,955759.0,Peter Christiansen,8478.0,RegularPlay,LeftFoot,Miss,0.08534950762987137,False,eliteserien,2026-12-13
+5105080,964535.0,Kristoffer Askildsen,8478.0,FromCorner,RightFoot,Miss,0.019799593836069107,False,eliteserien,2026-12-13
+5105080,964535.0,Kristoffer Askildsen,8478.0,RegularPlay,RightFoot,AttemptSaved,0.10483584553003311,False,eliteserien,2026-12-13
+5105080,1029026.0,Gianni Stensness,8478.0,RegularPlay,RightFoot,Miss,0.011505622416734695,False,eliteserien,2026-12-13
+5105080,1029026.0,Gianni Stensness,8478.0,FromCorner,Header,AttemptSaved,0.26249921321868896,False,eliteserien,2026-12-13
+5105080,1029026.0,Gianni Stensness,8478.0,RegularPlay,RightFoot,Miss,0.023752160370349884,False,eliteserien,2026-12-13
+5105080,1029026.0,Gianni Stensness,8478.0,FromCorner,Header,Miss,0.05998542904853821,False,eliteserien,2026-12-13
+5105080,1110550.0,Henrik Falchener,8478.0,SetPiece,Header,AttemptSaved,0.11001920700073242,False,eliteserien,2026-12-13
+5105080,1110550.0,Henrik Falchener,8478.0,RegularPlay,RightFoot,AttemptSaved,0.05192544683814049,False,eliteserien,2026-12-13
+5105080,1110550.0,Henrik Falchener,8478.0,RegularPlay,Header,Miss,0.23207338154315948,False,eliteserien,2026-12-13
+5105080,1136261.0,Patrick Metcalfe,8448.0,SetPiece,LeftFoot,AttemptSaved,0.03572865575551987,False,eliteserien,2026-12-13
+5105080,1268414.0,Aleksander Andresen,8448.0,RegularPlay,LeftFoot,AttemptSaved,0.024882057681679726,False,eliteserien,2026-12-13
+5105080,1268414.0,Aleksander Andresen,8448.0,RegularPlay,RightFoot,AttemptSaved,0.04826686903834343,False,eliteserien,2026-12-13
+5105080,1299490.0,Loris Mettler,8448.0,SetPiece,RightFoot,AttemptSaved,0.0662335455417633,False,eliteserien,2026-12-13
+5105080,1299490.0,Loris Mettler,8448.0,FromCorner,RightFoot,AttemptSaved,0.04331056401133537,False,eliteserien,2026-12-13
+5105080,1299490.0,Loris Mettler,8448.0,RegularPlay,RightFoot,Miss,0.015531635843217373,False,eliteserien,2026-12-13
+5105080,1357994.0,Martin Gjone,8448.0,FromCorner,LeftFoot,AttemptSaved,0.013355236500501633,False,eliteserien,2026-12-13
+5105080,1636182.0,Tobias Moi,8478.0,RegularPlay,RightFoot,AttemptSaved,0.02067304588854313,False,eliteserien,2026-12-13
+5105080,1636182.0,Tobias Moi,8478.0,RegularPlay,RightFoot,AttemptSaved,0.03968450054526329,False,eliteserien,2026-12-13
+5105080,1636182.0,Tobias Moi,8478.0,RegularPlay,RightFoot,AttemptSaved,0.03368428722023964,False,eliteserien,2026-12-13
+5105080,1636182.0,Tobias Moi,8478.0,IndividualPlay,RightFoot,AttemptSaved,0.07428959012031555,False,eliteserien,2026-12-13
+5105080,1700559.0,David Benjamin,8448.0,IndividualPlay,RightFoot,AttemptSaved,0.02759604901075363,False,eliteserien,2026-12-13
+5105080,1751162.0,Amin Ćosić,8478.0,RegularPlay,RightFoot,Miss,0.04019341245293617,False,eliteserien,2026-12-13
